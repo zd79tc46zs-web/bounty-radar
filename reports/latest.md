@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-11-30T15:15:03+00:00
-- 扫描耗时：122.8 秒
+- 生成时间：2026-12-01T06:45:01+00:00
+- 扫描耗时：125.8 秒
 - GitHub 赏金候选：**1** 条
 - 真实付费赏金池：**46** 条
 - Opire 平台赏金：**3** 条
@@ -16,8 +16,8 @@
 - **可信度评分**：48.0/100 ｜ 仓库：`hanzoai/cloud`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-30T00:00:36Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 40 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-01T04:53:25Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 48 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -30,7 +30,7 @@
 - 自动适配度：**优** ｜ 结算通道：`unknown`
 - 大陆可收款：❓ 需确认
 - 标签：Price: 75 USD, Time: <1 Hour, Priority: 2 (Medium)
-- 判断依据：金额 $75；12 条评论，竞争中等；有 17 个真人合并PR；15 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
+- 判断依据：金额 $75；12 条评论，竞争中等；有 17 个真人合并PR；16 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
 
 ### P2. [Honor no-transform and strip modern digest headers when rewriting HTML](https://github.com/devpool-directory/devpool-directory/issues/6239)
 
@@ -102,7 +102,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Hour, Priority: 2 (Medium), Price: 75 USD
-- 判断依据：金额 $75；4 条评论，竞争中等；有 17 个真人合并PR；13 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；4 条评论，竞争中等；有 17 个真人合并PR；14 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P11. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
@@ -157,7 +157,11 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- 判断の記録: 2026-11-29 夜間の自動作業（#278/#279 以降の Issue 着手） — `harry2480/utter` (6 评论)
+- Templates' notes miss steps: names on the roster, the tally's minTotal, and the  — `mostra-dev/mostra` (0 评论)
+  - https://github.com/mostra-dev/mostra/issues/300
+- docs: README front door — badges, provider counts, free-provider quick start (de — `luqman-v1/9router-go` (1 评论)
+  - https://github.com/luqman-v1/9router-go/issues/1625
+- 判断の記録: 2026-11-29 夜間の自動作業（#278/#279 以降の Issue 着手） — `harry2480/utter` (40 评论)
   - https://github.com/harry2480/utter/issues/300
 - Update 'Configure DynamoDB point-in-time recovery and deletion protection using  — `CloudBytes-Academy/CloudBytes.dev` (0 评论)
   - https://github.com/CloudBytes-Academy/CloudBytes.dev/issues/300
@@ -167,12 +171,8 @@
   - https://github.com/FALAK097/waitlyze/issues/300
 - [DOCS] Documentation obsolète de Normalizer.mappings()['marches'] dans docs/{fr, — `delsDin/kadipy` (1 评论)
   - https://github.com/delsDin/kadipy/issues/300
-- [SPRINT 3] Phone notifications — `marcc28/AGRITWIN` (0 评论)
-  - https://github.com/marcc28/AGRITWIN/issues/300
 - [Privacy] Add retention purges for non-metrics tables and make PRIVACY.md match  — `Chromeninja/test_squadron_discord_bot` (0 评论)
   - https://github.com/Chromeninja/test_squadron_discord_bot/issues/300
-- Repo cleanup T2 · the tracked tree holds the software and its evidence: abstract — `florihu/pySUTO` (1 评论)
-  - https://github.com/florihu/pySUTO/issues/300
 - Refine the product strategy and launch plan before the first release — `syntaxir/syntaxir` (2 评论)
   - https://github.com/syntaxir/syntaxir/issues/309
 - Inbox README: update the routed-source list — `an0n-b1nary/evennia-contribs-staging` (0 评论)
