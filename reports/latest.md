@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-01T06:45:01+00:00
-- 扫描耗时：125.8 秒
-- GitHub 赏金候选：**1** 条
+- 生成时间：2026-12-02T05:43:12+00:00
+- 扫描耗时：123.8 秒
+- GitHub 赏金候选：**5** 条
 - 真实付费赏金池：**46** 条
 - Opire 平台赏金：**3** 条
 - 需求信号：**20** 条
@@ -11,13 +11,45 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [[Intern] Multi-arch OCI (`ghcr.io/hanzoai/cloud-oss:main`) & `compose.yml` verification](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
+### 1. [[BOUNTY] Suggestion #1341](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
+
+- **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
+- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
+- **大陆可收款**：✅ 是
+- 仓库信号：★66 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-30T18:09:38Z
+- 判断依据：未标注金额；仅 2 条评论；近期有 26 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+
+### 2. [[BOUNTY] Suggestion #1331](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
+
+- **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
+- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
+- **大陆可收款**：✅ 是
+- 仓库信号：★66 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-30T18:09:38Z
+- 判断依据：未标注金额；仅 2 条评论；近期有 26 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+
+### 3. [[BOUNTY] Suggestion #1332](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
+
+- **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
+- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
+- **大陆可收款**：✅ 是
+- 仓库信号：★66 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-30T18:09:38Z
+- 判断依据：未标注金额；仅 1 条评论；近期有 26 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+
+### 4. [[Security] Prover/verifier service leakage checklist + contribution call](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`coreguard-global/CoreGuard`
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★3 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T01:27:35Z
+- 判断依据：未标注金额；仅 2 条评论；近期有 96 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⏱ 无工时标注，需人工判断是否可自动化
+
+### 5. [[Intern] Multi-arch OCI (`ghcr.io/hanzoai/cloud-oss:main`) & `compose.yml` verification](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`hanzoai/cloud`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-01T04:53:25Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 48 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★22 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-01T22:31:29Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 47 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -30,7 +62,7 @@
 - 自动适配度：**优** ｜ 结算通道：`unknown`
 - 大陆可收款：❓ 需确认
 - 标签：Price: 75 USD, Time: <1 Hour, Priority: 2 (Medium)
-- 判断依据：金额 $75；12 条评论，竞争中等；有 17 个真人合并PR；16 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
+- 判断依据：金额 $75；12 条评论，竞争中等；有 17 个真人合并PR；17 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
 
 ### P2. [Honor no-transform and strip modern digest headers when rewriting HTML](https://github.com/devpool-directory/devpool-directory/issues/6239)
 
@@ -102,7 +134,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Hour, Priority: 2 (Medium), Price: 75 USD
-- 判断依据：金额 $75；4 条评论，竞争中等；有 17 个真人合并PR；14 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；6 条评论，竞争中等；有 17 个真人合并PR；15 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P11. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
