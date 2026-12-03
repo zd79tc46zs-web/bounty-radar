@@ -556,7 +556,7 @@ def collect_bounties(token=None, limit_repos=30):
         results.append({
             "number": number,
             "title": it.get("title"),
-            "url": url,
+            "url": it.get("html_url"),
             "repo": key,
             "repo_info": info,
             "labels": [l.get("name") for l in it.get("labels", [])],
