@@ -115,7 +115,7 @@ def build_claim_comment(issue_title, amount, minutes, notes=""):
         plan += f"\n(Noted the ${amount:.0f} bounty label — happy to go through "
         plan += "the standard claim/claim flow.)\n"
     if notes:
-        plan += f"\n{note}\n"
+        plan += f"\n{notes}\n"
     return plan
 
 
