@@ -99,8 +99,10 @@ def detect_rail(text):
         return "algora"
     if "polar" in t:
         return "polar"
-    if "ubiquity" in t or "ubq" in t or "devpool" in t:
+    if "ubiquity" in t or "ubq" in t:
         return "ubq_crypto"
+    if "devpool" in t:
+        return "unknown"
     if "opire" in t:
         return "opire_crypto"
     if "creem" in t:
