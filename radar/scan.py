@@ -552,6 +552,9 @@ def collect_bounties(token=None, limit_repos=30):
         if info is None:
             continue
 
+        # Ensure the issue URL is captured correctly
+        url = it.get("html_url")
+
         sc = score_bounty(it, info)
         results.append({
             "number": number,
