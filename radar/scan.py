@@ -550,6 +550,7 @@ def collect_bounties(token=None, limit_repos=30):
     for it, owner, repo, number, key in targets:
         info = repo_cache.get(key)
         if info is None:
+            info = {}
             continue
 
         sc = score_bounty(it, info)
