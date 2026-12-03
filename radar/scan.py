@@ -553,10 +553,12 @@ def collect_bounties(token=None, limit_repos=30):
             continue
 
         sc = score_bounty(it, info)
+        # Ensure the issue URL is correctly captured for each result
+        issue_url = it.get("html_url", "")
         results.append({
             "number": number,
             "title": it.get("title"),
-            "url": url,
+            "url": issue_url,
             "repo": key,
             "repo_info": info,
             "labels": [l.get("name") for l in it.get("labels", [])],
