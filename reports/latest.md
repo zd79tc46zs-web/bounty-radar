@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-05T13:14:45+00:00
-- 扫描耗时：137.1 秒
+- 生成时间：2026-12-05T22:43:05+00:00
+- 扫描耗时：131.6 秒
 - GitHub 赏金候选：**5** 条
 - 真实付费赏金池：**46** 条
 - Opire 平台赏金：**5** 条
@@ -17,7 +17,7 @@
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
-- 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 2. [[BOUNTY] Suggestion #1341](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
@@ -25,7 +25,7 @@
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
-- 判断依据：未标注金额；仅 3 条评论；近期有 20 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；仅 3 条评论；近期有 20 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [[BOUNTY] Suggestion #1331](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
@@ -33,7 +33,7 @@
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
-- 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 4. [[BOUNTY] Suggestion #1332](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
@@ -41,7 +41,7 @@
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
-- 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 5. [Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
@@ -49,7 +49,7 @@
 - **金额**：$10
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1310 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-05T07:57:26Z
+- 仓库信号：★1314 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-05T20:37:54Z
 - 判断依据：金额 $10；仅 1 条评论；有 3 个真人合并PR；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
@@ -63,7 +63,7 @@
 - 自动适配度：**优** ｜ 结算通道：`unknown`
 - 大陆可收款：❓ 需确认
 - 标签：Price: 75 USD, Time: <1 Hour, Priority: 2 (Medium)
-- 判断依据：金额 $75；12 条评论，竞争中等；有 18 个真人合并PR；0 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
+- 判断依据：金额 $75；12 条评论，竞争中等；有 18 个真人合并PR；1 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
 
 ### P2. [Honor no-transform and strip modern digest headers when rewriting HTML](https://github.com/devpool-directory/devpool-directory/issues/6239)
 
@@ -179,7 +179,7 @@
 
 ## 三、Opire 平台赏金
 
-- **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 7 人 ｜ 尝试中 13 人
+- **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 8 人 ｜ 尝试中 13 人
   - https://github.com/agent402-dev/agent402-toolkit/issues/2
 - **c1work** — 100.0 USD ｜ `rodrigompy/bugb` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/rodrigompy/bugb/issues/1
@@ -187,7 +187,7 @@
   - https://github.com/agent402-dev/agent402-toolkit/issues/3
 - **research implementation for Windows** — 42.0 USD ｜ `radumarias/rencfs` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/radumarias/rencfs/issues/3
-- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 36 人 ｜ 尝试中 55 人
+- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 36 人 ｜ 尝试中 56 人
   - https://github.com/flowese/UdioWrapper/issues/7
 
 ## 四、需求信号（自建数字产品的选题来源）
