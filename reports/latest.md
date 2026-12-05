@@ -1,10 +1,10 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-05T02:25:33+00:00
-- 扫描耗时：130.9 秒
+- 生成时间：2026-12-05T13:14:45+00:00
+- 扫描耗时：137.1 秒
 - GitHub 赏金候选：**5** 条
 - 真实付费赏金池：**46** 条
-- Opire 平台赏金：**3** 条
+- Opire 平台赏金：**5** 条
 - 需求信号：**20** 条
 
 ---
@@ -16,7 +16,7 @@
 - **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★66 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
+- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
 - 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 2. [[BOUNTY] Suggestion #1341](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
@@ -24,7 +24,7 @@
 - **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★66 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
+- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
 - 判断依据：未标注金额；仅 3 条评论；近期有 20 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [[BOUNTY] Suggestion #1331](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
@@ -32,7 +32,7 @@
 - **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★66 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
+- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
 - 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 4. [[BOUNTY] Suggestion #1332](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
@@ -40,7 +40,7 @@
 - **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★66 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
+- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
 - 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 5. [Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
@@ -49,7 +49,7 @@
 - **金额**：$10
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1309 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-04T20:56:41Z
+- 仓库信号：★1310 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-05T07:57:26Z
 - 判断依据：金额 $10；仅 1 条评论；有 3 个真人合并PR；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
@@ -179,8 +179,12 @@
 
 ## 三、Opire 平台赏金
 
+- **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 7 人 ｜ 尝试中 13 人
+  - https://github.com/agent402-dev/agent402-toolkit/issues/2
 - **c1work** — 100.0 USD ｜ `rodrigompy/bugb` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/rodrigompy/bugb/issues/1
+- **Example: pre-pay check of an x402 endpoint in a Mastra agent** — 50.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 6 人 ｜ 尝试中 10 人
+  - https://github.com/agent402-dev/agent402-toolkit/issues/3
 - **research implementation for Windows** — 42.0 USD ｜ `radumarias/rencfs` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/radumarias/rencfs/issues/3
 - **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 36 人 ｜ 尝试中 55 人
@@ -190,15 +194,19 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- API caching 4.2: Document API caching for editors and operators — `rae004/rae-dev-portfolio-2026` (0 评论)
-  - https://github.com/rae004/rae-dev-portfolio-2026/issues/300
+- Legal pages: plain-language summary block at the top of each document — `gi-org-pl/mypolitics-app` (0 评论)
+  - https://github.com/gi-org-pl/mypolitics-app/issues/300
+- ストアの「詳細な説明」に、SNS の投稿画面に入れる使い方と md の貼り付けを足す(v0.2.1 の提出の前に) — `shibuhachi-works/last-one-click` (0 评论)
+  - https://github.com/shibuhachi-works/last-one-click/issues/300
+- Keep the Kargo name and work around the registries that are taken — `kargobuild/kargo` (0 评论)
+  - https://github.com/kargobuild/kargo/issues/308
 - [CR #290 · PROC-1/2] Sladit pravidla PR review, vyčistit CLAUDE.md a staré větve — `applifting-vsecourse/team-5` (0 评论)
   - https://github.com/applifting-vsecourse/team-5/issues/300
 - Templates' notes miss steps: names on the roster, the tally's minTotal, and the  — `mostra-dev/mostra` (0 评论)
   - https://github.com/mostra-dev/mostra/issues/300
 - Update 'Configure DynamoDB point-in-time recovery and deletion protection using  — `CloudBytes-Academy/CloudBytes.dev` (0 评论)
   - https://github.com/CloudBytes-Academy/CloudBytes.dev/issues/300
-- coordination: roadmap acceptance sprint — close nearest criteria first — `BaryonOS/BaryonOS` (68 评论)
+- coordination: roadmap acceptance sprint — close nearest criteria first — `BaryonOS/BaryonOS` (89 评论)
   - https://github.com/BaryonOS/BaryonOS/issues/667
 - Launch plan: get the first outside users — `Stocastico/rullino` (0 评论)
   - https://github.com/Stocastico/rullino/issues/237
@@ -210,10 +218,6 @@
   - https://github.com/syntaxir/syntaxir/issues/309
 - Inbox README: update the routed-source list — `an0n-b1nary/evennia-contribs-staging` (0 评论)
   - https://github.com/an0n-b1nary/evennia-contribs-staging/issues/300
-- 參考 Anthropic document-skills（docx／pptx／xlsx／pdf）：OOXML 驗證器、pptxgenjs 陷阱、結構化簡報 — `PsychQuant/macdoc` (0 评论)
-  - https://github.com/PsychQuant/macdoc/issues/300
-- docs: update user guide and skills for konductor metrics after #207 — `aws-solutions/konductor` (0 评论)
-  - https://github.com/aws-solutions/konductor/issues/300
 
 ---
 
