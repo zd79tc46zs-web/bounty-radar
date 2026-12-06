@@ -1,6 +1,6 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-05T22:43:05+00:00
+- 生成时间：2026-12-06T07:18:58+00:00
 - 扫描耗时：131.6 秒
 - GitHub 赏金候选：**5** 条
 - 真实付费赏金池：**46** 条
@@ -16,32 +16,32 @@
 - **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
-- 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-06T05:02:48Z
+- 判断依据：未标注金额；仅 2 条评论；近期有 21 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 2. [[BOUNTY] Suggestion #1341](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
 - **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
-- 判断依据：未标注金额；仅 3 条评论；近期有 20 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-06T05:02:48Z
+- 判断依据：未标注金额；仅 3 条评论；近期有 21 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [[BOUNTY] Suggestion #1331](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
 - **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
-- 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-06T05:02:48Z
+- 判断依据：未标注金额；仅 2 条评论；近期有 21 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 4. [[BOUNTY] Suggestion #1332](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
 - **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-02T20:34:59Z
-- 判断依据：未标注金额；仅 2 条评论；近期有 20 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-06T05:02:48Z
+- 判断依据：未标注金额；仅 2 条评论；近期有 21 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 5. [Frantic bounty #154: Independent audit of a fast CSV parser (csv-reader-speed-01)](https://github.com/Paratii-Video/paratii-mediaplayer/issues/50)
 
@@ -49,7 +49,7 @@
 - **金额**：$10
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1314 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-05T20:37:54Z
+- 仓库信号：★1318 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-05T20:37:54Z
 - 判断依据：金额 $10；仅 1 条评论；有 3 个真人合并PR；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
@@ -63,7 +63,7 @@
 - 自动适配度：**优** ｜ 结算通道：`unknown`
 - 大陆可收款：❓ 需确认
 - 标签：Price: 75 USD, Time: <1 Hour, Priority: 2 (Medium)
-- 判断依据：金额 $75；12 条评论，竞争中等；有 18 个真人合并PR；1 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
+- 判断依据：金额 $75；12 条评论，竞争中等；有 18 个真人合并PR；0 天内有提交，项目活跃；需求描述详实；🤖 标注 60 分钟内可完成，适合挂机
 
 ### P2. [Honor no-transform and strip modern digest headers when rewriting HTML](https://github.com/devpool-directory/devpool-directory/issues/6239)
 
@@ -135,7 +135,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Hour, Priority: 2 (Medium), Price: 75 USD
-- 判断依据：金额 $75；6 条评论，竞争中等；有 17 个真人合并PR；18 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；6 条评论，竞争中等；有 17 个真人合并PR；19 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P11. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
@@ -179,11 +179,11 @@
 
 ## 三、Opire 平台赏金
 
-- **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 8 人 ｜ 尝试中 13 人
+- **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 9 人 ｜ 尝试中 14 人
   - https://github.com/agent402-dev/agent402-toolkit/issues/2
 - **c1work** — 100.0 USD ｜ `rodrigompy/bugb` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/rodrigompy/bugb/issues/1
-- **Example: pre-pay check of an x402 endpoint in a Mastra agent** — 50.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 6 人 ｜ 尝试中 10 人
+- **Example: pre-pay check of an x402 endpoint in a Mastra agent** — 50.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 7 人 ｜ 尝试中 10 人
   - https://github.com/agent402-dev/agent402-toolkit/issues/3
 - **research implementation for Windows** — 42.0 USD ｜ `radumarias/rencfs` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/radumarias/rencfs/issues/3
@@ -194,16 +194,16 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Legal pages: plain-language summary block at the top of each document — `gi-org-pl/mypolitics-app` (0 评论)
-  - https://github.com/gi-org-pl/mypolitics-app/issues/300
+- docs: gaps from the second component audit (useToast, useNavigation and smaller) — `webispy/satin-glass` (0 评论)
+  - https://github.com/webispy/satin-glass/issues/300
+- Spec: sub-byte enumerations omit `float4_e2m1` and packed extension types — `pgillet/hurray` (0 评论)
+  - https://github.com/pgillet/hurray/issues/300
 - ストアの「詳細な説明」に、SNS の投稿画面に入れる使い方と md の貼り付けを足す(v0.2.1 の提出の前に) — `shibuhachi-works/last-one-click` (0 评论)
   - https://github.com/shibuhachi-works/last-one-click/issues/300
 - Keep the Kargo name and work around the registries that are taken — `kargobuild/kargo` (0 评论)
   - https://github.com/kargobuild/kargo/issues/308
 - [CR #290 · PROC-1/2] Sladit pravidla PR review, vyčistit CLAUDE.md a staré větve — `applifting-vsecourse/team-5` (0 评论)
   - https://github.com/applifting-vsecourse/team-5/issues/300
-- Templates' notes miss steps: names on the roster, the tally's minTotal, and the  — `mostra-dev/mostra` (0 评论)
-  - https://github.com/mostra-dev/mostra/issues/300
 - Update 'Configure DynamoDB point-in-time recovery and deletion protection using  — `CloudBytes-Academy/CloudBytes.dev` (0 评论)
   - https://github.com/CloudBytes-Academy/CloudBytes.dev/issues/300
 - coordination: roadmap acceptance sprint — close nearest criteria first — `BaryonOS/BaryonOS` (89 评论)
