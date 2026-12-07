@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-06T17:01:38+00:00
-- 扫描耗时：138.9 秒
+- 生成时间：2026-12-07T01:51:58+00:00
+- 扫描耗时：129.1 秒
 - GitHub 赏金候选：**0** 条
 - 真实付费赏金池：**43** 条
 - Opire 平台赏金：**5** 条
@@ -79,7 +79,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Hour, Priority: 2 (Medium), Price: 75 USD
-- 判断依据：金额 $75；6 条评论，竞争中等；有 17 个真人合并PR；19 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；6 条评论，竞争中等；有 17 个真人合并PR；20 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P9. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
@@ -139,7 +139,7 @@
 
 ## 三、Opire 平台赏金
 
-- **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 9 人 ｜ 尝试中 15 人
+- **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 10 人 ｜ 尝试中 15 人
   - https://github.com/agent402-dev/agent402-toolkit/issues/2
 - **c1work** — 100.0 USD ｜ `rodrigompy/bugb` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/rodrigompy/bugb/issues/1
@@ -147,7 +147,7 @@
   - https://github.com/agent402-dev/agent402-toolkit/issues/3
 - **research implementation for Windows** — 42.0 USD ｜ `radumarias/rencfs` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/radumarias/rencfs/issues/3
-- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 36 人 ｜ 尝试中 56 人
+- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 37 人 ｜ 尝试中 57 人
   - https://github.com/flowese/UdioWrapper/issues/7
 
 ## 四、需求信号（自建数字产品的选题来源）
