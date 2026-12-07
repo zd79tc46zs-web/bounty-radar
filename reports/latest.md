@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-07T01:51:58+00:00
-- 扫描耗时：129.1 秒
+- 生成时间：2026-12-07T15:04:30+00:00
+- 扫描耗时：132.0 秒
 - GitHub 赏金候选：**0** 条
 - 真实付费赏金池：**43** 条
 - Opire 平台赏金：**5** 条
@@ -154,8 +154,10 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Docs: Files guide and architecture spec say write commands block saving — `rndaom/execs` (0 评论)
-  - https://github.com/rndaom/execs/issues/300
+- TTY-12 — Verification matrix (macOS + Linux, local + cloud + shim) and docs (rep — `nanosandboxai/nanosandbox` (0 评论)
+  - https://github.com/nanosandboxai/nanosandbox/issues/300
+- Docs: facts written on several pages, the release tag in four places, and the ta — `jmineau/uataq` (0 评论)
+  - https://github.com/jmineau/uataq/issues/300
 - Spec: sub-byte enumerations omit `float4_e2m1` and packed extension types — `pgillet/hurray` (0 评论)
   - https://github.com/pgillet/hurray/issues/300
 - ストアの「詳細な説明」に、SNS の投稿画面に入れる使い方と md の貼り付けを足す(v0.2.1 の提出の前に) — `shibuhachi-works/last-one-click` (0 评论)
@@ -176,8 +178,6 @@
   - https://github.com/syntaxir/syntaxir/issues/309
 - Inbox README: update the routed-source list — `an0n-b1nary/evennia-contribs-staging` (0 评论)
   - https://github.com/an0n-b1nary/evennia-contribs-staging/issues/300
-- 參考 Anthropic document-skills（docx／pptx／xlsx／pdf）：OOXML 驗證器、pptxgenjs 陷阱、結構化簡報 — `PsychQuant/macdoc` (0 评论)
-  - https://github.com/PsychQuant/macdoc/issues/300
 
 ---
 
