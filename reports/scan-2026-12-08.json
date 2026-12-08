@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-08T04:59:15+00:00",
+  "generated_at": "2026-12-08T20:19:05+00:00",
   "duration_sec": 135.7,
-  "bounties": [],
+  "bounties": [
+    {
+      "number": "100",
+      "title": "Draft HIP amendment: research-bound model identity, alpha admission and evidence-gated publication",
+      "url": "https://github.com/Paratii-Video/paratii-mediaplayer/issues/50",
+      "repo": "hanzoai/hips",
+      "repo_info": {
+        "full_name": "hanzoai/hips",
+        "stars": 5,
+        "forks": 6,
+        "open_issues": 33,
+        "created_at": "2026-08-25T02:21:11Z",
+        "pushed_at": "2026-12-07T20:44:19Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 9106,
+        "license": "MIT",
+        "closed_bounties": null,
+        "merged_prs": 54,
+        "human_merged_prs": 54,
+        "external_merged_prs": 54,
+        "contributors": 7
+      },
+      "labels": [
+        "help wanted",
+        "bounty",
+        "research"
+      ],
+      "created_at": "2026-12-08T08:32:45Z",
+      "updated_at": "2026-12-08T18:13:44Z",
+      "body_excerpt": "## Draft specification for review (not an assigned HIP number or ratified standard)\nExtend existing HIP-0511 (model families), HIP-1145 (experiment record), HIP-1334 (unified runtime), HIP-1105 (benchmark arena), HIP-1403 (autonomous research), HIP-1333 (train) and HIP-0007 (active inference). Reuse their API routes and objects; avoid parallel standards. Public interface only; no proprietary implementation, weights or data.\n### Model identity\nA model family registry MUST distinguish family, revision, upstream lineage/license, artifact digest, capability/output contract, runtime version and dep",
+      "analysis": {
+        "score": 48.0,
+        "amount": null,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "仅 3 条评论",
+          "近期有 54 个真人合并PR，仓库真实运作",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "属低门槛友好型任务",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    }
+  ],
   "pool": [
     {
       "number": "6239",
@@ -11,7 +61,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -20,9 +70,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -42,8 +92,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -58,7 +108,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -67,9 +117,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -89,8 +139,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -105,7 +155,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -114,9 +164,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -136,8 +186,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -152,7 +202,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -161,9 +211,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -183,8 +233,8 @@
         "reasons": [
           "金额 $75",
           "仅 2 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -199,7 +249,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -208,9 +258,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -230,8 +280,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -246,7 +296,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -255,9 +305,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -277,8 +327,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -293,7 +343,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -302,9 +352,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -324,8 +374,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -370,7 +420,7 @@
         "time_budget_min": 60,
         "reasons": [
           "金额 $75",
-          "6 条评论，竞争中等",
+          "10 条评论，竞争中等",
           "有 17 个真人合并PR",
           "21 天内有提交，项目活跃",
           "需求描述详实",
@@ -387,7 +437,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -396,9 +446,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -418,8 +468,8 @@
         "reasons": [
           "金额 $300",
           "仅 3 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -434,7 +484,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -443,9 +493,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -465,8 +515,8 @@
         "reasons": [
           "金额 $300",
           "仅 2 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -481,7 +531,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -490,9 +540,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -512,8 +562,8 @@
         "reasons": [
           "金额 $300",
           "仅 2 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -528,7 +578,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -537,9 +587,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -559,8 +609,8 @@
         "reasons": [
           "金额 $300",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -575,7 +625,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -584,9 +634,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -606,8 +656,8 @@
         "reasons": [
           "金额 $300",
           "仅 3 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -622,7 +672,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -631,9 +681,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -653,8 +703,8 @@
         "reasons": [
           "金额 $300",
           "仅 2 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -669,7 +719,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -678,9 +728,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -700,8 +750,8 @@
         "reasons": [
           "金额 $300",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -716,7 +766,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -725,9 +775,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -747,8 +797,8 @@
         "reasons": [
           "金额 $300",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -763,7 +813,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -772,9 +822,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -794,8 +844,8 @@
         "reasons": [
           "金额 $300",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -810,7 +860,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -819,9 +869,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -841,8 +891,8 @@
         "reasons": [
           "金额 $300",
           "仅 3 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -857,7 +907,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -866,9 +916,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -888,8 +938,8 @@
         "reasons": [
           "金额 $300",
           "仅 3 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -904,7 +954,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -913,9 +963,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -935,8 +985,8 @@
         "reasons": [
           "金额 $300",
           "仅 2 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -998,7 +1048,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1007,9 +1057,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1029,8 +1079,8 @@
         "reasons": [
           "金额 $75",
           "仅 2 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1045,7 +1095,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1054,9 +1104,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1076,8 +1126,8 @@
         "reasons": [
           "金额 $75",
           "仅 2 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1092,7 +1142,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1101,9 +1151,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1123,8 +1173,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1139,7 +1189,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1148,9 +1198,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1170,8 +1220,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1186,7 +1236,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1195,9 +1245,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1217,8 +1267,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1233,7 +1283,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1242,9 +1292,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1264,8 +1314,8 @@
         "reasons": [
           "金额 $75",
           "仅 1 条评论",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1280,7 +1330,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1289,9 +1339,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1311,8 +1361,8 @@
         "reasons": [
           "金额 $300",
           "11 条评论，竞争中等",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1327,7 +1377,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1336,9 +1386,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1358,8 +1408,8 @@
         "reasons": [
           "金额 $300",
           "9 条评论，竞争中等",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1374,7 +1424,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1383,9 +1433,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1405,8 +1455,8 @@
         "reasons": [
           "金额 $300",
           "7 条评论，竞争中等",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1421,7 +1471,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1430,9 +1480,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1452,8 +1502,8 @@
         "reasons": [
           "金额 $300",
           "4 条评论，竞争中等",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1468,7 +1518,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1477,9 +1527,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1499,8 +1549,8 @@
         "reasons": [
           "金额 $300",
           "4 条评论，竞争中等",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1516,17 +1566,17 @@
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
         "forks": 36,
-        "open_issues": 16,
+        "open_issues": 10,
         "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-08T04:24:35Z",
+        "pushed_at": "2026-12-08T17:17:58Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 712,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 9,
-        "human_merged_prs": 9,
-        "external_merged_prs": 9,
+        "merged_prs": 12,
+        "human_merged_prs": 12,
+        "external_merged_prs": 12,
         "contributors": 5
       },
       "labels": [
@@ -1546,7 +1596,7 @@
         "reasons": [
           "金额 $75",
           "36 条评论，竞争激烈",
-          "有 9 个真人合并PR",
+          "有 12 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -1563,17 +1613,17 @@
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
         "forks": 36,
-        "open_issues": 16,
+        "open_issues": 10,
         "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-08T04:24:35Z",
+        "pushed_at": "2026-12-08T17:17:58Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 712,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 9,
-        "human_merged_prs": 9,
-        "external_merged_prs": 9,
+        "merged_prs": 12,
+        "human_merged_prs": 12,
+        "external_merged_prs": 12,
         "contributors": 5
       },
       "labels": [
@@ -1593,7 +1643,7 @@
         "reasons": [
           "金额 $75",
           "25 条评论，竞争激烈",
-          "有 9 个真人合并PR",
+          "有 12 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -1610,17 +1660,17 @@
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
         "forks": 36,
-        "open_issues": 16,
+        "open_issues": 10,
         "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-08T04:24:35Z",
+        "pushed_at": "2026-12-08T17:17:58Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 712,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 9,
-        "human_merged_prs": 9,
-        "external_merged_prs": 9,
+        "merged_prs": 12,
+        "human_merged_prs": 12,
+        "external_merged_prs": 12,
         "contributors": 5
       },
       "labels": [
@@ -1640,7 +1690,7 @@
         "reasons": [
           "金额 $75",
           "16 条评论，竞争激烈",
-          "有 9 个真人合并PR",
+          "有 12 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -1656,7 +1706,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1665,9 +1715,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1687,8 +1737,8 @@
         "reasons": [
           "金额 $75",
           "6 条评论，竞争中等",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1733,60 +1783,13 @@
         "time_budget_min": 60,
         "reasons": [
           "金额 $75",
-          "22 条评论，竞争激烈",
+          "25 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=27/1 异常",
-          "0 天内有提交，项目活跃",
+          "1 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
-        ]
-      }
-    },
-    {
-      "number": "42",
-      "title": "Pass transport factories to viem's fallback",
-      "url": "https://github.com/ubiquity/stake.ubq.fi/issues/42",
-      "repo": "ubiquity/stake.ubq.fi",
-      "repo_info": {
-        "full_name": "ubiquity/stake.ubq.fi",
-        "stars": 1,
-        "forks": 36,
-        "open_issues": 16,
-        "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-08T04:24:35Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 705,
-        "license": null,
-        "closed_bounties": null,
-        "merged_prs": 9,
-        "human_merged_prs": 9,
-        "external_merged_prs": 9,
-        "contributors": 5
-      },
-      "labels": [
-        "Price: 75 USD",
-        "Time: <2 Hours",
-        "Priority: 1 (Normal)"
-      ],
-      "body_excerpt": "## Summary\n`dynamicRpcTransport` calls each transport with its parameters before handing the results to viem's `fallback`, so the array contains initialized transport results rather than transport factories. viem invokes each entry as a function while building the fallback client, which throws before any request is sent.\n\n## Trigger\nRun the app with differing primary and fallback RPC URLs (the default production `/rpc` plus public fallbacks); pool reads and public-client creation fail with `Type",
-      "analysis": {
-        "score": 20.1,
-        "amount": 75.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "中",
-        "time_budget_min": 120,
-        "reasons": [
-          "金额 $75",
-          "20 条评论，竞争激烈",
-          "有 9 个真人合并PR",
-          "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "🤖 标注 2 小时内可完成"
         ]
       }
     },
@@ -1798,7 +1801,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 47,
+        "forks": 46,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-07T07:29:47Z",
@@ -1807,9 +1810,9 @@
         "size_kb": 70146,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 51,
-        "human_merged_prs": 51,
-        "external_merged_prs": 51,
+        "merged_prs": 53,
+        "human_merged_prs": 53,
+        "external_merged_prs": 53,
         "contributors": 21
       },
       "labels": [
@@ -1829,8 +1832,8 @@
         "reasons": [
           "金额 $75",
           "14 条评论，竞争激烈",
-          "近期有 51 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "近期有 53 个真人合并PR，仓库真实运作",
+          "1 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -1877,7 +1880,7 @@
           "金额 $75",
           "56 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "0 天内有提交，项目活跃",
+          "1 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -1923,7 +1926,7 @@
           "金额 $75",
           "49 条评论，大概率已被抢",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "已 230 天无提交，项目停滞",
+          "已 231 天无提交，项目停滞",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -1970,7 +1973,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 263 天无提交，项目停滞",
+          "已 264 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2018,7 +2021,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 302 天无提交，项目停滞",
+          "已 303 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2032,7 +2035,7 @@
       "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
       "repo": "agent402-dev/agent402-toolkit",
       "amount": 100.0,
-      "trying_users": 15,
+      "trying_users": 17,
       "claimer_users": 10,
       "languages": [
         "TypeScript",
@@ -2042,8 +2045,39 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 14,
-        "open_issues": 2,
+        "forks": 28,
+        "open_issues": 19,
+        "created_at": "2026-11-19T05:10:21Z",
+        "pushed_at": "2026-12-07T02:24:15Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 3250,
+        "license": "Apache-2.0",
+        "closed_bounties": null,
+        "merged_prs": 2,
+        "human_merged_prs": 2,
+        "external_merged_prs": 2,
+        "contributors": 3
+      },
+      "rail": "opire_crypto"
+    },
+    {
+      "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arrives",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
+      "repo": "agent402-dev/agent402-toolkit",
+      "amount": 100.0,
+      "trying_users": 20,
+      "claimer_users": 14,
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "Python"
+      ],
+      "repo_info": {
+        "full_name": "agent402-dev/agent402-toolkit",
+        "stars": 0,
+        "forks": 28,
+        "open_issues": 19,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-07T02:24:15Z",
         "archived": false,
@@ -2100,8 +2134,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 14,
-        "open_issues": 2,
+        "forks": 28,
+        "open_issues": 19,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-07T02:24:15Z",
         "archived": false,
@@ -2159,7 +2193,7 @@
         "full_name": "flowese/UdioWrapper",
         "stars": 184,
         "forks": 94,
-        "open_issues": 47,
+        "open_issues": 46,
         "created_at": "2024-04-12T16:10:59Z",
         "pushed_at": "2024-07-22T17:47:47Z",
         "archived": false,
@@ -2196,18 +2230,6 @@
       ],
       "comments": 0,
       "body_excerpt": "The docs mostly tell one story (install, first data, find sites, read, levels, mobile, errors), but a few pages have grown one PR at a time, and some facts are written on several pages. That breaks the rule that each fact is on one page and the others link to it.\n\n**Facts written more than once**\n\n-"
-    },
-    {
-      "title": "ストアの「詳細な説明」に、SNS の投稿画面に入れる使い方と md の貼り付けを足す(v0.2.1 の提出の前に)",
-      "url": "https://github.com/shibuhachi-works/last-one-click/issues/300",
-      "repo": "shibuhachi-works/last-one-click",
-      "labels": [
-        "documentation",
-        "candidate",
-        "P1"
-      ],
-      "comments": 1,
-      "body_excerpt": "なぜ: 次の版(v0.2.1)を審査に出すときに貼る `extension/store/listing.md` の「詳細な説明」が note のことだけで、main に入った SNS(X・Threads・YouTube・Instagram・TikTok)の投稿画面に入れる使い方と、md の貼り付けが書かれていない。このまま貼ると、掲載ページから来た人に、できることの半分が見えない。\n狙い: 土台(掲載ページを読んだ人が、SNS にも使えると分かる。数字は直接は動かない)\n\n## 直し方\n\n- `extension/store/listing.md` の「## 詳細な説明」のコードブロックの中だ"
     },
     {
       "title": "Keep the Kargo name and work around the registries that are taken",
@@ -2395,6 +2417,16 @@
       ],
       "comments": 2,
       "body_excerpt": "## Goal\n\nAn MCP server whose job is teaching agents how to use OxDock: structured access to the language knowledge (commands, functions, value types, guards, scoping, runnable examples) instead of hoping the agent assembles it from raw files. Related but distinct from #153 (which serves script funct"
+    },
+    {
+      "title": "User guide: CREATE SCRIPT statements fail in DbVisualizer without block delimiters",
+      "url": "https://github.com/exasol/kafka-connector-extension/issues/300",
+      "repo": "exasol/kafka-connector-extension",
+      "labels": [
+        "documentation"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Problem\n\nThe user guide's `CREATE OR REPLACE JAVA SET SCRIPT … AS %scriptclass …; %jar …; /` statements fail when run in DbVisualizer (and other clients that split statements at `;`). The client sends the `%jar …;` line as a separate statement and Exasol answers:\n\n```\nsyntax error, unexpected inv"
     }
   ]
 }
