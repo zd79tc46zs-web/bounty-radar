@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T15:04:30+00:00",
-  "duration_sec": 132.0,
+  "generated_at": "2026-12-08T04:59:15+00:00",
+  "duration_sec": 135.7,
   "bounties": [],
   "pool": [
     {
@@ -372,7 +372,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "有 17 个真人合并PR",
-          "20 天内有提交，项目活跃",
+          "21 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -983,7 +983,7 @@
           "金额 $300",
           "23 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "20 天内有提交，项目活跃",
+          "21 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1516,18 +1516,18 @@
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
         "forks": 36,
-        "open_issues": 13,
+        "open_issues": 16,
         "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-07T14:37:04Z",
+        "pushed_at": "2026-12-08T04:24:35Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 568,
+        "size_kb": 705,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 6,
-        "human_merged_prs": 6,
-        "external_merged_prs": 6,
-        "contributors": 4
+        "merged_prs": 9,
+        "human_merged_prs": 9,
+        "external_merged_prs": 9,
+        "contributors": 5
       },
       "labels": [
         "Price: 75 USD",
@@ -1546,7 +1546,7 @@
         "reasons": [
           "金额 $75",
           "36 条评论，竞争激烈",
-          "有 6 个真人合并PR",
+          "有 9 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -1563,18 +1563,18 @@
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
         "forks": 36,
-        "open_issues": 13,
+        "open_issues": 16,
         "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-07T14:37:04Z",
+        "pushed_at": "2026-12-08T04:24:35Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 568,
+        "size_kb": 705,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 6,
-        "human_merged_prs": 6,
-        "external_merged_prs": 6,
-        "contributors": 4
+        "merged_prs": 9,
+        "human_merged_prs": 9,
+        "external_merged_prs": 9,
+        "contributors": 5
       },
       "labels": [
         "Price: 75 USD",
@@ -1592,8 +1592,8 @@
         "time_budget_min": 60,
         "reasons": [
           "金额 $75",
-          "15 条评论，竞争激烈",
-          "有 6 个真人合并PR",
+          "25 条评论，竞争激烈",
+          "有 9 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -1610,18 +1610,18 @@
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
         "forks": 36,
-        "open_issues": 13,
+        "open_issues": 16,
         "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-07T14:37:04Z",
+        "pushed_at": "2026-12-08T04:24:35Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 568,
+        "size_kb": 705,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 6,
-        "human_merged_prs": 6,
-        "external_merged_prs": 6,
-        "contributors": 4
+        "merged_prs": 9,
+        "human_merged_prs": 9,
+        "external_merged_prs": 9,
+        "contributors": 5
       },
       "labels": [
         "Price: 75 USD",
@@ -1640,7 +1640,7 @@
         "reasons": [
           "金额 $75",
           "16 条评论，竞争激烈",
-          "有 6 个真人合并PR",
+          "有 9 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -1709,7 +1709,7 @@
         "pushed_at": "2026-12-07T14:37:10Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 396,
+        "size_kb": 403,
         "license": null,
         "closed_bounties": null,
         "merged_prs": 23,
@@ -1752,18 +1752,18 @@
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
         "forks": 36,
-        "open_issues": 13,
+        "open_issues": 16,
         "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-07T14:37:04Z",
+        "pushed_at": "2026-12-08T04:24:35Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 568,
+        "size_kb": 705,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 6,
-        "human_merged_prs": 6,
-        "external_merged_prs": 6,
-        "contributors": 4
+        "merged_prs": 9,
+        "human_merged_prs": 9,
+        "external_merged_prs": 9,
+        "contributors": 5
       },
       "labels": [
         "Price: 75 USD",
@@ -1782,7 +1782,7 @@
         "reasons": [
           "金额 $75",
           "20 条评论，竞争激烈",
-          "有 6 个真人合并PR",
+          "有 9 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -1846,17 +1846,17 @@
         "full_name": "ubiquity/uusd.ubq.fi",
         "stars": 0,
         "forks": 36,
-        "open_issues": 12,
+        "open_issues": 11,
         "created_at": "2024-08-08T15:25:42Z",
-        "pushed_at": "2026-12-07T14:11:20Z",
+        "pushed_at": "2026-12-07T18:42:47Z",
         "archived": false,
         "watchers": 1,
-        "size_kb": 1981,
+        "size_kb": 2004,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 14,
-        "human_merged_prs": 14,
-        "external_merged_prs": 14,
+        "merged_prs": 15,
+        "human_merged_prs": 15,
+        "external_merged_prs": 15,
         "contributors": 8
       },
       "labels": [
@@ -1876,7 +1876,7 @@
         "reasons": [
           "金额 $75",
           "56 条评论，大概率已被抢",
-          "有 14 个真人合并PR",
+          "有 15 个真人合并PR",
           "0 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1923,7 +1923,7 @@
           "金额 $75",
           "49 条评论，大概率已被抢",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "已 229 天无提交，项目停滞",
+          "已 230 天无提交，项目停滞",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2018,7 +2018,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 301 天无提交，项目停滞",
+          "已 302 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2129,8 +2129,8 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 72,
-        "open_issues": 55,
+        "forks": 73,
+        "open_issues": 56,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
         "archived": false,
@@ -2198,26 +2198,15 @@
       "body_excerpt": "The docs mostly tell one story (install, first data, find sites, read, levels, mobile, errors), but a few pages have grown one PR at a time, and some facts are written on several pages. That breaks the rule that each fact is on one page and the others link to it.\n\n**Facts written more than once**\n\n-"
     },
     {
-      "title": "Spec: sub-byte enumerations omit `float4_e2m1` and packed extension types",
-      "url": "https://github.com/pgillet/hurray/issues/300",
-      "repo": "pgillet/hurray",
-      "labels": [
-        "documentation"
-      ],
-      "comments": 0,
-      "body_excerpt": "`memory-layout.md` enumerates the sub-byte element types in three places, and the list is the same each time:\n\n- § byte_offset: \"For sub-byte types (`bool`, `int4`, `uint4`, `int2`, `uint2`), `byte_offset` MUST point to a byte boundary.\"\n- § Element Address § Sub-Byte Types: \"For sub-byte types (`bo"
-    },
-    {
       "title": "ストアの「詳細な説明」に、SNS の投稿画面に入れる使い方と md の貼り付けを足す(v0.2.1 の提出の前に)",
       "url": "https://github.com/shibuhachi-works/last-one-click/issues/300",
       "repo": "shibuhachi-works/last-one-click",
       "labels": [
         "documentation",
-        "ready",
-        "worker:codex",
+        "candidate",
         "P1"
       ],
-      "comments": 0,
+      "comments": 1,
       "body_excerpt": "なぜ: 次の版(v0.2.1)を審査に出すときに貼る `extension/store/listing.md` の「詳細な説明」が note のことだけで、main に入った SNS(X・Threads・YouTube・Instagram・TikTok)の投稿画面に入れる使い方と、md の貼り付けが書かれていない。このまま貼ると、掲載ページから来た人に、できることの半分が見えない。\n狙い: 土台(掲載ページを読んだ人が、SNS にも使えると分かる。数字は直接は動かない)\n\n## 直し方\n\n- `extension/store/listing.md` の「## 詳細な説明」のコードブロックの中だ"
     },
     {
@@ -2395,6 +2384,17 @@
       ],
       "comments": 0,
       "body_excerpt": "## Outcome\n\nA PHP developer can use Phel for an everyday project task through Composer, including arguments, streams and failure status.\n\n## Acceptance scenario\n\nFrom a fresh Composer project, run a named Composer script that invokes a Phel JSON transformation, passes user arguments, reads stdin, wr"
+    },
+    {
+      "title": "research: MCP teaching server that embeds OxDock docs for agents",
+      "url": "https://github.com/jzombie/rust-oxdock/issues/300",
+      "repo": "jzombie/rust-oxdock",
+      "labels": [
+        "documentation",
+        "needs research"
+      ],
+      "comments": 2,
+      "body_excerpt": "## Goal\n\nAn MCP server whose job is teaching agents how to use OxDock: structured access to the language knowledge (commands, functions, value types, guards, scoping, runnable examples) instead of hoping the agent assembles it from raw files. Related but distinct from #153 (which serves script funct"
     }
   ]
 }

@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-07T15:04:30+00:00
-- 扫描耗时：132.0 秒
+- 生成时间：2026-12-08T04:59:15+00:00
+- 扫描耗时：135.7 秒
 - GitHub 赏金候选：**0** 条
 - 真实付费赏金池：**43** 条
 - Opire 平台赏金：**5** 条
@@ -79,7 +79,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Hour, Priority: 2 (Medium), Price: 75 USD
-- 判断依据：金额 $75；6 条评论，竞争中等；有 17 个真人合并PR；20 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；6 条评论，竞争中等；有 17 个真人合并PR；21 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P9. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
@@ -158,9 +158,7 @@
   - https://github.com/nanosandboxai/nanosandbox/issues/300
 - Docs: facts written on several pages, the release tag in four places, and the ta — `jmineau/uataq` (0 评论)
   - https://github.com/jmineau/uataq/issues/300
-- Spec: sub-byte enumerations omit `float4_e2m1` and packed extension types — `pgillet/hurray` (0 评论)
-  - https://github.com/pgillet/hurray/issues/300
-- ストアの「詳細な説明」に、SNS の投稿画面に入れる使い方と md の貼り付けを足す(v0.2.1 の提出の前に) — `shibuhachi-works/last-one-click` (0 评论)
+- ストアの「詳細な説明」に、SNS の投稿画面に入れる使い方と md の貼り付けを足す(v0.2.1 の提出の前に) — `shibuhachi-works/last-one-click` (1 评论)
   - https://github.com/shibuhachi-works/last-one-click/issues/300
 - Keep the Kargo name and work around the registries that are taken — `kargobuild/kargo` (0 评论)
   - https://github.com/kargobuild/kargo/issues/308
@@ -178,6 +176,8 @@
   - https://github.com/syntaxir/syntaxir/issues/309
 - Inbox README: update the routed-source list — `an0n-b1nary/evennia-contribs-staging` (0 评论)
   - https://github.com/an0n-b1nary/evennia-contribs-staging/issues/300
+- 參考 Anthropic document-skills（docx／pptx／xlsx／pdf）：OOXML 驗證器、pptxgenjs 陷阱、結構化簡報 — `PsychQuant/macdoc` (0 评论)
+  - https://github.com/PsychQuant/macdoc/issues/300
 
 ---
 
