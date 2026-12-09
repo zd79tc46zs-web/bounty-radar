@@ -1,9 +1,9 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-08T20:19:05+00:00
-- 扫描耗时：135.7 秒
+- 生成时间：2026-12-09T05:02:01+00:00
+- 扫描耗时：133.5 秒
 - GitHub 赏金候选：**1** 条
-- 真实付费赏金池：**42** 条
+- 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**20** 条
 
@@ -17,7 +17,7 @@
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
 - 仓库信号：★5 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-07T20:44:19Z
-- 判断依据：未标注金额；仅 3 条评论；近期有 54 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；仅 3 条评论；近期有 54 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -86,7 +86,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Hour, Priority: 2 (Medium), Price: 75 USD
-- 判断依据：金额 $75；10 条评论，竞争中等；有 17 个真人合并PR；21 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；10 条评论，竞争中等；有 17 个真人合并PR；22 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P9. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
@@ -146,17 +146,17 @@
 
 ## 三、Opire 平台赏金
 
-- **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 10 人 ｜ 尝试中 17 人
-  - https://github.com/agent402-dev/agent402-toolkit/issues/2
-- **Example: an agent framework buys a job with a seller bond and claims it when nothing arrives** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 14 人 ｜ 尝试中 20 人
+- **Example: an agent framework buys a job with a seller bond and claims it when nothing arrives** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 19 人 ｜ 尝试中 27 人
   - https://github.com/agent402-dev/agent402-toolkit/issues/26
+- **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 10 人 ｜ 尝试中 19 人
+  - https://github.com/agent402-dev/agent402-toolkit/issues/2
 - **c1work** — 100.0 USD ｜ `rodrigompy/bugb` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/rodrigompy/bugb/issues/1
 - **Example: pre-pay check of an x402 endpoint in a Mastra agent** — 50.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 9 人 ｜ 尝试中 13 人
   - https://github.com/agent402-dev/agent402-toolkit/issues/3
 - **research implementation for Windows** — 42.0 USD ｜ `radumarias/rencfs` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/radumarias/rencfs/issues/3
-- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 37 人 ｜ 尝试中 57 人
+- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 38 人 ｜ 尝试中 59 人
   - https://github.com/flowese/UdioWrapper/issues/7
 
 ## 四、需求信号（自建数字产品的选题来源）

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T20:19:05+00:00",
-  "duration_sec": 135.7,
+  "generated_at": "2026-12-09T05:02:01+00:00",
+  "duration_sec": 133.5,
   "bounties": [
     {
       "number": "100",
@@ -44,7 +44,7 @@
           "未标注金额",
           "仅 3 条评论",
           "近期有 54 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "1 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -422,7 +422,7 @@
           "金额 $75",
           "10 条评论，竞争中等",
           "有 17 个真人合并PR",
-          "21 天内有提交，项目活跃",
+          "22 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1033,7 +1033,7 @@
           "金额 $300",
           "23 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "21 天内有提交，项目活跃",
+          "22 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1558,53 +1558,6 @@
       }
     },
     {
-      "number": "45",
-      "title": "Apply the health-check deadline to response decoding",
-      "url": "https://github.com/ubiquity/stake.ubq.fi/issues/45",
-      "repo": "ubiquity/stake.ubq.fi",
-      "repo_info": {
-        "full_name": "ubiquity/stake.ubq.fi",
-        "stars": 1,
-        "forks": 36,
-        "open_issues": 10,
-        "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-08T17:17:58Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 712,
-        "license": null,
-        "closed_bounties": null,
-        "merged_prs": 12,
-        "human_merged_prs": 12,
-        "external_merged_prs": 12,
-        "contributors": 5
-      },
-      "labels": [
-        "Price: 75 USD",
-        "Time: <1 Hour",
-        "Priority: 2 (Medium)"
-      ],
-      "body_excerpt": "## Summary\nThe health check races only receipt of the response headers against its deadline. For a supported injected fetcher that ignores abort and returns headers but never finishes the body, the await on `response.json()` can hang forever, so the health check and the runtime initializer never move to the next candidate.\n\n## Trigger\nUse an injected fetcher that resolves with headers and a never-ending body; the health probe remains pending past its deadline.\n\n## Evidence (source-only)\n- `src/u",
-      "analysis": {
-        "score": 30.1,
-        "amount": 75.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "优",
-        "time_budget_min": 60,
-        "reasons": [
-          "金额 $75",
-          "36 条评论，竞争激烈",
-          "有 12 个真人合并PR",
-          "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "🤖 标注 60 分钟内可完成，适合挂机"
-        ]
-      }
-    },
-    {
       "number": "44",
       "title": "Dismiss reverted-receipt toasts when the status clears",
       "url": "https://github.com/ubiquity/stake.ubq.fi/issues/44",
@@ -1613,17 +1566,17 @@
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
         "forks": 36,
-        "open_issues": 10,
+        "open_issues": 6,
         "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-08T17:17:58Z",
+        "pushed_at": "2026-12-09T04:05:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 712,
+        "size_kb": 719,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 12,
-        "human_merged_prs": 12,
-        "external_merged_prs": 12,
+        "merged_prs": 14,
+        "human_merged_prs": 14,
+        "external_merged_prs": 14,
         "contributors": 5
       },
       "labels": [
@@ -1643,54 +1596,7 @@
         "reasons": [
           "金额 $75",
           "25 条评论，竞争激烈",
-          "有 12 个真人合并PR",
-          "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "🤖 标注 60 分钟内可完成，适合挂机"
-        ]
-      }
-    },
-    {
-      "number": "43",
-      "title": "Resolve the selected RPC when each request is made",
-      "url": "https://github.com/ubiquity/stake.ubq.fi/issues/43",
-      "repo": "ubiquity/stake.ubq.fi",
-      "repo_info": {
-        "full_name": "ubiquity/stake.ubq.fi",
-        "stars": 1,
-        "forks": 36,
-        "open_issues": 10,
-        "created_at": "2025-09-03T16:52:42Z",
-        "pushed_at": "2026-12-08T17:17:58Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 712,
-        "license": null,
-        "closed_bounties": null,
-        "merged_prs": 12,
-        "human_merged_prs": 12,
-        "external_merged_prs": 12,
-        "contributors": 5
-      },
-      "labels": [
-        "Price: 75 USD",
-        "Time: <1 Hour",
-        "Priority: 2 (Medium)"
-      ],
-      "body_excerpt": "## Summary\nThe runtime-selected RPC base URL is read inside the transport factory that viem calls once per client, and wagmi memoizes that client. Because the app renders before the health probe finishes, an already-created client keeps its original endpoint after the probe selects a fallback and continues hitting the slow or wrong-chain primary.\n\n## Trigger\nLoad the app with a failing primary RPC; after the probe resolves a fallback, the wallet client still requests the original endpoint.\n\n## E",
-      "analysis": {
-        "score": 30.1,
-        "amount": 75.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "优",
-        "time_budget_min": 60,
-        "reasons": [
-          "金额 $75",
-          "16 条评论，竞争激烈",
-          "有 12 个真人合并PR",
+          "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -2031,12 +1937,12 @@
   ],
   "opire": [
     {
-      "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent",
-      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
+      "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arrives",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
       "repo": "agent402-dev/agent402-toolkit",
       "amount": 100.0,
-      "trying_users": 17,
-      "claimer_users": 10,
+      "trying_users": 27,
+      "claimer_users": 19,
       "languages": [
         "TypeScript",
         "Rust",
@@ -2045,10 +1951,10 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 28,
-        "open_issues": 19,
+        "forks": 33,
+        "open_issues": 24,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-07T02:24:15Z",
+        "pushed_at": "2026-12-09T04:59:02Z",
         "archived": false,
         "watchers": 0,
         "size_kb": 3250,
@@ -2062,12 +1968,12 @@
       "rail": "opire_crypto"
     },
     {
-      "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arrives",
-      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
+      "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
       "repo": "agent402-dev/agent402-toolkit",
       "amount": 100.0,
-      "trying_users": 20,
-      "claimer_users": 14,
+      "trying_users": 19,
+      "claimer_users": 10,
       "languages": [
         "TypeScript",
         "Rust",
@@ -2076,10 +1982,10 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 28,
-        "open_issues": 19,
+        "forks": 33,
+        "open_issues": 24,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-07T02:24:15Z",
+        "pushed_at": "2026-12-09T04:59:02Z",
         "archived": false,
         "watchers": 0,
         "size_kb": 3250,
@@ -2134,10 +2040,10 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 28,
-        "open_issues": 19,
+        "forks": 33,
+        "open_issues": 24,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-07T02:24:15Z",
+        "pushed_at": "2026-12-09T04:59:02Z",
         "archived": false,
         "watchers": 0,
         "size_kb": 3250,
@@ -2184,8 +2090,8 @@
       "url": "https://github.com/flowese/UdioWrapper/issues/7",
       "repo": "flowese/UdioWrapper",
       "amount": 20.0,
-      "trying_users": 57,
-      "claimer_users": 37,
+      "trying_users": 59,
+      "claimer_users": 38,
       "languages": [
         "Python"
       ],
@@ -2193,7 +2099,7 @@
         "full_name": "flowese/UdioWrapper",
         "stars": 184,
         "forks": 94,
-        "open_issues": 46,
+        "open_issues": 47,
         "created_at": "2024-04-12T16:10:59Z",
         "pushed_at": "2024-07-22T17:47:47Z",
         "archived": false,
