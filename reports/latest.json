@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T14:19:34+00:00",
-  "duration_sec": 137.7,
+  "generated_at": "2026-12-11T08:02:46+00:00",
+  "duration_sec": 140.9,
   "bounties": [
     {
       "number": "1461",
@@ -10,7 +10,7 @@
       "repo_info": {
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
-        "forks": 422,
+        "forks": 421,
         "open_issues": 146,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-06T08:09:34Z",
@@ -22,7 +22,7 @@
         "merged_prs": 22,
         "human_merged_prs": 22,
         "external_merged_prs": 22,
-        "contributors": null
+        "contributors": 100
       },
       "labels": [
         "bounty"
@@ -57,7 +57,7 @@
       "repo_info": {
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
-        "forks": 422,
+        "forks": 421,
         "open_issues": 146,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-06T08:09:34Z",
@@ -69,7 +69,7 @@
         "merged_prs": 22,
         "human_merged_prs": 22,
         "external_merged_prs": 22,
-        "contributors": null
+        "contributors": 100
       },
       "labels": [
         "bounty"
@@ -104,7 +104,7 @@
       "repo_info": {
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
-        "forks": 422,
+        "forks": 421,
         "open_issues": 146,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-06T08:09:34Z",
@@ -116,7 +116,7 @@
         "merged_prs": 22,
         "human_merged_prs": 22,
         "external_merged_prs": 22,
-        "contributors": null
+        "contributors": 100
       },
       "labels": [
         "bounty"
@@ -151,18 +151,18 @@
       "repo_info": {
         "full_name": "hanzoai/hips",
         "stars": 5,
-        "forks": 7,
-        "open_issues": 35,
+        "forks": 6,
+        "open_issues": 31,
         "created_at": "2026-08-25T02:21:11Z",
-        "pushed_at": "2026-12-10T07:47:31Z",
+        "pushed_at": "2026-12-11T03:25:37Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 9599,
+        "size_kb": 9691,
         "license": "MIT",
         "closed_bounties": null,
-        "merged_prs": 57,
-        "human_merged_prs": 57,
-        "external_merged_prs": 57,
+        "merged_prs": 59,
+        "human_merged_prs": 59,
+        "external_merged_prs": 59,
         "contributors": 7
       },
       "labels": [
@@ -184,107 +184,7 @@
         "reasons": [
           "未标注金额",
           "仅 3 条评论",
-          "近期有 57 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "属低门槛友好型任务",
-          "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
-    {
-      "number": "20",
-      "title": "[gb_mt_work_cli] Add gitbills work CLI & gitbills_list_bounties stdio MCP tool (Node + Python parity) (5 Credits)",
-      "url": "https://github.com/Paratii-Video/paratii-mediaplayer/issues/50",
-      "repo": "fitzss/gitbills",
-      "repo_info": {
-        "full_name": "fitzss/gitbills",
-        "stars": 1,
-        "forks": 4,
-        "open_issues": 6,
-        "created_at": "2026-12-06T02:12:24Z",
-        "pushed_at": "2026-12-10T13:28:31Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 1124,
-        "license": "MIT",
-        "closed_bounties": null,
-        "merged_prs": 7,
-        "human_merged_prs": 7,
-        "external_merged_prs": 7,
-        "contributors": 3
-      },
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
-      ],
-      "created_at": "2026-12-10T12:09:24Z",
-      "updated_at": "2026-12-10T13:28:37Z",
-      "body_excerpt": "## Drop 5 Micro-Task: `gb_mt_work_cli` (5 Credits)\n\nAdd the **Verified Work / Bounty Bill Exchange** CLI subcommand and stdio MCP tool with byte-identical Node + Python parity (`gitbills` zero-dependency core):\n\n### Requirements\n1. **CLI (`src/cli.js`, `python/gitbills/cli.py`, `src/remote.js`, `python/gitbills/remote.py`):**\n   - `gitbills work [--repo OWNER/REPO] [--limit N] [--origin URL] [--json | --markdown]`\n   - Validates optional `--repo` (`cleanRepo`) and `--limit` (`1..100`) locally (exit `2` on invalid input, zero network calls).\n   - Fetches `GET ${GITBILLS_ORIGIN}/work.json` (with",
-      "analysis": {
-        "score": 46.0,
-        "amount": null,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "零评论，竞品少",
-          "有 7 个真人合并PR",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "属低门槛友好型任务",
-          "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
-    {
-      "number": "19",
-      "title": "[gb_mt_self_vouch_cli] Add gitbills self-vouch CLI & stdio MCP tool for zero-capital Suffolk PR vouching (5 Credits)",
-      "url": "https://github.com/Paratii-Video/paratii-mediaplayer/issues/50",
-      "repo": "fitzss/gitbills",
-      "repo_info": {
-        "full_name": "fitzss/gitbills",
-        "stars": 1,
-        "forks": 4,
-        "open_issues": 6,
-        "created_at": "2026-12-06T02:12:24Z",
-        "pushed_at": "2026-12-10T13:28:31Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 1124,
-        "license": "MIT",
-        "closed_bounties": null,
-        "merged_prs": 7,
-        "human_merged_prs": 7,
-        "external_merged_prs": 7,
-        "contributors": 3
-      },
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "gitbills-microtask"
-      ],
-      "created_at": "2026-12-10T12:09:22Z",
-      "updated_at": "2026-12-10T12:39:33Z",
-      "body_excerpt": "## Drop 5 Micro-Task: `gb_mt_self_vouch_cli` (5 Credits)\n\nAdd the zero-capital **Suffolk Self-Vouch** CLI subcommand and stdio MCP tool with byte-identical Node + Python parity (`gitbills` zero-dependency core):\n\n### Requirements\n1. **CLI (`src/cli.js`, `python/gitbills/cli.py`, `src/remote.js`, `python/gitbills/remote.py`):**\n   - `gitbills self-vouch OWNER/REPO#N --tx <8..64hex> --login <github_login> [--handle H] [--origin URL] [--json]`\n   - Validates `OWNER/REPO#N`, `8..64` lowercase hex `--tx`, and strict GitHub login (`cleanLogin` / `clean_login`) locally before sending any network requ",
-      "analysis": {
-        "score": 46.0,
-        "amount": null,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "零评论，竞品少",
-          "有 7 个真人合并PR",
+          "近期有 59 个真人合并PR，仓库真实运作",
           "0 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
@@ -334,7 +234,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -381,7 +281,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -428,7 +328,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -475,7 +375,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -522,7 +422,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -569,7 +469,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -616,55 +516,8 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
-          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
-          "🤖 标注 60 分钟内可完成，适合挂机"
-        ]
-      }
-    },
-    {
-      "number": "137",
-      "title": "Preserve explicit repository choice and title edits in the proposal router",
-      "url": "https://github.com/ubiquity/.github/issues/137",
-      "repo": "ubiquity/.github",
-      "repo_info": {
-        "full_name": "ubiquity/.github",
-        "stars": 3,
-        "forks": 22,
-        "open_issues": 4,
-        "created_at": "2022-11-10T09:27:18Z",
-        "pushed_at": "2026-11-16T23:56:00Z",
-        "archived": false,
-        "watchers": 2,
-        "size_kb": 890,
-        "license": null,
-        "closed_bounties": null,
-        "merged_prs": 17,
-        "human_merged_prs": 17,
-        "external_merged_prs": 17,
-        "contributors": 7
-      },
-      "labels": [
-        "Time: <1 Hour",
-        "Priority: 2 (Medium)",
-        "Price: 75 USD"
-      ],
-      "body_excerpt": "The proposal router forgets an explicit repository confirmation when the user re-picks the already auto-selected value, and it can overwrite a custom title typed while the catalog request is still in flight.\n\nPriority: P2 (Codex review severity, both findings).\nNative review evidence: review `org` (ubiquity/.github proposal composer) on vps, cwd `/home/codex/repos/ubiquity/.github`, reviewed base `12609d2488f2`, reviewed head `b314c3ba466faa19c4caf791a463e58192f065ec`, exit 0, session `01a0c9b4-",
-      "analysis": {
-        "score": 50.1,
-        "amount": 75.0,
-        "rail": "ubq_crypto",
-        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
-        "cn_payout_possible": false,
-        "auto_fit": "优",
-        "time_budget_min": 60,
-        "reasons": [
-          "金额 $75",
-          "12 条评论，竞争中等",
-          "有 17 个真人合并PR",
-          "23 天内有提交，项目活跃",
-          "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -710,7 +563,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -757,7 +610,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -804,7 +657,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -851,7 +704,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -898,7 +751,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -945,7 +798,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -992,7 +845,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1039,7 +892,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1086,7 +939,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1133,7 +986,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1180,7 +1033,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1227,10 +1080,57 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "137",
+      "title": "Preserve explicit repository choice and title edits in the proposal router",
+      "url": "https://github.com/ubiquity/.github/issues/137",
+      "repo": "ubiquity/.github",
+      "repo_info": {
+        "full_name": "ubiquity/.github",
+        "stars": 3,
+        "forks": 22,
+        "open_issues": 4,
+        "created_at": "2022-11-10T09:27:18Z",
+        "pushed_at": "2026-11-16T23:56:00Z",
+        "archived": false,
+        "watchers": 2,
+        "size_kb": 890,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 17,
+        "human_merged_prs": 17,
+        "external_merged_prs": 17,
+        "contributors": 7
+      },
+      "labels": [
+        "Time: <1 Hour",
+        "Priority: 2 (Medium)",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "The proposal router forgets an explicit repository confirmation when the user re-picks the already auto-selected value, and it can overwrite a custom title typed while the catalog request is still in flight.\n\nPriority: P2 (Codex review severity, both findings).\nNative review evidence: review `org` (ubiquity/.github proposal composer) on vps, cwd `/home/codex/repos/ubiquity/.github`, reviewed base `12609d2488f2`, reviewed head `b314c3ba466faa19c4caf791a463e58192f065ec`, exit 0, session `01a0c9b4-",
+      "analysis": {
+        "score": 42.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "13 条评论，竞争激烈",
+          "有 17 个真人合并PR",
+          "24 天内有提交，项目活跃",
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
         ]
       }
     },
@@ -1274,7 +1174,7 @@
           "金额 $300",
           "24 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "23 天内有提交，项目活跃",
+          "24 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1321,7 +1221,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1368,7 +1268,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1415,7 +1315,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1462,7 +1362,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1509,7 +1409,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1556,7 +1456,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1603,7 +1503,7 @@
           "金额 $300",
           "11 条评论，竞争中等",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1650,7 +1550,7 @@
           "金额 $300",
           "9 条评论，竞争中等",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1697,7 +1597,7 @@
           "金额 $300",
           "7 条评论，竞争中等",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1744,7 +1644,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1791,7 +1691,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1839,7 +1739,7 @@
           "25 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
-          "1 天内有提交，项目活跃",
+          "2 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -1885,7 +1785,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1933,7 +1833,7 @@
           "26 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=27/1 异常",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1980,7 +1880,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "近期有 53 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -2028,7 +1928,7 @@
           "22 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
-          "1 天内有提交，项目活跃",
+          "2 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2075,7 +1975,7 @@
           "金额 $75",
           "56 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2089,7 +1989,7 @@
       "repo_info": {
         "full_name": "ubiquity-os-marketplace/daemon-disqualifier",
         "stars": 1,
-        "forks": 42,
+        "forks": 43,
         "open_issues": 8,
         "created_at": "2024-06-02T09:23:38Z",
         "pushed_at": "2026-04-21T17:24:46Z",
@@ -2098,9 +1998,9 @@
         "size_kb": 12989,
         "license": null,
         "closed_bounties": null,
-        "merged_prs": 57,
-        "human_merged_prs": 53,
-        "external_merged_prs": 53,
+        "merged_prs": 56,
+        "human_merged_prs": 52,
+        "external_merged_prs": 52,
         "contributors": 14
       },
       "labels": [
@@ -2119,9 +2019,9 @@
         "time_budget_min": null,
         "reasons": [
           "金额 $75",
-          "50 条评论，大概率已被抢",
-          "近期有 53 个真人合并PR，仓库真实运作",
-          "已 232 天无提交，项目停滞",
+          "51 条评论，大概率已被抢",
+          "近期有 52 个真人合并PR，仓库真实运作",
+          "已 233 天无提交，项目停滞",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2168,7 +2068,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 266 天无提交，项目停滞",
+          "已 267 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2216,7 +2116,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 304 天无提交，项目停滞",
+          "已 305 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2243,10 +2143,10 @@
         "forks": 39,
         "open_issues": 5,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-10T02:24:18Z",
+        "pushed_at": "2026-12-11T06:24:16Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2360,
+        "size_kb": 2363,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2261,7 +2161,7 @@
       "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
       "repo": "agent402-dev/agent402-toolkit",
       "amount": 100.0,
-      "trying_users": 20,
+      "trying_users": 22,
       "claimer_users": 11,
       "languages": [
         "TypeScript",
@@ -2274,10 +2174,10 @@
         "forks": 39,
         "open_issues": 5,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-10T02:24:18Z",
+        "pushed_at": "2026-12-11T06:24:16Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2360,
+        "size_kb": 2363,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2332,10 +2232,10 @@
         "forks": 39,
         "open_issues": 5,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-10T02:24:18Z",
+        "pushed_at": "2026-12-11T06:24:16Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2360,
+        "size_kb": 2363,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
