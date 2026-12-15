@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T13:56:22+00:00",
-  "duration_sec": 131.2,
+  "generated_at": "2026-12-15T12:37:13+00:00",
+  "duration_sec": 135.3,
   "bounties": [
     {
       "number": "1466",
@@ -11,7 +11,7 @@
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
         "forks": 421,
-        "open_issues": 146,
+        "open_issues": 147,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-13T04:54:01Z",
         "archived": false,
@@ -42,7 +42,7 @@
           "未标注金额",
           "零评论，竞品少",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "1 天内有提交，项目活跃",
+          "2 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -58,7 +58,7 @@
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
         "forks": 421,
-        "open_issues": 146,
+        "open_issues": 147,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-13T04:54:01Z",
         "archived": false,
@@ -89,7 +89,7 @@
           "未标注金额",
           "零评论，竞品少",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "1 天内有提交，项目活跃",
+          "2 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -105,7 +105,7 @@
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
         "forks": 421,
-        "open_issues": 146,
+        "open_issues": 147,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-13T04:54:01Z",
         "archived": false,
@@ -136,7 +136,7 @@
           "未标注金额",
           "仅 1 条评论",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "1 天内有提交，项目活跃",
+          "2 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -152,7 +152,7 @@
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
         "forks": 421,
-        "open_issues": 146,
+        "open_issues": 147,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-13T04:54:01Z",
         "archived": false,
@@ -183,7 +183,7 @@
           "未标注金额",
           "仅 1 条评论",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "1 天内有提交，项目活跃",
+          "2 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -197,19 +197,19 @@
       "repo": "baserow/baserow",
       "repo_info": {
         "full_name": "baserow/baserow",
-        "stars": 6556,
-        "forks": 813,
-        "open_issues": 1220,
+        "stars": 6560,
+        "forks": 812,
+        "open_issues": 1218,
         "created_at": "2020-07-20T09:32:04Z",
-        "pushed_at": "2026-12-14T13:47:51Z",
+        "pushed_at": "2026-12-15T12:28:25Z",
         "archived": false,
         "watchers": 46,
-        "size_kb": 304706,
+        "size_kb": 305483,
         "license": "NOASSERTION",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 98,
-        "human_merged_prs": 85,
-        "external_merged_prs": 85,
+        "human_merged_prs": 94,
+        "external_merged_prs": 94,
         "contributors": 54
       },
       "labels": [
@@ -230,9 +230,65 @@
         "reasons": [
           "未标注金额",
           "仅 1 条评论",
-          "近期有 85 个真人合并PR，仓库真实运作",
+          "近期有 94 个真人合并PR，仓库真实运作",
           "0 天内有提交，项目活跃",
           "需求描述详实",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "39",
+      "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
+      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
+      "repo": "XHToken/Spark-X2.6",
+      "repo_info": {
+        "full_name": "XHToken/Spark-X2.6",
+        "stars": 959,
+        "forks": 137,
+        "open_issues": 23,
+        "created_at": "2026-08-24T06:36:40Z",
+        "pushed_at": "2026-12-04T09:46:21Z",
+        "archived": false,
+        "watchers": 7,
+        "size_kb": 11631,
+        "license": "Apache-2.0",
+        "closed_bounties": null,
+        "merged_prs": null,
+        "human_merged_prs": null,
+        "external_merged_prs": null,
+        "contributors": 2
+      },
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "HER Hack-Astron",
+        "reward",
+        "bounty",
+        "area/community",
+        "priority/p2",
+        "effort/unknown",
+        "risk/unknown",
+        "triage/core"
+      ],
+      "created_at": "2026-12-15T09:54:13Z",
+      "updated_at": "2026-12-15T10:10:26Z",
+      "body_excerpt": "## HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge\n\nA sensor goes quiet for ten minutes. When readings return, a student looking at the display asks, “Did the room cool down, or did the sensor stop reporting?” Build something that helps a person answer a question like this on hardware you can test.\n\nChoose a physical device, a user and one result they can check. Use a skill from [SkillHub][market] to guide the task and locally run an official Spark-X2.6 model or a derivative of one for one identifiable step. Spark can run on the device itself or on a local computer connected to it. Sh",
+      "analysis": {
+        "score": 50.0,
+        "amount": null,
+        "rail": "paypal",
+        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
+        "cn_payout_possible": true,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "零评论，竞品少",
+          "11 天内有提交，项目活跃",
+          "需求描述详实",
+          "属低门槛友好型任务",
+          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
       }
@@ -245,8 +301,8 @@
       "repo_info": {
         "full_name": "bshelby88/raen-bounties",
         "stars": 0,
-        "forks": 12,
-        "open_issues": 17,
+        "forks": 13,
+        "open_issues": 19,
         "created_at": "2026-11-10T20:01:56Z",
         "pushed_at": "2026-11-17T03:00:19Z",
         "archived": false,
@@ -278,7 +334,7 @@
           "未标注金额",
           "零评论，竞品少",
           "有 5 个真人合并PR",
-          "27 天内有提交，项目活跃",
+          "28 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -1752,7 +1808,7 @@
       "repo_info": {
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
-        "forks": 36,
+        "forks": 37,
         "open_issues": 5,
         "created_at": "2025-09-03T16:52:42Z",
         "pushed_at": "2026-12-09T04:05:09Z",
@@ -1782,10 +1838,10 @@
         "time_budget_min": 60,
         "reasons": [
           "金额 $75",
-          "27 条评论，竞争激烈",
+          "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
-          "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
-          "5 天内有提交，项目活跃",
+          "🚨 刷量/农场特征：零关注者、fork/star=37/1 异常",
+          "6 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -1879,7 +1935,7 @@
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=29/1 异常",
-          "6 天内有提交，项目活跃",
+          "7 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1973,7 +2029,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -1987,7 +2043,7 @@
       "repo_info": {
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
-        "forks": 36,
+        "forks": 37,
         "open_issues": 5,
         "created_at": "2025-09-03T16:52:42Z",
         "pushed_at": "2026-12-09T04:05:09Z",
@@ -2019,8 +2075,8 @@
           "金额 $300",
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
-          "🚨 刷量/农场特征：零关注者、fork/star=36/1 异常",
-          "5 天内有提交，项目活跃",
+          "🚨 刷量/农场特征：零关注者、fork/star=37/1 异常",
+          "6 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2035,8 +2091,8 @@
       "repo_info": {
         "full_name": "ubiquity/uusd.ubq.fi",
         "stars": 0,
-        "forks": 36,
-        "open_issues": 11,
+        "forks": 37,
+        "open_issues": 12,
         "created_at": "2024-08-08T15:25:42Z",
         "pushed_at": "2026-12-13T11:50:58Z",
         "archived": false,
@@ -2067,7 +2123,7 @@
           "金额 $75",
           "57 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "1 天内有提交，项目活跃",
+          "2 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2114,7 +2170,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 270 天无提交，项目停滞",
+          "已 271 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2162,7 +2218,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 308 天无提交，项目停滞",
+          "已 309 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2186,7 +2242,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 41,
+        "forks": 42,
         "open_issues": 8,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-12T12:44:52Z",
@@ -2217,7 +2273,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 41,
+        "forks": 42,
         "open_issues": 8,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-12T12:44:52Z",
@@ -2265,7 +2321,7 @@
       "url": "https://github.com/agent402-dev/agent402-toolkit/issues/3",
       "repo": "agent402-dev/agent402-toolkit",
       "amount": 50.0,
-      "trying_users": 13,
+      "trying_users": 14,
       "claimer_users": 9,
       "languages": [
         "TypeScript",
@@ -2275,7 +2331,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 41,
+        "forks": 42,
         "open_issues": 8,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-12T12:44:52Z",
@@ -2304,7 +2360,7 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 74,
+        "forks": 75,
         "open_issues": 57,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
@@ -2325,7 +2381,7 @@
       "url": "https://github.com/flowese/UdioWrapper/issues/7",
       "repo": "flowese/UdioWrapper",
       "amount": 20.0,
-      "trying_users": 61,
+      "trying_users": 62,
       "claimer_users": 39,
       "languages": [
         "Python"

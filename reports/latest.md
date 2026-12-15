@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-14T13:56:22+00:00
-- 扫描耗时：131.2 秒
-- GitHub 赏金候选：**6** 条
+- 生成时间：2026-12-15T12:37:13+00:00
+- 扫描耗时：135.3 秒
+- GitHub 赏金候选：**7** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -17,7 +17,7 @@
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 23 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；零评论，竞品少；近期有 23 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 2. [[BOUNTY] Suggestion #1311](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
@@ -25,7 +25,7 @@
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 23 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；零评论，竞品少；近期有 23 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [[BOUNTY] Suggestion #1357](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
@@ -33,7 +33,7 @@
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 23 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；仅 1 条评论；近期有 23 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 4. [[BOUNTY] Suggestion #1359](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
@@ -41,23 +41,31 @@
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 23 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；仅 1 条评论；近期有 23 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 5. [Button field: run code action](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
 - **可信度评分**：51.0/100 ｜ 仓库：`baserow/baserow`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★6556 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-14T13:47:51Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 85 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★6560 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-15T12:28:25Z
+- 判断依据：未标注金额；仅 1 条评论；近期有 94 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
-### 6. [BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 6. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+
+- **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
+- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
+- **大陆可收款**：✅ 是
+- 仓库信号：★959 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-04T09:46:21Z
+- 判断依据：未标注金额；零评论，竞品少；11 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+
+### 7. [BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
 - **可信度评分**：46.0/100 ｜ 仓库：`bshelby88/raen-bounties`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
 - 仓库信号：★0 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-17T03:00:19Z
-- 判断依据：未标注金额；零评论，竞品少；有 5 个真人合并PR；27 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；零评论，竞品少；有 5 个真人合并PR；28 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -192,11 +200,11 @@
   - https://github.com/agent402-dev/agent402-toolkit/issues/2
 - **c1work** — 100.0 USD ｜ `rodrigompy/bugb` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/rodrigompy/bugb/issues/1
-- **Example: pre-pay check of an x402 endpoint in a Mastra agent** — 50.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 9 人 ｜ 尝试中 13 人
+- **Example: pre-pay check of an x402 endpoint in a Mastra agent** — 50.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 9 人 ｜ 尝试中 14 人
   - https://github.com/agent402-dev/agent402-toolkit/issues/3
 - **research implementation for Windows** — 42.0 USD ｜ `radumarias/rencfs` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/radumarias/rencfs/issues/3
-- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 39 人 ｜ 尝试中 61 人
+- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 39 人 ｜ 尝试中 62 人
   - https://github.com/flowese/UdioWrapper/issues/7
 
 ## 四、需求信号（自建数字产品的选题来源）
