@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T06:07:27+00:00",
-  "duration_sec": 69.7,
+  "generated_at": "2026-12-16T18:52:57+00:00",
+  "duration_sec": 70.7,
   "bounties": [
     {
       "number": "1466",
@@ -11,7 +11,7 @@
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
         "forks": 420,
-        "open_issues": 148,
+        "open_issues": 149,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-13T04:54:01Z",
         "archived": false,
@@ -59,7 +59,7 @@
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
         "forks": 420,
-        "open_issues": 148,
+        "open_issues": 149,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-13T04:54:01Z",
         "archived": false,
@@ -105,14 +105,14 @@
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
-        "stars": 169,
+        "stars": 170,
         "forks": 27,
-        "open_issues": 10,
+        "open_issues": 11,
         "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-15T16:49:54Z",
+        "pushed_at": "2026-12-16T12:30:17Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 62769,
+        "size_kb": 63012,
         "license": "GPL-3.0",
         "closed_bounties": null,
         "merged_prs": 92,
@@ -153,7 +153,7 @@
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
         "stars": 960,
-        "forks": 138,
+        "forks": 139,
         "open_issues": 23,
         "created_at": "2026-08-24T06:36:40Z",
         "pushed_at": "2026-12-04T09:46:21Z",
@@ -193,7 +193,7 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
@@ -243,7 +243,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -292,7 +292,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -341,7 +341,7 @@
           "金额 $400",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -397,24 +397,72 @@
       }
     },
     {
+      "number": "6777",
+      "title": "[Bounty] `argument rejected schema` — answer 2 linked question(s)",
+      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
+      "repo": "Ikalus1988/MisakaNet",
+      "repo_info": {
+        "full_name": "Ikalus1988/MisakaNet",
+        "stars": 548,
+        "forks": 235,
+        "open_issues": 478,
+        "created_at": "2026-04-29T15:16:22Z",
+        "pushed_at": "2026-12-16T15:37:19Z",
+        "archived": false,
+        "watchers": 26,
+        "size_kb": 142994,
+        "license": "Apache-2.0",
+        "closed_bounties": 328,
+        "merged_prs": 95,
+        "human_merged_prs": 92,
+        "external_merged_prs": 1,
+        "contributors": 87
+      },
+      "labels": [
+        "bounty"
+      ],
+      "created_at": "2026-12-16T17:40:42Z",
+      "updated_at": "2026-12-16T17:52:47Z",
+      "body_excerpt": "<!-- misakanet-question-bounty:anchor-6208 -->\n# [Bounty] `argument rejected schema` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #6208 — [Question] The Gmail read-email connector call rejected the argument name `email_id` becaus\n- #6388 — [Question] Calling the MCP tool cordis_inspect_query with platform=c",
+      "analysis": {
+        "score": 45.0,
+        "amount": null,
+        "rail": "opire_crypto",
+        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
+        "cn_payout_possible": false,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "零评论，竞品少",
+          "近期有 92 个真人合并PR，仓库真实运作",
+          "历史结清 328 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
       "number": "6715",
       "title": "[Bounty] `appropriate shell way` — answer 2 linked question(s)",
       "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
       "repo": "Ikalus1988/MisakaNet",
       "repo_info": {
         "full_name": "Ikalus1988/MisakaNet",
-        "stars": 547,
+        "stars": 548,
         "forks": 235,
-        "open_issues": 494,
+        "open_issues": 478,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-16T06:05:17Z",
+        "pushed_at": "2026-12-16T15:37:19Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 140260,
+        "size_kb": 142994,
         "license": "Apache-2.0",
-        "closed_bounties": 325,
-        "merged_prs": 96,
-        "human_merged_prs": 93,
+        "closed_bounties": 328,
+        "merged_prs": 95,
+        "human_merged_prs": 92,
         "external_merged_prs": 1,
         "contributors": 87
       },
@@ -435,8 +483,8 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "近期有 93 个真人合并PR，仓库真实运作",
-          "历史结清 325 笔赏金",
+          "近期有 92 个真人合并PR，仓库真实运作",
+          "历史结清 328 笔赏金",
           "0 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
@@ -451,18 +499,18 @@
       "repo": "Ikalus1988/MisakaNet",
       "repo_info": {
         "full_name": "Ikalus1988/MisakaNet",
-        "stars": 547,
+        "stars": 548,
         "forks": 235,
-        "open_issues": 494,
+        "open_issues": 478,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-16T06:05:17Z",
+        "pushed_at": "2026-12-16T15:37:19Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 140260,
+        "size_kb": 142994,
         "license": "Apache-2.0",
-        "closed_bounties": 325,
-        "merged_prs": 96,
-        "human_merged_prs": 93,
+        "closed_bounties": 328,
+        "merged_prs": 95,
+        "human_merged_prs": 92,
         "external_merged_prs": 1,
         "contributors": 87
       },
@@ -483,8 +531,8 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "近期有 93 个真人合并PR，仓库真实运作",
-          "历史结清 325 笔赏金",
+          "近期有 92 个真人合并PR，仓库真实运作",
+          "历史结清 328 笔赏金",
           "0 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
@@ -534,7 +582,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -581,7 +629,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -628,7 +676,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -675,7 +723,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -722,7 +770,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -769,7 +817,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -816,7 +864,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -863,7 +911,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -910,7 +958,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -957,7 +1005,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1004,7 +1052,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1051,7 +1099,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1098,7 +1146,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1145,7 +1193,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1192,7 +1240,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1239,7 +1287,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1286,7 +1334,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1333,7 +1381,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1380,7 +1428,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1427,7 +1475,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1474,7 +1522,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1521,7 +1569,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1568,7 +1616,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1615,7 +1663,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1662,7 +1710,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1709,7 +1757,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1756,7 +1804,7 @@
           "金额 $300",
           "11 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1803,7 +1851,7 @@
           "金额 $300",
           "9 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1850,7 +1898,7 @@
           "金额 $300",
           "7 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1897,7 +1945,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1944,7 +1992,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -2038,7 +2086,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2086,7 +2134,7 @@
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=29/1 异常",
-          "8 天内有提交，项目活跃",
+          "9 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -2133,7 +2181,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -2180,7 +2228,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2274,7 +2322,7 @@
           "金额 $75",
           "57 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2321,7 +2369,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 271 天无提交，项目停滞",
+          "已 272 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2393,7 +2441,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 43,
+        "forks": 44,
         "open_issues": 9,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-16T01:42:35Z",
@@ -2424,7 +2472,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 43,
+        "forks": 44,
         "open_issues": 9,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-16T01:42:35Z",
@@ -2482,7 +2530,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 43,
+        "forks": 44,
         "open_issues": 9,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-16T01:42:35Z",
@@ -2590,18 +2638,6 @@
       ],
       "comments": 0,
       "body_excerpt": "## Description\nThe first pull request says 'No baseline found' and shows every function as new. New users think something is broken, and it is their first impression of the tool.\n\n## Requirements and context\nThe note is written in `resolveCachedBaseline`. The same text is used whether the project wa"
-    },
-    {
-      "title": "gmail: `in:all`, `in:read`, `in:drafts` and `label:anywhere` are read as names of labels, so each matches nothing and its `-` form everything",
-      "url": "https://github.com/brekkylab/backlot/issues/1930",
-      "repo": "brekkylab/backlot",
-      "labels": [
-        "good first issue",
-        "help wanted",
-        "fidelity"
-      ],
-      "comments": 0,
-      "body_excerpt": "Found while measuring Gmail's `in:` searches on 2026-12-15.\n\n**Source and commit** — `gmail`, `main` at `4c899e54`. `_gmail_op_match` in `backlot/routers/google.py` looks a `label:` or `in:` value up among the labels a message is served with. Two values are read otherwise: `anywhere`, after `in:` an"
     },
     {
       "title": "Packages: locate consumers of an internal npm package across checkouts",
@@ -2748,7 +2784,7 @@
         "needs hardware",
         "test"
       ],
-      "comments": 0,
+      "comments": 1,
       "body_excerpt": "## What and why\n\nOnly recent Plasma releases have been tried on a live session. The README should state the minimum version that is actually known to work.\n\n## Design\n\n- Try each on a live session (or a VM): create a monitor, capture, input. Record results.\n\n## Acceptance criteria\n\n- [ ] A table in "
     },
     {
@@ -2804,6 +2840,28 @@
       "body_excerpt": "### Problem\n\nPR #198 makes the `globals` and `timers` rules of `checkMod` follow `globalThis` through a name declared once from it and never written afterwards, through a rest pattern taken from it, and through a `for ... of` head over an array literal holding it. Several forms stay untracked and ar"
     },
     {
+      "title": "A tall title doesn't count as content: a detail band that doesn't fit under it splits there",
+      "url": "https://github.com/cristianEncarnacion/ferroreport/issues/200",
+      "repo": "cristianEncarnacion/ferroreport",
+      "labels": [
+        "bug",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "A 230 pt title followed by a 280 pt detail band holding a 280 pt table: JasperReports moves the band to page 2 (3 pages); ferroreport splits it on page 1 (2 pages), because the title never marks the page as having content. This was already the case in 1.4.0.\n\n**Expected:** the same pages as JasperRe"
+    },
+    {
+      "title": "The Obsidian Reminder plugin's `(@2026-12-18 10:00)` stays in the idea text",
+      "url": "https://github.com/erkamyaman/sleepytoken/issues/500",
+      "repo": "erkamyaman/sleepytoken",
+      "labels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## What is wrong\n\n`without_task_signs` drops the dates and fields of the Tasks and Dataview plugins ([`src/sources/mod.rs:381-390`](https://github.com/erkamyaman/sleepytoken/blob/b4834d44bc8fe108338fe176c8a1643f82bb5c5b/src/sources/mod.rs#L381-L390)), but not the reminder time of the Reminder plugin"
+    },
+    {
       "title": "test(stellar): cover the untested branches of DecodeChannelOpenEvent",
       "url": "https://github.com/Tallybook-Org/tallybook/issues/500",
       "repo": "Tallybook-Org/tallybook",
@@ -2822,9 +2880,10 @@
       "labels": [
         "bug",
         "good first issue",
-        "low"
+        "low",
+        "Stellar Wave"
       ],
-      "comments": 0,
+      "comments": 1,
       "body_excerpt": "<!-- wave-backlog: trivial / 100 points / area:mpp -->\n\n## Summary\nX402Client rejects a zero or negative amount from the challenge as InvalidPaymentRequired before signing. MppClient parses ChargeRequest.amount with a bare .parse(), and a non-positive value only fails later, inside build_charge_entr"
     },
     {
@@ -2913,23 +2972,6 @@
       ],
       "comments": 4,
       "body_excerpt": "> 📍 **Where this lives:** the change goes in the docs repository — https://github.com/OpsiMate/documentation (Docusaurus; pages under `opsimate-docs/docs/`). Fork it, run `npm install && npm start` inside `opsimate-docs/` to preview, and open your PR there with `Closes OpsiMate/OpsiMate#<this issue "
-    },
-    {
-      "title": "Submit Evergreen to relevant awesome lists",
-      "url": "https://github.com/arminazimi/evergreen/issues/297",
-      "repo": "arminazimi/evergreen",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "roadmap",
-        "lane: free-agent",
-        "size: XS",
-        "type: docs",
-        "area: community",
-        "priority: P2"
-      ],
-      "comments": 1,
-      "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
     }
   ]
 }
