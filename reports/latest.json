@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T12:37:13+00:00",
-  "duration_sec": 135.3,
+  "generated_at": "2026-12-16T06:07:27+00:00",
+  "duration_sec": 69.7,
   "bounties": [
     {
       "number": "1466",
@@ -10,15 +10,15 @@
       "repo_info": {
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
-        "forks": 421,
-        "open_issues": 147,
+        "forks": 420,
+        "open_issues": 148,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-13T04:54:01Z",
         "archived": false,
         "watchers": 4,
         "size_kb": 3737001,
         "license": "AGPL-3.0",
-        "closed_bounties": null,
+        "closed_bounties": 45,
         "merged_prs": 23,
         "human_merged_prs": 23,
         "external_merged_prs": 23,
@@ -31,7 +31,7 @@
       "updated_at": "2026-12-12T18:27:25Z",
       "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nhotdogging verb aka buttjob verb for people that have penises....ERP PEOPLE ERP!\n\n**Reason:**\n[BOUNTY] yea sure a couple bux for this\n\n**Results:**\n8x <:In_help:1056296636348899408>\n0x <:In_harm:1056296637909192794>\n\n\n### Suggestion Reference\n\n**Suggested by:** gloriousafroman\nhttps://discord.com/channels/908082639704064051/1404686278351655055/1581374852445765716\n\n### Contact Information\n\nContact `mos_ley` in discord for payment information.\n\nContact `gloriousafroman` in discord for information about the requirements.\n\n### Payment ",
       "analysis": {
-        "score": 58.0,
+        "score": 63.0,
         "amount": null,
         "rail": "paypal",
         "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
@@ -42,7 +42,8 @@
           "未标注金额",
           "零评论，竞品少",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "历史结清 45 笔赏金",
+          "3 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -50,22 +51,22 @@
       }
     },
     {
-      "number": "1461",
-      "title": "[BOUNTY] Suggestion #1311",
+      "number": "1470",
+      "title": "[BOUNTY] Suggestion #1378",
       "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
       "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
       "repo_info": {
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
-        "forks": 421,
-        "open_issues": 147,
+        "forks": 420,
+        "open_issues": 148,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-13T04:54:01Z",
         "archived": false,
         "watchers": 4,
         "size_kb": 3737001,
         "license": "AGPL-3.0",
-        "closed_bounties": null,
+        "closed_bounties": 45,
         "merged_prs": 23,
         "human_merged_prs": 23,
         "external_merged_prs": 23,
@@ -74,11 +75,11 @@
       "labels": [
         "bounty"
       ],
-      "created_at": "2026-12-09T23:49:35Z",
-      "updated_at": "2026-12-10T14:03:39Z",
-      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nadd an ingame toggle that allows you to set yourself as fertile or not\n\nthis might sound weird, but hear me out first\n\nby default, you're able to get pretty much any species pregnant and any species is pretty much able to get you pregnant\n\nby having a fertility toggle, you're able to pick and choose what species you're genetically compatible with. this allows for greater roleplay opportunities if you want to RP as a species that is only able to impregnate other species of your type\n\n**Reason:**\n[BOUNTY] okay\n\n**Results:**\n29x <:In_",
+      "created_at": "2026-12-15T12:38:41Z",
+      "updated_at": "2026-12-16T05:28:06Z",
+      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nBring back the 'go feral' button from the feline traits quirk that turned your unarmed attack into a bite. It was removed by bubbs I think. Bring it back. I miss it so much.\n\n**Reason:**\n[BOUNTY] Cat Time (Journey Approved)\n\n**Results:**\n6x <:In_help:1056296636348899408>\n1x <:In_harm:1056296637909192794>\n\n\n### Suggestion Reference\n\n**Suggested by:** toastey\nhttps://discord.com/channels/908082639704064051/1404686278351655055/1582376346557087916\n\n### Contact Information\n\nContact `mos_ley` in discord for payment information.\n\nContact ",
       "analysis": {
-        "score": 58.0,
+        "score": 59.0,
         "amount": null,
         "rail": "paypal",
         "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
@@ -87,9 +88,10 @@
         "time_budget_min": null,
         "reasons": [
           "未标注金额",
-          "零评论，竞品少",
+          "仅 3 条评论",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "历史结清 45 笔赏金",
+          "3 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -97,130 +99,36 @@
       }
     },
     {
-      "number": "1463",
-      "title": "[BOUNTY] Suggestion #1357",
+      "number": "185",
+      "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
       "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
-      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "repo": "Chang-Yo/Dela",
       "repo_info": {
-        "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
-        "stars": 65,
-        "forks": 421,
-        "open_issues": 147,
-        "created_at": "2024-06-03T00:09:18Z",
-        "pushed_at": "2026-12-13T04:54:01Z",
+        "full_name": "Chang-Yo/Dela",
+        "stars": 169,
+        "forks": 27,
+        "open_issues": 10,
+        "created_at": "2026-09-09T15:56:29Z",
+        "pushed_at": "2026-12-15T16:49:54Z",
         "archived": false,
-        "watchers": 4,
-        "size_kb": 3737001,
-        "license": "AGPL-3.0",
+        "watchers": 0,
+        "size_kb": 62769,
+        "license": "GPL-3.0",
         "closed_bounties": null,
-        "merged_prs": 23,
-        "human_merged_prs": 23,
-        "external_merged_prs": 23,
-        "contributors": 100
+        "merged_prs": 92,
+        "human_merged_prs": 86,
+        "external_merged_prs": 4,
+        "contributors": 17
       },
       "labels": [
-        "bounty"
+        "enhancement",
+        "reward"
       ],
-      "created_at": "2026-12-09T23:53:36Z",
-      "updated_at": "2026-12-10T13:46:48Z",
-      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nhave it so that if you specifically die in a vore belly, you get a small amount of formaldehyde put in your system. intended to help in scenes that run a small bit longer after dying to keep organs from rotting rapidly.\n\n**Reason:**\n[BOUNTY] yea 5 bucks for this or something. But also, real men just get churned.\n\n**Results:**\n16x <:In_help:1056296636348899408>\n8x <:In_harm:1056296637909192794>\n\n\n### Suggestion Reference\n\n**Suggested by:** apple5382\nhttps://discord.com/channels/908082639704064051/1404686278351655055/1580371869599666",
+      "created_at": "2026-11-02T10:36:30Z",
+      "updated_at": "2026-12-14T15:42:38Z",
+      "body_excerpt": "## 背景\n\n由于交大的院系和网络信息发布平台众多，并且尚不明确是否遵循相同的模板，如何让每个学生能够自由订阅并接收到自己官网的消息，是一个亟待解决的问题。\n\n## 要求\n\n需要建立一个框架，允许用户自己选择订阅那些消息源，比如教务处，自己的学院，创新创业官网等等。\n\n禁止将所有的院校公告发布网页直接硬编码穷举，每一个都做定制化适配。\n\n考虑到后续学校可能有新学院的成立，这套框架应该能够尽可能兼容用户自己输入的URL。\n\n附件，下载验证码等问题不在此不详述。\n\n## PR\n\n如果您有解决此issue的方法，欢迎发起PR。请在PR中描述清楚：\n- 该框架的原理\n- 使用的测试\n- 解析成功率 等等\n\n务必附上截图实例。\n\n可以在PR中直接 @ 作者，我们会尽快处理。\n\n## 其他\n\n如果PR能够解决此issue，我们会诚挚邀请你加入Dela的初始团队，并且你会在Dela后续的维护中承担更大的责任，并获得更大的决定权，并为您提供一些资金资助。\n\n我们也会考虑帮助您将此方案转化可以推荐给学校导师的成果。\n\n此issue向所有人公开，我们会根据PR顺序来审阅。",
       "analysis": {
-        "score": 54.0,
-        "amount": null,
-        "rail": "paypal",
-        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
-        "cn_payout_possible": true,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "仅 1 条评论",
-          "近期有 23 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
-          "需求描述详实",
-          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
-    {
-      "number": "1462",
-      "title": "[BOUNTY] Suggestion #1359",
-      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
-      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "repo_info": {
-        "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
-        "stars": 65,
-        "forks": 421,
-        "open_issues": 147,
-        "created_at": "2024-06-03T00:09:18Z",
-        "pushed_at": "2026-12-13T04:54:01Z",
-        "archived": false,
-        "watchers": 4,
-        "size_kb": 3737001,
-        "license": "AGPL-3.0",
-        "closed_bounties": null,
-        "merged_prs": 23,
-        "human_merged_prs": 23,
-        "external_merged_prs": 23,
-        "contributors": 100
-      },
-      "labels": [
-        "bounty"
-      ],
-      "created_at": "2026-12-09T23:50:36Z",
-      "updated_at": "2026-12-10T13:55:10Z",
-      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nAdd a smite that gives you one of those cones you get from the vet for your dog.\n\n**Reason:**\n[BOUNTY] YES\n\n**Results:**\n20x <:In_help:1056296636348899408>\n0x <:In_harm:1056296637909192794>\n\n\n### Suggestion Reference\n\n**Suggested by:** snipingisagoodjobmate\nhttps://discord.com/channels/908082639704064051/1404686278351655055/1580371113915973764\n\n### Contact Information\n\nContact `mos_ley` in discord for payment information.\n\nContact `snipingisagoodjobmate` in discord for information about the requirements.\n\n### Payment Details\n\nPayme",
-      "analysis": {
-        "score": 54.0,
-        "amount": null,
-        "rail": "paypal",
-        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
-        "cn_payout_possible": true,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "仅 1 条评论",
-          "近期有 23 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
-          "需求描述详实",
-          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
-    {
-      "number": "6130",
-      "title": "Button field: run code action",
-      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
-      "repo": "baserow/baserow",
-      "repo_info": {
-        "full_name": "baserow/baserow",
-        "stars": 6560,
-        "forks": 812,
-        "open_issues": 1218,
-        "created_at": "2020-07-20T09:32:04Z",
-        "pushed_at": "2026-12-15T12:28:25Z",
-        "archived": false,
-        "watchers": 46,
-        "size_kb": 305483,
-        "license": "NOASSERTION",
-        "closed_bounties": 0,
-        "merged_prs": 98,
-        "human_merged_prs": 94,
-        "external_merged_prs": 94,
-        "contributors": 54
-      },
-      "labels": [
-        "database 🗄️",
-        "paid"
-      ],
-      "created_at": "2026-09-20T19:22:43Z",
-      "updated_at": null,
-      "body_excerpt": "\nSplit out of #1722.\n\nThe application builder and automations can run a snippet of code as an action. The button field should offer the same, as a paid feature.\n\n### What the action does\n\nThe user writes a snippet in the action editor and passes values into it from the clicked row or from earlier actions. Clicking the button runs the snippet in the sandboxed runner and makes its return value available to the actions after it.\n\nIt covers what the fixed actions can't express: reshaping a payload before an HTTP request, deriving a value from several cells, filtering a list of rows down to the one",
-      "analysis": {
-        "score": 51.0,
+        "score": 52.0,
         "amount": null,
         "rail": "unknown",
         "rail_note": "通道未知，需人工确认",
@@ -229,8 +137,8 @@
         "time_budget_min": null,
         "reasons": [
           "未标注金额",
-          "仅 1 条评论",
-          "近期有 94 个真人合并PR，仓库真实运作",
+          "零评论，竞品少",
+          "近期有 86 个真人合并PR，仓库真实运作",
           "0 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -244,8 +152,8 @@
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 959,
-        "forks": 137,
+        "stars": 960,
+        "forks": 138,
         "open_issues": 23,
         "created_at": "2026-08-24T06:36:40Z",
         "pushed_at": "2026-12-04T09:46:21Z",
@@ -253,7 +161,7 @@
         "watchers": 7,
         "size_kb": 11631,
         "license": "Apache-2.0",
-        "closed_bounties": null,
+        "closed_bounties": 4,
         "merged_prs": null,
         "human_merged_prs": null,
         "external_merged_prs": null,
@@ -272,7 +180,7 @@
         "triage/core"
       ],
       "created_at": "2026-12-15T09:54:13Z",
-      "updated_at": "2026-12-15T10:10:26Z",
+      "updated_at": "2026-12-16T02:38:18Z",
       "body_excerpt": "## HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge\n\nA sensor goes quiet for ten minutes. When readings return, a student looking at the display asks, “Did the room cool down, or did the sensor stop reporting?” Build something that helps a person answer a question like this on hardware you can test.\n\nChoose a physical device, a user and one result they can check. Use a skill from [SkillHub][market] to guide the task and locally run an official Spark-X2.6 model or a derivative of one for one identifiable step. Spark can run on the device itself or on a local computer connected to it. Sh",
       "analysis": {
         "score": 50.0,
@@ -294,6 +202,153 @@
       }
     },
     {
+      "number": "6229",
+      "title": "Automating Call To Action Delivery (Repo XP Report)",
+      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 46,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": 0,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <1 Week",
+        "Price: 400 USD"
+      ],
+      "created_at": "2026-10-22T15:07:17Z",
+      "updated_at": "2026-10-29T20:17:58Z",
+      "body_excerpt": "https://github.com/ubiquity/business-development/issues/196",
+      "analysis": {
+        "score": 48.0,
+        "amount": 400.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $400",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "3 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "6227",
+      "title": "Multi Chain Arbitrage",
+      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 46,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": 0,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <1 Week",
+        "Price: 400 USD"
+      ],
+      "created_at": "2026-10-22T15:06:58Z",
+      "updated_at": "2026-10-29T20:18:12Z",
+      "body_excerpt": "https://github.com/ubiquity/arbitrage-bot/issues/7",
+      "analysis": {
+        "score": 48.0,
+        "amount": 400.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $400",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "3 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "4998",
+      "title": "Multi Chain Arbitrage",
+      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 46,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": 0,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <1 Week",
+        "Price: 400 USD"
+      ],
+      "created_at": "2025-10-12T10:40:52Z",
+      "updated_at": "2026-12-07T07:28:59Z",
+      "body_excerpt": "https://github.com/ubiquity/arbitrage-bot/issues/7",
+      "analysis": {
+        "score": 48.0,
+        "amount": 400.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $400",
+          "仅 2 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "3 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
       "number": "38",
       "title": "BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)",
       "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
@@ -309,7 +364,7 @@
         "watchers": 0,
         "size_kb": 57,
         "license": null,
-        "closed_bounties": null,
+        "closed_bounties": 3,
         "merged_prs": 5,
         "human_merged_prs": 5,
         "external_merged_prs": 5,
@@ -334,9 +389,105 @@
           "未标注金额",
           "零评论，竞品少",
           "有 5 个真人合并PR",
-          "28 天内有提交，项目活跃",
+          "29 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "6715",
+      "title": "[Bounty] `appropriate shell way` — answer 2 linked question(s)",
+      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
+      "repo": "Ikalus1988/MisakaNet",
+      "repo_info": {
+        "full_name": "Ikalus1988/MisakaNet",
+        "stars": 547,
+        "forks": 235,
+        "open_issues": 494,
+        "created_at": "2026-04-29T15:16:22Z",
+        "pushed_at": "2026-12-16T06:05:17Z",
+        "archived": false,
+        "watchers": 26,
+        "size_kb": 140260,
+        "license": "Apache-2.0",
+        "closed_bounties": 325,
+        "merged_prs": 96,
+        "human_merged_prs": 93,
+        "external_merged_prs": 1,
+        "contributors": 87
+      },
+      "labels": [
+        "bounty"
+      ],
+      "created_at": "2026-12-15T02:42:44Z",
+      "updated_at": "2026-12-16T02:44:01Z",
+      "body_excerpt": "<!-- misakanet-question-bounty:anchor-5319 -->\n# [Bounty] `appropriate shell way` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #5319 — [Question] What is the appropriate read-only way to search installed source in a managed co\n- #5656 — [Question] What is an appropriate way to register ripgrep's expected no",
+      "analysis": {
+        "score": 45.0,
+        "amount": null,
+        "rail": "opire_crypto",
+        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
+        "cn_payout_possible": false,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "零评论，竞品少",
+          "近期有 93 个真人合并PR，仓库真实运作",
+          "历史结清 325 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "6714",
+      "title": "[Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)",
+      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
+      "repo": "Ikalus1988/MisakaNet",
+      "repo_info": {
+        "full_name": "Ikalus1988/MisakaNet",
+        "stars": 547,
+        "forks": 235,
+        "open_issues": 494,
+        "created_at": "2026-04-29T15:16:22Z",
+        "pushed_at": "2026-12-16T06:05:17Z",
+        "archived": false,
+        "watchers": 26,
+        "size_kb": 140260,
+        "license": "Apache-2.0",
+        "closed_bounties": 325,
+        "merged_prs": 96,
+        "human_merged_prs": 93,
+        "external_merged_prs": 1,
+        "contributors": 87
+      },
+      "labels": [
+        "bounty"
+      ],
+      "created_at": "2026-12-15T02:42:40Z",
+      "updated_at": "2026-12-16T02:43:56Z",
+      "body_excerpt": "<!-- misakanet-question-bounty:anchor-5256 -->\n# [Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #5256 — [Question] What is the supported read-only diagnostic method on macOS to distinguish Edge o\n- #5902 — [Question] When a Windows automation service rejects a combined ",
+      "analysis": {
+        "score": 45.0,
+        "amount": null,
+        "rail": "opire_crypto",
+        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
+        "cn_payout_possible": false,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "零评论，竞品少",
+          "近期有 93 个真人合并PR，仓库真实运作",
+          "历史结清 325 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
       }
@@ -383,7 +534,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -430,7 +581,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -477,7 +628,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -524,7 +675,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -571,7 +722,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -618,7 +769,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -665,7 +816,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -712,7 +863,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -759,7 +910,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -806,7 +957,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -853,7 +1004,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -900,7 +1051,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -947,7 +1098,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -994,7 +1145,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1041,7 +1192,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1088,7 +1239,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1135,7 +1286,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1182,7 +1333,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1229,7 +1380,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1276,7 +1427,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1323,7 +1474,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1370,7 +1521,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1417,7 +1568,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1464,7 +1615,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1511,7 +1662,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1558,7 +1709,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1605,7 +1756,7 @@
           "金额 $300",
           "11 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1652,7 +1803,7 @@
           "金额 $300",
           "9 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1699,7 +1850,7 @@
           "金额 $300",
           "7 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1746,7 +1897,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1793,7 +1944,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1841,7 +1992,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=37/1 异常",
-          "6 天内有提交，项目活跃",
+          "7 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -1887,7 +2038,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1935,7 +2086,7 @@
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=29/1 异常",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1982,7 +2133,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -2076,7 +2227,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=37/1 异常",
-          "6 天内有提交，项目活跃",
+          "7 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2218,7 +2369,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 309 天无提交，项目停滞",
+          "已 310 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2232,8 +2383,8 @@
       "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
       "repo": "agent402-dev/agent402-toolkit",
       "amount": 100.0,
-      "trying_users": 35,
-      "claimer_users": 22,
+      "trying_users": 37,
+      "claimer_users": 23,
       "languages": [
         "TypeScript",
         "Rust",
@@ -2242,13 +2393,13 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 42,
-        "open_issues": 8,
+        "forks": 43,
+        "open_issues": 9,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-12T12:44:52Z",
+        "pushed_at": "2026-12-16T01:42:35Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2410,
+        "size_kb": 2584,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2273,13 +2424,13 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 42,
-        "open_issues": 8,
+        "forks": 43,
+        "open_issues": 9,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-12T12:44:52Z",
+        "pushed_at": "2026-12-16T01:42:35Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2410,
+        "size_kb": 2584,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2331,13 +2482,13 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 42,
-        "open_issues": 8,
+        "forks": 43,
+        "open_issues": 9,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-12T12:44:52Z",
+        "pushed_at": "2026-12-16T01:42:35Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2410,
+        "size_kb": 2584,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2360,7 +2511,7 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 75,
+        "forks": 74,
         "open_issues": 57,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
@@ -2368,7 +2519,7 @@
         "watchers": 0,
         "size_kb": 2924,
         "license": "Apache-2.0",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2397,7 +2548,7 @@
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2407,6 +2558,138 @@
     }
   ],
   "signals": [
+    {
+      "title": "Show a helpful page for wrong addresses",
+      "url": "https://github.com/BudgetGate/soroban-budget-dashboard/issues/200",
+      "repo": "BudgetGate/soroban-budget-dashboard",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Description\nA mistyped or old link to the site leads to the host's bare error page, with no way to the dashboard.\n\n## Requirements and context\nThe app has only the route `/`, and the host has no fallback for other paths. Static hosts can serve a `404.html`; check how Vercel treats it for this kin"
+    },
+    {
+      "title": "Write a guide to finding and fixing a cost regression",
+      "url": "https://github.com/BudgetGate/soroban-budget-core/issues/200",
+      "repo": "BudgetGate/soroban-budget-core",
+      "labels": [
+        "documentation",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Description\nThe tool says a function became 54% more expensive and stops there. A guide that goes from the red check to the line of code makes it far more useful.\n\n## Requirements and context\nMetrics point to different causes: CPU to hashing, loops and cross-contract calls; entries to storage lay"
+    },
+    {
+      "title": "Show the numbers of a first run in a useful way",
+      "url": "https://github.com/BudgetGate/soroban-budget-action/issues/200",
+      "repo": "BudgetGate/soroban-budget-action",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Description\nThe first pull request says 'No baseline found' and shows every function as new. New users think something is broken, and it is their first impression of the tool.\n\n## Requirements and context\nThe note is written in `resolveCachedBaseline`. The same text is used whether the project wa"
+    },
+    {
+      "title": "gmail: `in:all`, `in:read`, `in:drafts` and `label:anywhere` are read as names of labels, so each matches nothing and its `-` form everything",
+      "url": "https://github.com/brekkylab/backlot/issues/1930",
+      "repo": "brekkylab/backlot",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "fidelity"
+      ],
+      "comments": 0,
+      "body_excerpt": "Found while measuring Gmail's `in:` searches on 2026-12-15.\n\n**Source and commit** — `gmail`, `main` at `4c899e54`. `_gmail_op_match` in `backlot/routers/google.py` looks a `label:` or `in:` value up among the labels a message is served with. Two values are read otherwise: `anywhere`, after `in:` an"
+    },
+    {
+      "title": "Packages: locate consumers of an internal npm package across checkouts",
+      "url": "https://github.com/study8677/repobrain/issues/200",
+      "repo": "study8677/repobrain",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "A shared SDK is published as `@shop/refunds`, but its checkout is named `payments-client`. A repository called `refunds` may be completely unrelated. Can we find the declared consumers using only local manifests?\n\n## First contribution · Dependency mapping exercise\n\nBuild a tiny fixture with a packa"
+    },
+    {
+      "title": "Explain why some migration numbers are missing",
+      "url": "https://github.com/robustusforeal/qalaa/issues/200",
+      "repo": "robustusforeal/qalaa",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "The migrations jump from `0013` to `0016`, and `0014`, `0015`, `0018`, `0019` and `0021` do not exist. A contributor will wonder if files were lost and may pick a number already planned.\r\n\r\n**What**\r\n- Find out from the history why those numbers are unused (branches that did not merge, or reserved)."
+    },
+    {
+      "title": "Help test the Feishu channel in a mainland China tenant",
+      "url": "https://github.com/Crokily/pi-durable-bot/issues/200",
+      "repo": "Crokily/pi-durable-bot",
+      "labels": [
+        "help wanted",
+        "status: planned"
+      ],
+      "comments": 0,
+      "body_excerpt": "The Feishu/Lark channel was tested live in a Lark (international) tenant. It was not yet tested in a Feishu (mainland China) tenant, with many people in a group, or at the free plan's monthly API limit. A Feishu tenant needs an account that the maintainers could not get.\n\n**How to help.** If you use"
+    },
+    {
+      "title": "Desktop table of contents: show section names on wide screens",
+      "url": "https://github.com/kalamiohq/kalamio/issues/200",
+      "repo": "kalamiohq/kalamio",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "accepted",
+        "difficulty: medium",
+        "level 2"
+      ],
+      "comments": 1,
+      "body_excerpt": "A follow-up to #95. On desktop, the article outline is a column of small tick marks at the right edge of the screen (`frontend/src/components/reading-progress.component.jsx`, lines 274–289). Section names only appear on hover or keyboard focus, so most readers never find out what the ticks are.\n\n**W"
+    },
+    {
+      "title": "ux(worker): surface actionable error message for InsufficientCommitmentCollateral in Python chain client",
+      "url": "https://github.com/PatrickEleeve/Syngrad/issues/200",
+      "repo": "PatrickEleeve/Syngrad",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "python"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Context\n`docs/OPEN_ISSUES_2026-11-12.md` (§4) notes that when a worker lacks free balance for per-commitment collateral (`K`), the Python client currently surfaces only a generic `ExtrinsicFailed` error.\n\n## Deliverables\n- Decode `FlPow.InsufficientCommitmentCollateral` in `fl/flchain_fl/chain_cl"
+    },
+    {
+      "title": "test(java): add edge-case self-tests to data-structures/disjoint-set/Template.java",
+      "url": "https://github.com/Dash10107/dsa-cheatsheet/issues/200",
+      "repo": "Dash10107/dsa-cheatsheet",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "lang:java",
+        "area:data-structures"
+      ],
+      "comments": 0,
+      "body_excerpt": "File: `data-structures/disjoint-set/Template.java`.\n\n### Why this matters\nCI currently compiles and runs this Java template, but `main()` only prints sample output without verifying expected answers. Adding real self-checks makes CI catch regressions automatically (and often catches edge-case bugs!)"
+    },
+    {
+      "title": "Implement Split PDF By Bookmarks",
+      "url": "https://github.com/nishanth-kj/Web-Utils/issues/200",
+      "repo": "nishanth-kj/Web-Utils",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "new-tool"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Objective\nImplement **Split PDF By Bookmarks** as a complete browser tool and replace Coming Soon on `/split-pdf-by-bookmarks` only after tests pass.\n\n## Tool details\n- **Route:** `/split-pdf-by-bookmarks`\n- **Catalog slug:** `split-pdf-by-bookmarks`\n- **Category:** pdf\n- **Category tracker:** #1"
+    },
     {
       "title": "feat(library): Add zero-dependency Mailpit & MailHog REST adapters for E2E testing",
       "url": "https://github.com/ProstoAndriuha/codesnap/issues/200",
@@ -2419,6 +2702,17 @@
       ],
       "comments": 0,
       "body_excerpt": "## Summary\nProvide tiny, zero-dependency HTTP adapters (using Node 20+ native `fetch`) to read and normalize messages from local **Mailpit** (`/api/v1/messages`) and **MailHog** (`/api/v2/messages`) servers directly into `codesnap-otp`'s `EmailMessage` format.\n\n## Motivation\nTeams avoiding paid SaaS"
+    },
+    {
+      "title": "Feature: кабинет заработка автора и безопасная подготовка выплат (без включения)",
+      "url": "https://github.com/AzizIo/crug-bot/issues/91",
+      "repo": "AzizIo/crug-bot",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 3,
+      "body_excerpt": "## Исполнитель\nВторой агент. Работать в отдельной ветке и отдельном PR. Не редактировать файлы первого потока.\n\n## Разрешённые файлы\n- Новый сервис: `app/services/creator_earnings.py`.\n- Новый handler/router: `app/handlers/creator_finance.py`.\n- Новые тесты: `tests/test_creator_earnings.py`, при нео"
     },
     {
       "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
@@ -2449,6 +2743,7 @@
       "repo": "prostir-app/prostir",
       "labels": [
         "help wanted",
+        "good first issue",
         "linux",
         "needs hardware",
         "test"
@@ -2509,186 +2804,40 @@
       "body_excerpt": "### Problem\n\nPR #198 makes the `globals` and `timers` rules of `checkMod` follow `globalThis` through a name declared once from it and never written afterwards, through a rest pattern taken from it, and through a `for ... of` head over an array literal holding it. Several forms stay untracked and ar"
     },
     {
-      "title": "A tall title doesn't count as content: a detail band that doesn't fit under it splits there",
-      "url": "https://github.com/cristianEncarnacion/ferroreport/issues/200",
-      "repo": "cristianEncarnacion/ferroreport",
+      "title": "test(stellar): cover the untested branches of DecodeChannelOpenEvent",
+      "url": "https://github.com/Tallybook-Org/tallybook/issues/500",
+      "repo": "Tallybook-Org/tallybook",
+      "labels": [
+        "good first issue",
+        "complexity: low",
+        "type: test"
+      ],
+      "comments": 0,
+      "body_excerpt": "## What's wrong\n\n`go tool cover -func` reports **72.7%** for this exported function at internal/stellar/events.go:291. The uncovered statements are the branches a test never drives, which in this repository are overwhelmingly the error returns — exactly what CLAUDE.md §8 requires be tested: “Every e"
+    },
+    {
+      "title": "fix(mpp): MppClient doesn't reject a non-positive amount at the wire layer",
+      "url": "https://github.com/sorocharge/sorocharge-core/issues/500",
+      "repo": "sorocharge/sorocharge-core",
       "labels": [
         "bug",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "A 230 pt title followed by a 280 pt detail band holding a 280 pt table: JasperReports moves the band to page 2 (3 pages); ferroreport splits it on page 1 (2 pages), because the title never marks the page as having content. This was already the case in 1.4.0.\n\n**Expected:** the same pages as JasperRe"
-    },
-    {
-      "title": "Add Mantine color-input",
-      "url": "https://github.com/Awesome-UI-collections/Awesome-UI-Design-System/issues/200",
-      "repo": "Awesome-UI-collections/Awesome-UI-Design-System",
-      "labels": [
-        "help wanted",
         "good first issue",
-        "new-component",
-        "source:mantine"
+        "low"
       ],
       "comments": 0,
-      "body_excerpt": "Add the `color-input` component from Mantine to this collection.\n\n- **Source:** https://github.com/mantinedev/mantine/tree/49e2bcbfe10f2b231370cd7761d7e777dcca5f16/packages/@mantine/core/src/components/ColorInput\n- **Licence:** MIT. Check the repo's `LICENSE` at the pinned commit before you start.\n-"
+      "body_excerpt": "<!-- wave-backlog: trivial / 100 points / area:mpp -->\n\n## Summary\nX402Client rejects a zero or negative amount from the challenge as InvalidPaymentRequired before signing. MppClient parses ChargeRequest.amount with a bare .parse(), and a non-positive value only fails later, inside build_charge_entr"
     },
     {
-      "title": "Native command engine: retire Python command protocol, controller and command families",
-      "url": "https://github.com/ContributionRich/Narwhal3D/issues/200",
-      "repo": "ContributionRich/Narwhal3D",
+      "title": "No `aria-current=\"page\"` on the active navbar link",
+      "url": "https://github.com/StellarTickets/frontend/issues/500",
+      "repo": "StellarTickets/frontend",
       "labels": [
-        "help wanted",
-        "roadmap",
-        "type: rust-port",
-        "size: L"
-      ],
-      "comments": 1,
-      "body_excerpt": "Move actual session progression, option/input handling and command orchestration into Rust, then retire superseded Python family implementations. This is not a metadata-only registry rewrite.\n\nTracking umbrella: child implementation issues will be linked here. Claim one child, not the entire program"
-    },
-    {
-      "title": "Proofread and improve Changelog (CHANGELOG.md)",
-      "url": "https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/issues/200",
-      "repo": "GotUrBack-Public/MForce-Enhanced-Framework",
-      "labels": [
-        "help wanted",
         "good first issue",
-        "up-for-grabs",
-        "topic:docs",
-        "lang:markdown",
-        "difficulty:easy",
-        "size:small",
-        "type:docs"
-      ],
-      "comments": 1,
-      "body_excerpt": "Proofread `CHANGELOG.md` for clarity, correctness and broken links.\n\n## Task\n- Fix typos/grammar; keep terminology consistent.\n- Verify all relative links resolve.\n\n## Acceptance criteria\n- No broken links; consistent tone and terms."
-    },
-    {
-      "title": "interop: approved IfcPatch recipes on IFC files via IfcOpenShell",
-      "url": "https://github.com/Sam-AEC/aec-model-bridge/issues/200",
-      "repo": "Sam-AEC/aec-model-bridge",
-      "labels": [
-        "type: feature",
-        "help wanted",
-        "size: L",
-        "area: approval",
-        "area: interop",
-        "priority: P3"
+        "low",
+        "accessibility"
       ],
       "comments": 0,
-      "body_excerpt": "## Context\n\nIFC support is read-only today (`providers/ifc.py`, `ids_validator`, `revit_ifc`).\n\nRanked 39 of 71 in the feature scoring under `scripts/roadmap/` (score 115). Roadmap area: integration. Effort: 4/5. Testable without Revit: yes. Seen in: MCP4IFC.\n\nOriginal proposal: Approved IfcPatch re"
-    },
-    {
-      "title": "Expose supported-command keys through COMMAND GETKEYS",
-      "url": "https://github.com/mansiverma897993/ReRu/issues/200",
-      "repo": "mansiverma897993/ReRu",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue",
-        "area: protocol",
-        "difficulty: easy",
-        "up-for-grabs"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Context\n\nReRu already extracts keys internally for Cluster routing, including variable-key commands, but clients cannot call `COMMAND GETKEYS`. This is separate from #11's `COMMAND`, `COUNT`, and `INFO` metadata work.\n\n## Expected behavior\n\n- `COMMAND GETKEYS command [args ...]` returns the binar"
-    },
-    {
-      "title": "feature: add Fortune Sticks (摇签筒)",
-      "url": "https://github.com/nowheremanx/lopda/issues/200",
-      "repo": "nowheremanx/lopda",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 1,
-      "body_excerpt": "**Challenge card: Fortune Sticks / 摇签筒** · [events page](https://nowheremanx.github.io/lopda/events/#first-app/fortune-sticks)\n\nThe 1986 twist: You really shake it. Or press A to give it a tap.\nThe card has a one-line idea for Scripts on the phone and a full starter prompt for a coding agent.\n\n---\n\n"
-    },
-    {
-      "title": "The terminal forgets starred drawing tools and the favourites strip",
-      "url": "https://github.com/userFRM/egui-charts/issues/3765",
-      "repo": "userFRM/egui-charts",
-      "labels": [
-        "bug",
-        "help wanted",
-        "ui",
-        "drawings"
-      ],
-      "comments": 1,
-      "body_excerpt": "### Problem\n\n`UserSettings` holds the starred drawing tools, registered tool favourites, starred cursors, whether the favourites strip is hidden and where it was left (`src/services/settings.rs:33-50`), and the demo saves and restores them (`examples/demo/layouts.rs:875-879`). The terminal saves int"
-    },
-    {
-      "title": "App rule: Windows App",
-      "url": "https://github.com/midhunkrishna/deepyellow/issues/200",
-      "repo": "midhunkrishna/deepyellow",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "app-rule",
-        "no-lab-needed",
-        "category: security-storage"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Goal\n\nWrite the reclaim rules for the folders Windows App fills, in [rules/90-apps.json](https://github.com/midhunkrishna/deepyellow/blob/master/rules/90-apps.json).\n\n## What we know\n\n- Homebrew cask: `windows-app`\n- About 34 thousand Homebrew installs in a year\n- Mac App Store top free chart ran"
-    },
-    {
-      "title": "Add a themed 'Page not found' page",
-      "url": "https://github.com/hannahro15/classical-music-themed-escape-room/issues/200",
-      "repo": "hannahro15/classical-music-themed-escape-room",
-      "labels": [
-        "help wanted",
-        "ui",
-        "ux",
-        "should-have"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Description\n\nUnknown URLs show a blank page, because `App.jsx` has no catch-all route (the routes end at line 13). Unknown room IDs such as `/rooms/banana` show \"Coming soon\" instead (#123). Replaces #133, which was closed without the work being merged. Split from #72; #84 sends unknown room IDs "
-    },
-    {
-      "title": "chore(repo): ranker has no GitHub topics and no homepage URL in the About box",
-      "url": "https://github.com/flisk-sh/ranker/issues/5",
-      "repo": "flisk-sh/ranker",
-      "labels": [
-        "documentation",
-        "enhancement",
-        "good first issue",
-        "help wanted",
-        "seo",
-        "javascript",
-        "cloudflare-workers",
-        "d1",
-        "difficulty: easy",
-        "priority: P3",
-        "dx",
-        "maintenance",
-        "consistency",
-        "hygiene",
-        "chore"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Problem\n\nThe `flisk-sh/ranker` repository has no GitHub topics and an empty homepage URL in its About box, although the site is live at ranker.flisk.si and answers 200. A visitor who finds the repo cannot reach the site in one click, and the repo does not show up when people search GitHub by topi"
-    },
-    {
-      "title": "Trailer",
-      "url": "https://github.com/nic0lasm/frontfall/issues/200",
-      "repo": "nic0lasm/frontfall",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "**Context**\nThe store page needs a trailer.\n\n**What to do**\nRecord and cut a short trailer of real play, with captions in English and French.\n\n**Done when**\n- [ ] One file ready to upload.\n"
-    },
-    {
-      "title": "refactor: extract the /mnt/ prefix strip — 5+ independent copies across agent tools and prefetch",
-      "url": "https://github.com/nutstore/eo2weave/issues/500",
-      "repo": "nutstore/eo2weave",
-      "labels": [
-        "enhancement",
-        "good first issue",
-        "help wanted"
-      ],
-      "comments": 1,
-      "body_excerpt": "## Why\n\nStripping the Python-mount `/mnt/` (and `/mnt` bare) prefix from user-provided paths is re-implemented inline in at least 5 places, with subtly divergent behavior. When the mount convention changes (it already has variants: `/mnt`, `/mnt/`, `/mnt_assets`), each copy must be found and fixed b"
+      "body_excerpt": "## Problem\n\nIn `src/components/navbar.tsx`, the active page link is visually styled differently but has no `aria-current=\"page\"` attribute. Screen reader users can't identify which page they're on from the navigation.\n\n## Affected Code\n\n`src/components/navbar.tsx` — the link rendering logic that use"
     },
     {
       "title": "[Frontend DX] Contributor UI architecture guide: Storybook / doc example",
@@ -2766,19 +2915,6 @@
       "body_excerpt": "> 📍 **Where this lives:** the change goes in the docs repository — https://github.com/OpsiMate/documentation (Docusaurus; pages under `opsimate-docs/docs/`). Fork it, run `npm install && npm start` inside `opsimate-docs/` to preview, and open your PR there with `Closes OpsiMate/OpsiMate#<this issue "
     },
     {
-      "title": "Add unit tests for ActionSendDialog per action type",
-      "url": "https://github.com/OpsiMate/OpsiMate/issues/1306",
-      "repo": "OpsiMate/OpsiMate",
-      "labels": [
-        "good first issue",
-        "UI",
-        "Test",
-        "hacktoberfest"
-      ],
-      "comments": 5,
-      "body_excerpt": "## Problem\n`apps/client/src/components/Alerts/AlertDetails/AlertActionsSection/ActionSendDialog.tsx` is the dialog that opens when you run an action from an alert: it fetches a preview, lets you edit the rendered text, and sends it. It supports four action types and does quite a bit on its own:\n\n- o"
-    },
-    {
       "title": "Submit Evergreen to relevant awesome lists",
       "url": "https://github.com/arminazimi/evergreen/issues/297",
       "repo": "arminazimi/evergreen",
@@ -2794,16 +2930,6 @@
       ],
       "comments": 1,
       "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
-    },
-    {
-      "title": "Display project preview image",
-      "url": "https://github.com/osscameroon/website/issues/500",
-      "repo": "osscameroon/website",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
     }
   ]
 }

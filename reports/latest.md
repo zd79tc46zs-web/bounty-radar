@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-15T12:37:13+00:00
-- 扫描耗时：135.3 秒
-- GitHub 赏金候选：**7** 条
+- 生成时间：2026-12-16T06:07:27+00:00
+- 扫描耗时：69.7 秒
+- GitHub 赏金候选：**10** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -13,59 +13,86 @@
 
 ### 1. [[BOUNTY] Suggestion #1369](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
-- **可信度评分**：58.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
+- **可信度评分**：63.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 23 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★65 ｜ 历史结清赏金 45 笔 ｜ 提交于 2026-12-13T04:54:01Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 23 个真人合并PR，仓库真实运作；历史结清 45 笔赏金；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 2. [[BOUNTY] Suggestion #1311](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 2. [[BOUNTY] Suggestion #1378](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
-- **可信度评分**：58.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
+- **可信度评分**：59.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 23 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★65 ｜ 历史结清赏金 45 笔 ｜ 提交于 2026-12-13T04:54:01Z
+- 判断依据：未标注金额；仅 3 条评论；近期有 23 个真人合并PR，仓库真实运作；历史结清 45 笔赏金；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 3. [[BOUNTY] Suggestion #1357](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 3. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
-- **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
-- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
-- **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 23 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 4. [[BOUNTY] Suggestion #1359](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
-
-- **可信度评分**：54.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
-- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
-- **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 23 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 5. [Button field: run code action](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
-
-- **可信度评分**：51.0/100 ｜ 仓库：`baserow/baserow`
+- **可信度评分**：52.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★6560 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-15T12:28:25Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 94 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★169 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-15T16:49:54Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 86 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
-### 6. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 4. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★959 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-04T09:46:21Z
+- 仓库信号：★960 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-04T09:46:21Z
 - 判断依据：未标注金额；零评论，竞品少；11 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 7. [BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 5. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 6. [Multi Chain Arbitrage](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 7. [Multi Chain Arbitrage](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 8. [BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
 - **可信度评分**：46.0/100 ｜ 仓库：`bshelby88/raen-bounties`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★0 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-11-17T03:00:19Z
-- 判断依据：未标注金额；零评论，竞品少；有 5 个真人合并PR；28 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★0 ｜ 历史结清赏金 3 笔 ｜ 提交于 2026-11-17T03:00:19Z
+- 判断依据：未标注金额；零评论，竞品少；有 5 个真人合并PR；29 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⏱ 无工时标注，需人工判断是否可自动化
+
+### 9. [[Bounty] `appropriate shell way` — answer 2 linked question(s)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+
+- **可信度评分**：45.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
+- **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
+- **大陆可收款**：⛔ 否
+- 仓库信号：★547 ｜ 历史结清赏金 325 笔 ｜ 提交于 2026-12-16T06:05:17Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 93 个真人合并PR，仓库真实运作；历史结清 325 笔赏金；0 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
+
+### 10. [[Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+
+- **可信度评分**：45.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
+- **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
+- **大陆可收款**：⛔ 否
+- 仓库信号：★547 ｜ 历史结清赏金 325 笔 ｜ 提交于 2026-12-16T06:05:17Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 93 个真人合并PR，仓库真实运作；历史结清 325 笔赏金；0 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -78,7 +105,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P2. [Multiple Matchmaking Comments](https://github.com/devpool-directory/devpool-directory/issues/6230)
 
@@ -86,7 +113,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P3. [Resolve the selected RPC when each request is made](https://github.com/devpool-directory/devpool-directory/issues/6141)
 
@@ -94,7 +121,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P4. [Apply the health-check deadline to response decoding](https://github.com/devpool-directory/devpool-directory/issues/6140)
 
@@ -102,7 +129,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P5. [Dismiss reverted-receipt toasts when the status clears](https://github.com/devpool-directory/devpool-directory/issues/6139)
 
@@ -110,7 +137,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P6. [Honor no-transform and strip modern digest headers when rewriting HTML](https://github.com/devpool-directory/devpool-directory/issues/6021)
 
@@ -118,7 +145,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P7. [Preserve explicit repository choice and title edits in the proposal router](https://github.com/devpool-directory/devpool-directory/issues/6019)
 
@@ -126,7 +153,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P8. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
@@ -134,7 +161,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P9. [Generalized "GitHub Webhook + Contributor Role -> Rewards" With Config v3](https://github.com/devpool-directory/devpool-directory/issues/6246)
 
@@ -142,7 +169,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P10. [Check dev experience on starting an issue](https://github.com/devpool-directory/devpool-directory/issues/6244)
 
@@ -150,7 +177,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P11. [CI: fix `check_storage_layout` for new contracts](https://github.com/devpool-directory/devpool-directory/issues/6221)
 
@@ -158,7 +185,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P12. [Integrate Wallet Connect via Reown AppKit](https://github.com/devpool-directory/devpool-directory/issues/5874)
 
@@ -166,7 +193,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P13. [Formal verification](https://github.com/devpool-directory/devpool-directory/issues/5845)
 
@@ -174,7 +201,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P14. [premade configs that are hands-off for partners](https://github.com/devpool-directory/devpool-directory/issues/5837)
 
@@ -182,7 +209,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Price: 300 USD, Time: <4 Hours, Priority: 2 (Medium)
-- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P15. [E2E Smoke (Playwright) – Handoff](https://github.com/devpool-directory/devpool-directory/issues/5081)
 
@@ -190,11 +217,11 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Price: 300 USD, Time: <4 Hours, Priority: 2 (Medium)
-- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；2 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；3 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ## 三、Opire 平台赏金
 
-- **Example: an agent framework buys a job with a seller bond and claims it when nothing arrives** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 22 人 ｜ 尝试中 35 人
+- **Example: an agent framework buys a job with a seller bond and claims it when nothing arrives** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 23 人 ｜ 尝试中 37 人
   - https://github.com/agent402-dev/agent402-toolkit/issues/26
 - **Example: pre-pay check of an x402 endpoint in a CrewAI agent** — 100.0 USD ｜ `agent402-dev/agent402-toolkit` ｜ 已认领 11 人 ｜ 尝试中 22 人
   - https://github.com/agent402-dev/agent402-toolkit/issues/2
@@ -211,30 +238,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
+- Show a helpful page for wrong addresses — `BudgetGate/soroban-budget-dashboard` (0 评论)
+  - https://github.com/BudgetGate/soroban-budget-dashboard/issues/200
+- Write a guide to finding and fixing a cost regression — `BudgetGate/soroban-budget-core` (0 评论)
+  - https://github.com/BudgetGate/soroban-budget-core/issues/200
+- Show the numbers of a first run in a useful way — `BudgetGate/soroban-budget-action` (0 评论)
+  - https://github.com/BudgetGate/soroban-budget-action/issues/200
+- gmail: `in:all`, `in:read`, `in:drafts` and `label:anywhere` are read as names o — `brekkylab/backlot` (0 评论)
+  - https://github.com/brekkylab/backlot/issues/1930
+- Packages: locate consumers of an internal npm package across checkouts — `study8677/repobrain` (0 评论)
+  - https://github.com/study8677/repobrain/issues/200
+- Explain why some migration numbers are missing — `robustusforeal/qalaa` (0 评论)
+  - https://github.com/robustusforeal/qalaa/issues/200
+- Help test the Feishu channel in a mainland China tenant — `Crokily/pi-durable-bot` (0 评论)
+  - https://github.com/Crokily/pi-durable-bot/issues/200
+- Desktop table of contents: show section names on wide screens — `kalamiohq/kalamio` (1 评论)
+  - https://github.com/kalamiohq/kalamio/issues/200
+- ux(worker): surface actionable error message for InsufficientCommitmentCollatera — `PatrickEleeve/Syngrad` (0 评论)
+  - https://github.com/PatrickEleeve/Syngrad/issues/200
+- test(java): add edge-case self-tests to data-structures/disjoint-set/Template.ja — `Dash10107/dsa-cheatsheet` (0 评论)
+  - https://github.com/Dash10107/dsa-cheatsheet/issues/200
+- Implement Split PDF By Bookmarks — `nishanth-kj/Web-Utils` (0 评论)
+  - https://github.com/nishanth-kj/Web-Utils/issues/200
 - feat(library): Add zero-dependency Mailpit & MailHog REST adapters for E2E testi — `ProstoAndriuha/codesnap` (0 评论)
   - https://github.com/ProstoAndriuha/codesnap/issues/200
-- Fiscal module: unchangeable data log (DEP), audit export and backup — `Philip44-0/mcrs` (0 评论)
-  - https://github.com/Philip44-0/mcrs/issues/200
-- Stand up component testing: 47 components, zero tests, and a .tsx test would be  — `Kartik8Dwivedi/Ditto` (0 评论)
-  - https://github.com/Kartik8Dwivedi/Ditto/issues/200
-- Verify Plasma 5.27 and 6.0 to 6.4, and state the minimum version — `prostir-app/prostir` (0 评论)
-  - https://github.com/prostir-app/prostir/issues/200
-- The survey of open analysers is out of date, misses five open checkers, and reco — `martinfrancois/seizurecheck` (9 评论)
-  - https://github.com/martinfrancois/seizurecheck/issues/484
-- Ohm's Law Calculator — `adityapradhan10/squishkit` (0 评论)
-  - https://github.com/adityapradhan10/squishkit/issues/200
-- Smaller duplication: Crates panel, key-binding lists, per-mode bests, daily rand — `TMHSDigital/GH-Arcade` (0 评论)
-  - https://github.com/TMHSDigital/GH-Arcade/issues/200
-- core: decide the left-out forms of globalThis tracking in the globals and timers — `kwitsch/claude-code-plugin-tooling` (0 评论)
-  - https://github.com/kwitsch/claude-code-plugin-tooling/issues/200
-- A tall title doesn't count as content: a detail band that doesn't fit under it s — `cristianEncarnacion/ferroreport` (0 评论)
-  - https://github.com/cristianEncarnacion/ferroreport/issues/200
-- Add Mantine color-input — `Awesome-UI-collections/Awesome-UI-Design-System` (0 评论)
-  - https://github.com/Awesome-UI-collections/Awesome-UI-Design-System/issues/200
-- Native command engine: retire Python command protocol, controller and command fa — `ContributionRich/Narwhal3D` (1 评论)
-  - https://github.com/ContributionRich/Narwhal3D/issues/200
-- Proofread and improve Changelog (CHANGELOG.md) — `GotUrBack-Public/MForce-Enhanced-Framework` (1 评论)
-  - https://github.com/GotUrBack-Public/MForce-Enhanced-Framework/issues/200
 
 ---
 
