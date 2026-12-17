@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T01:23:56+00:00",
-  "duration_sec": 65.5,
+  "generated_at": "2026-12-17T10:54:31+00:00",
+  "duration_sec": 64.6,
   "bounties": [
     {
       "number": "185",
@@ -9,18 +9,18 @@
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
-        "stars": 170,
-        "forks": 27,
-        "open_issues": 11,
+        "stars": 168,
+        "forks": 28,
+        "open_issues": 12,
         "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-16T12:30:17Z",
+        "pushed_at": "2026-12-17T09:26:45Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 63012,
+        "size_kb": 69183,
         "license": "GPL-3.0",
         "closed_bounties": 0,
-        "merged_prs": 92,
-        "human_merged_prs": 86,
+        "merged_prs": 94,
+        "human_merged_prs": 88,
         "external_merged_prs": 4,
         "contributors": 17
       },
@@ -42,7 +42,7 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "近期有 86 个真人合并PR，仓库真实运作",
+          "近期有 88 个真人合并PR，仓库真实运作",
           "0 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -56,7 +56,7 @@
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 960,
+        "stars": 962,
         "forks": 139,
         "open_issues": 23,
         "created_at": "2026-08-24T06:36:40Z",
@@ -97,11 +97,109 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "69",
+      "title": "[BOUNTY $5000] dev-kp-eloper/BountyScout#1853 — 🎯 Bounty Alert: 11 New Opportunityies found",
+      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 4,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-17T09:08:40Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 207,
+        "license": "MIT",
+        "closed_bounties": 23,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-17T06:57:55Z",
+      "updated_at": "2026-12-17T07:04:43Z",
+      "body_excerpt": "Bounty: $5000\nLanguage: Python\nScore: 10885.4\nLink: https://github.com/dev-kp-eloper/BountyScout/issues/1853\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 48.0,
+        "amount": 5000.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $5000",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 23 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🚨 仓库极新且立即挂赏金，典型钓鱼特征",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "71",
+      "title": "[BOUNTY $430] adityasaxena15/bounty-hunter#28 — Bounty digest 2026-12-17",
+      "url": "https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 4,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-17T09:08:40Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 207,
+        "license": "MIT",
+        "closed_bounties": 23,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-17T08:48:39Z",
+      "updated_at": "2026-12-17T09:05:05Z",
+      "body_excerpt": "Bounty: $430\nLanguage: Python\nScore: 936.1\nLink: https://github.com/adityasaxena15/bounty-hunter/issues/28\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 48.0,
+        "amount": 430.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $430",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 23 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🚨 仓库极新且立即挂赏金，典型钓鱼特征",
+          "🤖 需求体量小，可能适合自动化"
         ]
       }
     },
@@ -261,12 +359,12 @@
         "full_name": "digitopia376-sketch/bounty-board",
         "stars": 0,
         "forks": 4,
-        "open_issues": 29,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-17T01:18:19Z",
+        "pushed_at": "2026-12-17T09:08:40Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 154,
+        "size_kb": 207,
         "license": "MIT",
         "closed_bounties": 23,
         "merged_prs": 6,
@@ -310,12 +408,12 @@
         "full_name": "digitopia376-sketch/bounty-board",
         "stars": 0,
         "forks": 4,
-        "open_issues": 29,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-17T01:18:19Z",
+        "pushed_at": "2026-12-17T09:08:40Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 154,
+        "size_kb": 207,
         "license": "MIT",
         "closed_bounties": 23,
         "merged_prs": 6,
@@ -359,12 +457,12 @@
         "full_name": "digitopia376-sketch/bounty-board",
         "stars": 0,
         "forks": 4,
-        "open_issues": 29,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-17T01:18:19Z",
+        "pushed_at": "2026-12-17T09:08:40Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 154,
+        "size_kb": 207,
         "license": "MIT",
         "closed_bounties": 23,
         "merged_prs": 6,
@@ -1899,7 +1997,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=37/1 异常",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -2087,7 +2185,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "4 天内有提交，项目活跃",
+          "5 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2134,7 +2232,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=37/1 异常",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2228,7 +2326,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 272 天无提交，项目停滞",
+          "已 273 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2300,7 +2398,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 44,
+        "forks": 43,
         "open_issues": 9,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-16T01:42:35Z",
@@ -2331,7 +2429,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 44,
+        "forks": 43,
         "open_issues": 9,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-16T01:42:35Z",
@@ -2389,7 +2487,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 44,
+        "forks": 43,
         "open_issues": 9,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-16T01:42:35Z",
@@ -2447,7 +2545,7 @@
       "repo_info": {
         "full_name": "flowese/UdioWrapper",
         "stars": 184,
-        "forks": 95,
+        "forks": 94,
         "open_issues": 48,
         "created_at": "2024-04-12T16:10:59Z",
         "pushed_at": "2024-07-22T17:47:47Z",
@@ -2466,231 +2564,236 @@
   ],
   "signals": [
     {
-      "title": "Taida_Century_nRF52_minidev - pin mapping",
-      "url": "https://github.com/sandeepmistry/arduino-nRF5/issues/200",
-      "repo": "sandeepmistry/arduino-nRF5",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 9,
-      "body_excerpt": "First up - the README reference no longer has a valid link. Im planning on hosting the schematics i was provided, so i can provide somewhere to point to if needed. For reference, it seems to also be called 'Gold Core' at this point in time on aliexpress.\n\nRegarding the variant.h pin mapping by @carl"
-    },
-    {
-      "title": "Increase the performance of parsing and evaluation speed",
-      "url": "https://github.com/haskell-nix/hnix/issues/200",
-      "repo": "haskell-nix/hnix",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 35,
-      "body_excerpt": "Here's the bar:\r\n\r\n```\r\n[nix-shell:~/src/hnix]$ time nix-instantiate -I nix=$PWD/data/nix/corepkgs --eval --expr \"import $HOME/src/nix/nixpkgs {}\" > /dev/null\r\n\r\nreal\t0m0.089s\r\nuser\t0m0.077s\r\nsys\t0m0.010s\r\n\r\n[nix-shell:~/src/hnix]$ time ./dist/build/hnix/hnix -I nix=$PWD/data/nix/corepkgs --eval --e"
-    },
-    {
-      "title": "Publish on Debian/Ubuntu repositories",
-      "url": "https://github.com/editorconfig-checker/editorconfig-checker/issues/200",
-      "repo": "editorconfig-checker/editorconfig-checker",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 3,
-      "body_excerpt": "Hey! :wave:\r\n\r\nIt would be cool if `editorconfig-checker` would be published on other repositories than Arch, like Debian/Ubuntu repositories.\r\nPractically it would be cool that with my Ubuntu 22.04 LTS version, I will be able to do `sudo apt install editorconfig-checker` to install it easily.\r\n\r\nI "
-    },
-    {
-      "title": "GitLab CI yaml includes custom tags that cannot be resolved by from_yaml ",
-      "url": "https://github.com/JonathonReinhart/scuba/issues/200",
-      "repo": "JonathonReinhart/scuba",
+      "title": "Support multilingual document embeddings (dense, BM25, reranker, chunking)",
+      "url": "https://github.com/jus-a-dev/Simple_RAG/issues/16",
+      "repo": "jus-a-dev/Simple_RAG",
       "labels": [
         "enhancement",
-        "help wanted",
-        "gitlab-ci"
-      ],
-      "comments": 2,
-      "body_excerpt": "GitLab has added a custom yaml tag: [!reference](https://docs.gitlab.com/ee/ci/yaml/yaml_optimization.html#reference-tags). This tag copies content from another path within the yaml document. The example use cases are to reuse script blocks in other CI jobs. Implementation in ruby is here: [lib/gitl"
-    },
-    {
-      "title": "CON-7: Discover connectors, checkers and channels through entry points",
-      "url": "https://github.com/HelloTrillion/trillion/issues/200",
-      "repo": "HelloTrillion/trillion",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "area:connectors",
-        "P0"
+        "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "pyproject.toml declares trillion.connectors, trillion.checkers and trillion.channels with no entries, and only trillion.tools is discovered. Connectors (src/trillion/connectors/), watchers (src/trillion/attention/) and channels (src/trillion/channels/manager.py) are wired by hand. Give each a small "
+      "body_excerpt": "## Problem\n\nEvery stage of retrieval is tuned for English, so documents and questions in other languages (Hindi, Spanish, Arabic, Chinese and so on) retrieve poorly, and a cross-lingual question (for example Hindi question, English document) cannot work at all.\n\nWhat is English-only today:\n\n1. **Den"
     },
     {
-      "title": "Chinese formatting crash on dedicated servers",
-      "url": "https://github.com/joshiejack/Harvest-Festival/issues/200",
-      "repo": "joshiejack/Harvest-Festival",
-      "labels": [
-        "to investigate",
-        "help wanted"
-      ],
-      "comments": 9,
-      "body_excerpt": "when talking to blacksmith game crashed,version:Harvest-Festival-1.10.2-0.6.0-219,follow the log:\r\nTranslatableComponent{key='disconnect.genericReason', args=[Internal Exception: java.io.IOException: Error while read(...): Connection reset by peer], siblings=[], style=Style{hasParent=false, color=nu"
-    },
-    {
-      "title": "Windows - RAM SEARCH:  The ability to edit an address value.",
-      "url": "https://github.com/TASEmulators/desmume/issues/200",
-      "repo": "TASEmulators/desmume",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "winport"
-      ],
-      "comments": 2,
-      "body_excerpt": "The ram search (and ram watch too) would be complete if it has a poke feature by double clicking an address value in the ram search results to make a change to it on the fly. \r\n\r\nA feature like this would be useful when searching the games ASM or static addresses and would speed things up wile hacki"
-    },
-    {
-      "title": "Apply Solution Upgrade",
-      "url": "https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200",
-      "repo": "WaelHamze/dyn365-ce-vsts-tasks",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 1,
-      "body_excerpt": "Hi,\r\n\r\nI was wondering if somebody could help. We are using these Power Devops tools. When we apply solution upgrade it is not deleting old web resources which are not part of our new version of solution.\r\n\r\n\r\n![Capture-CICD](https://user-images.githubusercontent.com/66673559/89392120-03634d00-d701-"
-    },
-    {
-      "title": "PHP postfix templates blank in settings",
-      "url": "https://github.com/xylo/intellij-postfix-templates/issues/200",
-      "repo": "xylo/intellij-postfix-templates",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 2,
-      "body_excerpt": "![image](https://user-images.githubusercontent.com/2361308/123330232-5855bf00-d570-11eb-804b-6ddb43aad962.png)\r\n\r\nI have tried to reinstall the plugin.\r\n\r\nAlso tried to remove `/Users/{me}/Library/Application Support/JetBrains/Toolbox/apps/PhpStorm/ch-0/211.7142.44/PhpStorm.app.plugins/intellij-post"
-    },
-    {
-      "title": "Add type information",
-      "url": "https://github.com/aesara-devs/aesara/issues/200",
-      "repo": "aesara-devs/aesara",
+      "title": "Docs site: document rate limits and retry guidance",
+      "url": "https://github.com/Octo-Protocol-org/Octo-frontend/issues/848",
+      "repo": "Octo-Protocol-org/Octo-frontend",
       "labels": [
         "documentation",
-        "enhancement",
         "help wanted"
       ],
-      "comments": 2,
-      "body_excerpt": "This project would probably be a lot easier to understand and navigate with type annotations."
+      "comments": 0,
+      "body_excerpt": "## Problem\nNothing in `/docs/api` explains rate limits, `Retry-After`, or idempotency expectations for withdrawals.\n\n## Proposed change\nAdd a rate-limits section (confirm values with the backend team) with a backoff example.\n\n## Acceptance criteria\n- [ ] Values match the backend\n- [ ] Example uses j"
     },
     {
-      "title": "[Console] refresh based on changes",
-      "url": "https://github.com/drogue-iot/drogue-cloud/issues/200",
-      "repo": "drogue-iot/drogue-cloud",
+      "title": "Layout shift happens in website navigation when page is loaded",
+      "url": "https://github.com/meshery/meshery.io/issues/3486",
+      "repo": "meshery/meshery.io",
       "labels": [
-        "enhancement",
+        "kind/bug",
+        "good first issue",
         "help wanted",
-        "component/console"
-      ],
-      "comments": 2,
-      "body_excerpt": "Currently in the console we refresh after executing a change. e.g. in the device registry, we remove/add/update a device, and then refresh.\r\n\r\nHowever, sometimes (like deletions) this takes a bit longer so one needs to manually refresh. Which also isn't always obvious how to achieve that.\r\n\r\nIt woul"
-    },
-    {
-      "title": "Insulin Resistance",
-      "url": "https://github.com/dwyl/health/issues/200",
-      "repo": "dwyl/health",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "priority-1",
-        "chore",
-        "T1h",
-        "research"
-      ],
-      "comments": 2,
-      "body_excerpt": "https://m.youtube.com/watch?v=NyFSkGMWP5Q\n\nWe need to focus on this. 🎯 "
-    },
-    {
-      "title": "Collect possible \"places\" where a loading indicator might be useful",
-      "url": "https://github.com/locator-kn/web/issues/200",
-      "repo": "locator-kn/web",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "uiux",
-        "discuss"
+        "area/website"
       ],
       "comments": 1,
-      "body_excerpt": "- Open dev tools and use network-throttling (eg. 3G or less)\n\nplease extend the following list:\n- [ ] welcome.latestLocations\n- [ ] insertTrip.locations\n- [ ] search.searchResults\n- [ ] locationDetail.content\n"
+      "body_excerpt": "### Description\nWhen we load the meshery.io homepage in navigation header layout shift occurs at get started button.\n\n### Expected Behavior\nFix the layout shift\n\n### Screenshots\n\nhttps://github.com/user-attachments/assets/f6e7cb77-69a8-4606-8c02-e066789bfb49\n\n### Environment:\n - OS: Mac Linux Window"
     },
     {
-      "title": "Add a CSS preprocessor to the build tooling",
-      "url": "https://github.com/jaegertracing/jaeger-ui/issues/200",
-      "repo": "jaegertracing/jaeger-ui",
+      "title": "[Infra] Reference source node: run 3 independent testnet sources continuously",
+      "url": "https://github.com/Stellar-Unified-Price-Oracle/Stellar-Unified-Price-Oracle-Aggregator-API-Contract/issues/1018",
+      "repo": "Stellar-Unified-Price-Oracle/Stellar-Unified-Price-Oracle-Aggregator-API-Contract",
       "labels": [
         "enhancement",
         "help wanted"
       ],
-      "comments": 1,
-      "body_excerpt": "A preprocessor would reduce duplicate styles by allowing code reuse, mixins, etc.\r\n\r\n[PostCSS](http://postcss.org/) is a primary candidate.\r\n\r\n[This selection of plugins](https://jf.io/2015/10/26/a-selection-of-postcss-plugins#plugin-selection) is a good starting point, but it may need to be refresh"
+      "comments": 0,
+      "body_excerpt": "## Context\n\nA live feed needs live sources. Run the reference node with 3 keys and different upstream APIs, and monitor them.\n\n## Tasks\n\n- [ ] Write the deployment manifests and monitoring.\n\n## Acceptance criteria\n\n- 30 days of uptime (#882).\n\n## Verification\n\nBefore opening a PR, run the checklist "
     },
     {
-      "title": "Publish to Arch User Repository (AUR)",
-      "url": "https://github.com/Riff-Developers/riff/issues/200",
-      "repo": "Riff-Developers/riff",
+      "title": "[Feature] Pyth price feed adapter (off-chain pull, on-chain submit)",
+      "url": "https://github.com/Stellar-Unified-Price-Oracle/Stellar-Unified-Price-Oracle-Aggregator-API-Contract/issues/1008",
+      "repo": "Stellar-Unified-Price-Oracle/Stellar-Unified-Price-Oracle-Aggregator-API-Contract",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Context\n\nPull Pyth Hermes prices for overlapping assets and submit them as an independent source with confidence attached.\n\n## Tasks\n\n- [ ] Write the adapter, including asset mapping config.\n\n## Acceptance criteria\n\n- Live on testnet.\n\n## Verification\n\nBefore opening a PR, run the checklist in `A"
+    },
+    {
+      "title": "Task · Keep Kuramae cars behind the red light after a turn",
+      "url": "https://github.com/idanhacm/tokyo-walk/issues/61",
+      "repo": "idanhacm/tokyo-walk",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "**P1 · Ready to claim · Street traffic and release checks**  \nTaitō · Refs #6 · [Play the prototype](https://tokyo-walk.idanhacm.chatgpt.site/)\n\n**Dependencies** — None remaining. Short lanes and joining traffic landed in 6b30d9d and d80281c. Run this directly while #27 investigates the preceding to"
+    },
+    {
+      "title": "Add Compose UI smoke tests (optional)",
+      "url": "https://github.com/ShivSt/PrivateSalaryCalculator/issues/33",
+      "repo": "ShivSt/PrivateSalaryCalculator",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "testing",
+        "P3"
+      ],
+      "comments": 0,
+      "body_excerpt": "**Priority:** P3\n\n**Cases:** enter CTC → take-home appears; regime switch updates tax; theme change applies. Decide between Robolectric and an emulator job in CI before implementing.\n"
+    },
+    {
+      "title": "Localization (starting with Hindi)",
+      "url": "https://github.com/ShivSt/PrivateSalaryCalculator/issues/27",
+      "repo": "ShivSt/PrivateSalaryCalculator",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "P3"
+      ],
+      "comments": 0,
+      "body_excerpt": "**Priority:** P3\n\n**Problem:** All UI text is hardcoded in Compose.\n\n**Acceptance criteria:**\n- [ ] Move user-facing strings to `strings.xml`\n- [ ] Add `values-hi` translation and a language setting or system-locale following\n"
+    },
+    {
+      "title": "[Testing] Remove tests that only assert a constant or a storage write they just made",
+      "url": "https://github.com/Stellar-Unified-Price-Oracle/Stellar-Unified-Price-Oracle-Aggregator-API-Contract/issues/979",
+      "repo": "Stellar-Unified-Price-Oracle/Stellar-Unified-Price-Oracle-Aggregator-API-Contract",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Context\n\nAudit the suites for tautologies (#829 follow-up), starting with the 71 tests that have an unused `admin`.\n\n## Tasks\n\n- [ ] List them, then delete or strengthen each.\n\n## Acceptance criteria\n\n- Every remaining test asserts behaviour.\n\n## Verification\n\nBefore opening a PR, run the checkli"
+    },
+    {
+      "title": "Support shareable links to a whole floor, without selecting a person",
+      "url": "https://github.com/Xasan044/forum-3d/issues/3",
+      "repo": "Xasan044/forum-3d",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Scenario\n\nAn organizer wants to send attendees a link to the second-floor networking area. Current links can point to a team member. A whole-floor link would also support areas without assigned staff.\n\n## Proposed behavior\n\n- [ ] Open `?event=forum&floor=f2` on floor 2 in both 3D and plan views, "
+    },
+    {
+      "title": "[Help wanted] Translations: Parkland in your language",
+      "url": "https://github.com/flatpark/parkland/issues/43",
+      "repo": "flatpark/parkland",
+      "labels": [
+        "good first issue",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "Parkland's source language is now English (#42, closing #39), and every other language is a single file under [`locales/`](https://github.com/flatpark/parkland/tree/main/locales). Adding a language means adding that one file. No code changes are needed: Parkland picks it up by its name and follows t"
+    },
+    {
+      "title": "test(dsse): add edge-case unit tests for malformed or tampered DSSE envelopes",
+      "url": "https://github.com/RobinALG87/agent-evidence/issues/3",
+      "repo": "RobinALG87/agent-evidence",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "testing"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Summary\nExpand negative test coverage for in-toto DSSE attestation verification: invalid base64 payloads, mismatched payloadType, truncated signatures, and extra unknown fields.\n\n### Acceptance Criteria\n- All tampered or malformed envelopes fail closed with typed errors (never silently pass).\n- "
+    },
+    {
+      "title": "feat(examples): add GitHub Actions workflow example combining agent-evidence gate with PR comments",
+      "url": "https://github.com/RobinALG87/agent-evidence/issues/2",
+      "repo": "RobinALG87/agent-evidence",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Summary\nProvide a copy-pasteable GitHub Actions workflow example showing how to run `agent-evidence` as a fail-closed PR release gate and post a concise pass/fail verification summary on pull requests.\n\n### Acceptance Criteria\n- Uses least-privilege `permissions:` block (`contents: read`, `pull-"
+    },
+    {
+      "title": "feat(cli): add --format sarif output for GitHub Code Scanning integration",
+      "url": "https://github.com/RobinALG87/agent-evidence/issues/1",
+      "repo": "RobinALG87/agent-evidence",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Summary\nAdd a SARIF 2.1.0 output option to the `agent-evidence` verification CLI so failed claim-grounding or trace-verification checks can be uploaded directly to GitHub Security / Code Scanning in CI pipelines.\n\n### Acceptance Criteria\n- Pure Python stdlib JSON serialization (zero new runtime "
+    },
+    {
+      "title": "docs(integrations): add Cursor & Windsurf read-only MCP quickstart snippet",
+      "url": "https://github.com/RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory/issues/66",
+      "repo": "RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Summary\nAdd verified, copy-pasteable stdio MCP configuration snippets for Cursor and Windsurf under `docs/AGENT_MEMORY_INTEGRATIONS.md` highlighting `mnemocore-mcp`'s read-only-by-default mode and explicit `--db` / `--tenant` / `--user` / `--agent` scope flags.\n\n### Acceptance Criteria\n- Uses th"
+    },
+    {
+      "title": "feat(semantic): add Ollama / OpenAI-compatible local SemanticEmbedder example adapter",
+      "url": "https://github.com/RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory/issues/65",
+      "repo": "RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Summary\nMnemoCore's core stays strictly zero-dependency (`dependencies = []`) while supporting pluggable neural embeddings via the `SemanticEmbedder` protocol. Adding a clean, stdlib-only (`urllib.request`) example adapter for local Ollama (`/api/embeddings`) under `examples/` would make it triv"
+    },
+    {
+      "title": "feat(cli): add --format jsonl option to export command",
+      "url": "https://github.com/RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory/issues/64",
+      "repo": "RobinALG87/MnemoCore-Persistent-Cognitive-Ai-Memory",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Summary\nAdd a `--format jsonl` output mode to the CLI export/history workflow so users can pipe scoped memory records directly into `jq`, DuckDB, or offline evaluation scripts.\n\n### Acceptance Criteria\n- Exported lines are valid newline-delimited JSON objects with deterministic key ordering.\n- R"
+    },
+    {
+      "title": "Say roughly what a paid command will cost before it makes its first call",
+      "url": "https://github.com/gal-a/qikly/issues/171",
+      "repo": "gal-a/qikly",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "qikly already prints a forecast before a full run (`qikly --tasks ...`, and so `--demo` and the MCP `qikly_run` tool): the median calls and tokens of your past runs, or shipped defaults, labelled as a projection (`src/qikly/forecast.py`, printed in `src/qikly/cli.py` before the task processes start)"
+    },
+    {
+      "title": "Try Ghostwright on real Windows or macOS and report what works",
+      "url": "https://github.com/Samad126/ghostwright/issues/11",
+      "repo": "Samad126/ghostwright",
       "labels": [
         "help wanted",
         "good first issue"
       ],
-      "comments": 6,
-      "body_excerpt": "### Problem\nThe current version of Riff on the Arch User Repository (AUR) is outdated and unmaintained. This has caused us to receive multiple bug reports from Arch users using outdated versions of Riff. \n\n### Goal\nTo address this we want a way to automatically push updates to the AUR when a new bui"
-    },
-    {
-      "title": "Actualizar - Pasos del tutorial Learn Angular",
-      "url": "https://github.com/angular-hispano/angular-docs-es/issues/200",
-      "repo": "angular-hispano/angular-docs-es",
-      "labels": [
-        "help wanted",
-        "docs-translation"
-      ],
       "comments": 0,
-      "body_excerpt": "El original cambió después de traducirse. Solo hay que aplicar el delta al español, no retraducir.\n\nCómo hacerlo: [actualizar una traducción](https://github.com/angular-hispano/angular-docs-es/blob/main/CONTRIBUTING.md#actualizar). El número entre paréntesis son las líneas de prosa que cambiaron.\n\n#"
+      "body_excerpt": "The Windows and macOS backends are compiled and unit-tested in CI, but nobody has driven them end to end yet (see *How far each system is* in the README).\n\nIf you have a Windows or macOS machine: install the latest release, run `ghostwright doctor`, then try a simple task (open an app, type text, cl"
     },
     {
-      "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
-      "url": "https://github.com/Philip44-0/mcrs/issues/200",
-      "repo": "Philip44-0/mcrs",
-      "labels": [
-        "help wanted",
-        "feature",
-        "module"
-      ],
-      "comments": 0,
-      "body_excerpt": "Store the signed receipts in a log that cannot be changed and export it in the format the tax audit expects. Include the quarterly backup reminder.\n\nPart of the milestone *M11 - Fiscal Support*. Background and the full list: [docs/fiscal-requirements.md](https://github.com/Philip44-0/mcrs/blob/main/"
-    },
-    {
-      "title": "Document approach to form submit buttons",
-      "url": "https://github.com/springernature/frontend-playbook/issues/200",
-      "repo": "springernature/frontend-playbook",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "There was recently a discussion on Slack wrt whether to use `<input type=\"submit\">` or `<button>` for form submit buttons. It was agreed in the end that we should use `<button>`.\r\n\r\nSee #frontend 26th Sept 1:54PM: https://springernature.slack.com/archives/C0GDUEGMS/p1506430489000133\r\n\r\nSomeone needs"
-    },
-    {
-      "title": "Upgrade knex to version 0.21.8",
-      "url": "https://github.com/splashinn/nog/issues/200",
-      "repo": "splashinn/nog",
+      "title": "Select the todo text when editing starts",
+      "url": "https://github.com/BinaryBaconLabs/todo-app/issues/73",
+      "repo": "BinaryBaconLabs/todo-app",
       "labels": [
         "enhancement",
+        "good first issue",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "Libraries.io has found that there is a newer version of knex that this project depends on.\n\nMore info: https://libraries.io/npm/knex/0.21.8"
-    },
-    {
-      "title": "uniapp使用官网示例报错",
-      "url": "https://github.com/spritejs/spritejs/issues/200",
-      "repo": "spritejs/spritejs",
-      "labels": [
-        "help wanted",
-        "compatibility"
-      ],
-      "comments": 1,
-      "body_excerpt": "新建了一个uniapp项目，试用官网示例时报错。以下是代码：\r\n```html\r\n\t<div class=\"content\">\r\n\r\n\t\t<div id=\"stage\"></div>\r\n\t</div>\r\n\r\n\r\n<script>\r\n\timport * as spritejs from 'spritejs'\r\n\texport default {\r\n\t\tdata() {\r\n\t\t\treturn {\r\n\t\t\t\ttitle: 'Hello'\r\n\t\t\t}\r\n\t\t},\r\n\t\tonLoad() {\r\n\r\n\t\t},\r\n\t\tonShow() {\r\n\r\n\t\t},\r\n\t\tmounted() {\r\n\t\t\tdebugge"
+      "body_excerpt": "Editing a todo puts the cursor at the end of the text, so replacing the whole thing means selecting it by hand first.\n\nWhen a todo goes into edit mode, select the existing text in the edit input so typing replaces it (focus already lands there). Change is in src/App.js, plus a test in src/App.test.j"
     },
     {
       "title": "The Obsidian Reminder plugin's `(@2026-12-18 10:00)` stays in the idea text",
@@ -2714,19 +2817,6 @@
       ],
       "comments": 0,
       "body_excerpt": "## What's wrong\n\n`go tool cover -func` reports **72.7%** for this exported function at internal/stellar/events.go:291. The uncovered statements are the branches a test never drives, which in this repository are overwhelmingly the error returns — exactly what CLAUDE.md §8 requires be tested: “Every e"
-    },
-    {
-      "title": "fix(mpp): MppClient doesn't reject a non-positive amount at the wire layer",
-      "url": "https://github.com/sorocharge/sorocharge-core/issues/500",
-      "repo": "sorocharge/sorocharge-core",
-      "labels": [
-        "bug",
-        "good first issue",
-        "low",
-        "Stellar Wave"
-      ],
-      "comments": 2,
-      "body_excerpt": "<!-- wave-backlog: trivial / 100 points / area:mpp -->\n\n## Summary\nX402Client rejects a zero or negative amount from the challenge as InvalidPaymentRequired before signing. MppClient parses ChargeRequest.amount with a bare .parse(), and a non-positive value only fails later, inside build_charge_entr"
     },
     {
       "title": "No `aria-current=\"page\"` on the active navbar link",
@@ -2814,6 +2904,23 @@
       ],
       "comments": 4,
       "body_excerpt": "> 📍 **Where this lives:** the change goes in the docs repository — https://github.com/OpsiMate/documentation (Docusaurus; pages under `opsimate-docs/docs/`). Fork it, run `npm install && npm start` inside `opsimate-docs/` to preview, and open your PR there with `Closes OpsiMate/OpsiMate#<this issue "
+    },
+    {
+      "title": "Submit Evergreen to relevant awesome lists",
+      "url": "https://github.com/arminazimi/evergreen/issues/297",
+      "repo": "arminazimi/evergreen",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "roadmap",
+        "lane: free-agent",
+        "size: XS",
+        "type: docs",
+        "area: community",
+        "priority: P2"
+      ],
+      "comments": 1,
+      "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
     }
   ]
 }
