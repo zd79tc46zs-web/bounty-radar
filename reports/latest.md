@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-17T17:53:44+00:00
-- 扫描耗时：66.9 秒
+- 生成时间：2026-12-17T23:33:33+00:00
+- 扫描耗时：74.5 秒
 - GitHub 赏金候选：**8** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -11,23 +11,23 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 1. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：52.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★168 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-17T16:57:05Z
+- 仓库信号：★169 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-17T16:57:05Z
 - 判断依据：未标注金额；零评论，竞品少；近期有 89 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
-### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★962 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-04T09:46:21Z
+- 仓库信号：★963 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-04T09:46:21Z
 - 判断依据：未标注金额；零评论，竞品少；13 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
@@ -36,7 +36,7 @@
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；5 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
-### 4. [Multi Chain Arbitrage](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 4. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
@@ -45,7 +45,7 @@
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；5 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
-### 5. [Multi Chain Arbitrage](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 5. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
@@ -54,7 +54,7 @@
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；5 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
-### 6. [[BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 6. [[BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
 - **金额**：$300
@@ -63,7 +63,7 @@
 - 仓库信号：★0 ｜ 历史结清赏金 25 笔 ｜ 提交于 2026-12-17T15:43:42Z
 - 判断依据：金额 $300；零评论，竞品少；有 6 个真人合并PR；历史结清 25 笔赏金；0 天内有提交，项目活跃；🚨 仓库极新且立即挂赏金，典型钓鱼特征；🤖 需求体量小，可能适合自动化
 
-### 7. [[BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 7. [[BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
 - **金额**：$300
@@ -72,7 +72,7 @@
 - 仓库信号：★0 ｜ 历史结清赏金 25 笔 ｜ 提交于 2026-12-17T15:43:42Z
 - 判断依据：金额 $300；零评论，竞品少；有 6 个真人合并PR；历史结清 25 笔赏金；0 天内有提交，项目活跃；🚨 仓库极新且立即挂赏金，典型钓鱼特征；🤖 需求体量小，可能适合自动化
 
-### 8. [[BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gallery](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 8. [[BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gallery](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：45.8/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
 - **金额**：$200
@@ -225,7 +225,7 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- [Roadmap] [Data] Migrate energy amounts from floating point to exact decimal rep — `daree-dev/Africanking` (0 评论)
+- [Roadmap] [Data] Migrate energy amounts from floating point to exact decimal rep — `daree-dev/Africanking` (1 评论)
   - https://github.com/daree-dev/Africanking/issues/200
 - Show a helpful page for wrong addresses — `BudgetGate/soroban-budget-dashboard` (2 评论)
   - https://github.com/BudgetGate/soroban-budget-dashboard/issues/200
