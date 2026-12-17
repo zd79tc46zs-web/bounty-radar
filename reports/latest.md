@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-16T18:52:57+00:00
-- 扫描耗时：70.7 秒
-- GitHub 赏金候选：**11** 条
+- 生成时间：2026-12-17T01:23:56+00:00
+- 扫描耗时：65.5 秒
+- GitHub 赏金候选：**8** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -11,31 +11,15 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [[BOUNTY] Suggestion #1369](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
-
-- **可信度评分**：63.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
-- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
-- **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 45 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 23 个真人合并PR，仓库真实运作；历史结清 45 笔赏金；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 2. [[BOUNTY] Suggestion #1378](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
-
-- **可信度评分**：59.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
-- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
-- **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 45 笔 ｜ 提交于 2026-12-13T04:54:01Z
-- 判断依据：未标注金额；仅 3 条评论；近期有 23 个真人合并PR，仓库真实运作；历史结清 45 笔赏金；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 3. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 1. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
 - **可信度评分**：52.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★170 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-16T12:30:17Z
+- 仓库信号：★170 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-16T12:30:17Z
 - 判断依据：未标注金额；零评论，竞品少；近期有 86 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
-### 4. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
@@ -43,7 +27,7 @@
 - 仓库信号：★960 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-04T09:46:21Z
 - 判断依据：未标注金额；零评论，竞品少；12 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 5. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
@@ -52,7 +36,7 @@
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；4 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
-### 6. [Multi Chain Arbitrage](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 4. [Multi Chain Arbitrage](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
@@ -61,7 +45,7 @@
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；4 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
-### 7. [Multi Chain Arbitrage](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 5. [Multi Chain Arbitrage](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
@@ -70,37 +54,32 @@
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；4 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
-### 8. [BOUNTY: End-to-end wrapper for one paid gateway tool (contract analysis / NFT intel / law lookup)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 6. [[BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
-- **可信度评分**：46.0/100 ｜ 仓库：`bshelby88/raen-bounties`
+- **可信度评分**：48.0/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$300
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★0 ｜ 历史结清赏金 3 笔 ｜ 提交于 2026-11-17T03:00:19Z
-- 判断依据：未标注金额；零评论，竞品少；有 5 个真人合并PR；29 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★0 ｜ 历史结清赏金 23 笔 ｜ 提交于 2026-12-17T01:18:19Z
+- 判断依据：金额 $300；零评论，竞品少；有 6 个真人合并PR；历史结清 23 笔赏金；0 天内有提交，项目活跃；🚨 仓库极新且立即挂赏金，典型钓鱼特征；🤖 需求体量小，可能适合自动化
 
-### 9. [[Bounty] `argument rejected schema` — answer 2 linked question(s)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 7. [[BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
-- **可信度评分**：45.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
-- **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
-- **大陆可收款**：⛔ 否
-- 仓库信号：★548 ｜ 历史结清赏金 328 笔 ｜ 提交于 2026-12-16T15:37:19Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 92 个真人合并PR，仓库真实运作；历史结清 328 笔赏金；0 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
+- **可信度评分**：48.0/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$300
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 23 笔 ｜ 提交于 2026-12-17T01:18:19Z
+- 判断依据：金额 $300；零评论，竞品少；有 6 个真人合并PR；历史结清 23 笔赏金；0 天内有提交，项目活跃；🚨 仓库极新且立即挂赏金，典型钓鱼特征；🤖 需求体量小，可能适合自动化
 
-### 10. [[Bounty] `appropriate shell way` — answer 2 linked question(s)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
+### 8. [[BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gallery](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
 
-- **可信度评分**：45.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
-- **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
-- **大陆可收款**：⛔ 否
-- 仓库信号：★548 ｜ 历史结清赏金 328 笔 ｜ 提交于 2026-12-16T15:37:19Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 92 个真人合并PR，仓库真实运作；历史结清 328 笔赏金；0 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 11. [[Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)](https://github.com/SingularityNet-Ambassador-Program/African-Guild/issues/31)
-
-- **可信度评分**：45.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
-- **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
-- **大陆可收款**：⛔ 否
-- 仓库信号：★548 ｜ 历史结清赏金 328 笔 ｜ 提交于 2026-12-16T15:37:19Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 92 个真人合并PR，仓库真实运作；历史结清 328 笔赏金；0 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
+- **可信度评分**：45.8/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$200
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 23 笔 ｜ 提交于 2026-12-17T01:18:19Z
+- 判断依据：金额 $200；零评论，竞品少；有 6 个真人合并PR；历史结清 23 笔赏金；0 天内有提交，项目活跃；🚨 仓库极新且立即挂赏金，典型钓鱼特征；🤖 需求体量小，可能适合自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -246,30 +225,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Show a helpful page for wrong addresses — `BudgetGate/soroban-budget-dashboard` (0 评论)
-  - https://github.com/BudgetGate/soroban-budget-dashboard/issues/200
-- Write a guide to finding and fixing a cost regression — `BudgetGate/soroban-budget-core` (0 评论)
-  - https://github.com/BudgetGate/soroban-budget-core/issues/200
-- Show the numbers of a first run in a useful way — `BudgetGate/soroban-budget-action` (0 评论)
-  - https://github.com/BudgetGate/soroban-budget-action/issues/200
-- Packages: locate consumers of an internal npm package across checkouts — `study8677/repobrain` (0 评论)
-  - https://github.com/study8677/repobrain/issues/200
-- Explain why some migration numbers are missing — `robustusforeal/qalaa` (0 评论)
-  - https://github.com/robustusforeal/qalaa/issues/200
-- Help test the Feishu channel in a mainland China tenant — `Crokily/pi-durable-bot` (0 评论)
-  - https://github.com/Crokily/pi-durable-bot/issues/200
-- Desktop table of contents: show section names on wide screens — `kalamiohq/kalamio` (1 评论)
-  - https://github.com/kalamiohq/kalamio/issues/200
-- ux(worker): surface actionable error message for InsufficientCommitmentCollatera — `PatrickEleeve/Syngrad` (0 评论)
-  - https://github.com/PatrickEleeve/Syngrad/issues/200
-- test(java): add edge-case self-tests to data-structures/disjoint-set/Template.ja — `Dash10107/dsa-cheatsheet` (0 评论)
-  - https://github.com/Dash10107/dsa-cheatsheet/issues/200
-- Implement Split PDF By Bookmarks — `nishanth-kj/Web-Utils` (0 评论)
-  - https://github.com/nishanth-kj/Web-Utils/issues/200
-- feat(library): Add zero-dependency Mailpit & MailHog REST adapters for E2E testi — `ProstoAndriuha/codesnap` (0 评论)
-  - https://github.com/ProstoAndriuha/codesnap/issues/200
-- Feature: кабинет заработка автора и безопасная подготовка выплат (без включения) — `AzizIo/crug-bot` (3 评论)
-  - https://github.com/AzizIo/crug-bot/issues/91
+- Taida_Century_nRF52_minidev - pin mapping — `sandeepmistry/arduino-nRF5` (9 评论)
+  - https://github.com/sandeepmistry/arduino-nRF5/issues/200
+- Increase the performance of parsing and evaluation speed — `haskell-nix/hnix` (35 评论)
+  - https://github.com/haskell-nix/hnix/issues/200
+- Publish on Debian/Ubuntu repositories — `editorconfig-checker/editorconfig-checker` (3 评论)
+  - https://github.com/editorconfig-checker/editorconfig-checker/issues/200
+- GitLab CI yaml includes custom tags that cannot be resolved by from_yaml  — `JonathonReinhart/scuba` (2 评论)
+  - https://github.com/JonathonReinhart/scuba/issues/200
+- CON-7: Discover connectors, checkers and channels through entry points — `HelloTrillion/trillion` (0 评论)
+  - https://github.com/HelloTrillion/trillion/issues/200
+- Chinese formatting crash on dedicated servers — `joshiejack/Harvest-Festival` (9 评论)
+  - https://github.com/joshiejack/Harvest-Festival/issues/200
+- Windows - RAM SEARCH:  The ability to edit an address value. — `TASEmulators/desmume` (2 评论)
+  - https://github.com/TASEmulators/desmume/issues/200
+- Apply Solution Upgrade — `WaelHamze/dyn365-ce-vsts-tasks` (1 评论)
+  - https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200
+- PHP postfix templates blank in settings — `xylo/intellij-postfix-templates` (2 评论)
+  - https://github.com/xylo/intellij-postfix-templates/issues/200
+- Add type information — `aesara-devs/aesara` (2 评论)
+  - https://github.com/aesara-devs/aesara/issues/200
+- [Console] refresh based on changes — `drogue-iot/drogue-cloud` (2 评论)
+  - https://github.com/drogue-iot/drogue-cloud/issues/200
+- Insulin Resistance — `dwyl/health` (2 评论)
+  - https://github.com/dwyl/health/issues/200
 
 ---
 
