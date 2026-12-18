@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T23:33:33+00:00",
-  "duration_sec": 74.5,
+  "generated_at": "2026-12-18T05:05:50+00:00",
+  "duration_sec": 72.7,
   "bounties": [
     {
       "number": "185",
@@ -62,7 +62,7 @@
         "created_at": "2026-08-24T06:36:40Z",
         "pushed_at": "2026-12-04T09:46:21Z",
         "archived": false,
-        "watchers": 7,
+        "watchers": 8,
         "size_kb": 11631,
         "license": "Apache-2.0",
         "closed_bounties": 4,
@@ -1866,8 +1866,8 @@
       "repo_info": {
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
-        "forks": 37,
-        "open_issues": 5,
+        "forks": 38,
+        "open_issues": 6,
         "created_at": "2025-09-03T16:52:42Z",
         "pushed_at": "2026-12-09T04:05:09Z",
         "archived": false,
@@ -1898,8 +1898,8 @@
           "金额 $75",
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
-          "🚨 刷量/农场特征：零关注者、fork/star=37/1 异常",
-          "8 天内有提交，项目活跃",
+          "🚨 刷量/农场特征：零关注者、fork/star=38/1 异常",
+          "9 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -1960,8 +1960,8 @@
       "repo_info": {
         "full_name": "ubiquity/ubq.fi-router",
         "stars": 1,
-        "forks": 29,
-        "open_issues": 3,
+        "forks": 30,
+        "open_issues": 4,
         "created_at": "2025-06-18T08:58:46Z",
         "pushed_at": "2026-12-07T14:37:10Z",
         "archived": false,
@@ -1992,7 +1992,7 @@
           "金额 $75",
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "🚨 刷量/农场特征：零关注者、fork/star=29/1 异常",
+          "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
           "10 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
@@ -2101,8 +2101,8 @@
       "repo_info": {
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
-        "forks": 37,
-        "open_issues": 5,
+        "forks": 38,
+        "open_issues": 6,
         "created_at": "2025-09-03T16:52:42Z",
         "pushed_at": "2026-12-09T04:05:09Z",
         "archived": false,
@@ -2133,8 +2133,8 @@
           "金额 $300",
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
-          "🚨 刷量/农场特征：零关注者、fork/star=37/1 异常",
-          "8 天内有提交，项目活跃",
+          "🚨 刷量/农场特征：零关注者、fork/star=38/1 异常",
+          "9 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2149,8 +2149,8 @@
       "repo_info": {
         "full_name": "ubiquity/uusd.ubq.fi",
         "stars": 0,
-        "forks": 38,
-        "open_issues": 13,
+        "forks": 39,
+        "open_issues": 14,
         "created_at": "2024-08-08T15:25:42Z",
         "pushed_at": "2026-12-13T11:50:58Z",
         "archived": false,
@@ -2440,15 +2440,15 @@
       "repo": "flowese/UdioWrapper",
       "amount": 20.0,
       "trying_users": 62,
-      "claimer_users": 39,
+      "claimer_users": 40,
       "languages": [
         "Python"
       ],
       "repo_info": {
         "full_name": "flowese/UdioWrapper",
         "stars": 185,
-        "forks": 94,
-        "open_issues": 48,
+        "forks": 95,
+        "open_issues": 49,
         "created_at": "2024-04-12T16:10:59Z",
         "pushed_at": "2024-07-22T17:47:47Z",
         "archived": false,
@@ -2748,7 +2748,7 @@
         "Stellar Wave",
         "priority:low"
       ],
-      "comments": 0,
+      "comments": 1,
       "body_excerpt": "## Summary\n`npm run migrate:down -- abc` passes `NaN` to `LIMIT`, `0` or `-1` produce a Postgres error or nothing, with no usage message. Separately, `down` orders only by `applied_at`, and ties are possible (rows backfilled from older installs, or several migrations recorded in one transaction), so"
     },
     {

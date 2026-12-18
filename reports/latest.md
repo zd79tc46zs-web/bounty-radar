@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-17T23:33:33+00:00
-- 扫描耗时：74.5 秒
+- 生成时间：2026-12-18T05:05:50+00:00
+- 扫描耗时：72.7 秒
 - GitHub 赏金候选：**8** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -218,7 +218,7 @@
   - https://github.com/agent402-dev/agent402-toolkit/issues/3
 - **research implementation for Windows** — 42.0 USD ｜ `radumarias/rencfs` ｜ 已认领 0 人 ｜ 尝试中 0 人
   - https://github.com/radumarias/rencfs/issues/3
-- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 39 人 ｜ 尝试中 62 人
+- **500 Server Error - Auto Solve hcapcha** — 20.0 USD ｜ `flowese/UdioWrapper` ｜ 已认领 40 人 ｜ 尝试中 62 人
   - https://github.com/flowese/UdioWrapper/issues/7
 
 ## 四、需求信号（自建数字产品的选题来源）
