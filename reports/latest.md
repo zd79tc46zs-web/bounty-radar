@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-18T20:28:46+00:00
-- 扫描耗时：66.6 秒
+- 生成时间：2026-12-18T23:52:28+00:00
+- 扫描耗时：76.3 秒
 - GitHub 赏金候选：**6** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -206,6 +206,8 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
+- Web: add a /docs page that links to the repository documentation by audience — `standing-order-labs/standing-order` (1 评论)
+  - https://github.com/standing-order-labs/standing-order/issues/200
 - ✨ Activity Monitor: star rows to pin them to the top and filter to them — `hivecommons/hive` (1 评论)
   - https://github.com/hivecommons/hive/issues/25246
 - Research: lowest-memory-footprint agent harness (Rust pi alternative?) — `tuna-os/hive` (3 评论)
@@ -214,8 +216,6 @@
   - https://github.com/hasan2733/panic-support-website/issues/200
 - fix: write three values per keypoint when 0 0 marks a missing point — `lehuuchinh/labelint-rust` (0 评论)
   - https://github.com/lehuuchinh/labelint-rust/issues/200
-- Show a helpful page for wrong addresses — `BudgetGate/soroban-budget-dashboard` (2 评论)
-  - https://github.com/BudgetGate/soroban-budget-dashboard/issues/200
 - Show the numbers of a first run in a useful way — `BudgetGate/soroban-budget-action` (0 评论)
   - https://github.com/BudgetGate/soroban-budget-action/issues/200
 - Help test the Feishu channel in a mainland China tenant — `Crokily/pi-durable-bot` (0 评论)

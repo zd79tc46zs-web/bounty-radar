@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T20:28:46+00:00",
-  "duration_sec": 66.6,
+  "generated_at": "2026-12-18T23:52:28+00:00",
+  "duration_sec": 76.3,
   "bounties": [
     {
       "number": "185",
@@ -1861,7 +1861,7 @@
       "repo_info": {
         "full_name": "ubiquity/ubq.fi-router",
         "stars": 1,
-        "forks": 30,
+        "forks": 29,
         "open_issues": 4,
         "created_at": "2025-06-18T08:58:46Z",
         "pushed_at": "2026-12-07T14:37:10Z",
@@ -1893,7 +1893,7 @@
           "金额 $75",
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
+          "🚨 刷量/农场特征：零关注者、fork/star=29/1 异常",
           "11 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
@@ -2356,7 +2356,7 @@
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2366,6 +2366,21 @@
     }
   ],
   "signals": [
+    {
+      "title": "Web: add a /docs page that links to the repository documentation by audience",
+      "url": "https://github.com/standing-order-labs/standing-order/issues/200",
+      "repo": "standing-order-labs/standing-order",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "help wanted",
+        "complexity:trivial",
+        "web",
+        "Stellar Wave"
+      ],
+      "comments": 1,
+      "body_excerpt": "## Description\nThe documentation lives on GitHub, and visitors to the demo have no map of it.\n\n## Requirements and context\n- [ ] app/docs/page.tsx lists the main docs grouped by merchants, subscribers and contributors\n- [ ] Links open the GitHub-rendered files\n- [ ] The page has a proper heading str"
+    },
     {
       "title": "✨ Activity Monitor: star rows to pin them to the top and filter to them",
       "url": "https://github.com/hivecommons/hive/issues/25246",
@@ -2414,18 +2429,6 @@
       ],
       "comments": 0,
       "body_excerpt": "With `kpt_shape: [k, 2]` (two values per keypoint), Ultralytics cannot mark a point as missing: `0 0` is trained as a point in the top-left corner. `lint` now reports that as `keypoint-at-origin` (#196), but the fix is tedious by hand: every line of every label file must get a third value per point,"
-    },
-    {
-      "title": "Show a helpful page for wrong addresses",
-      "url": "https://github.com/BudgetGate/soroban-budget-dashboard/issues/200",
-      "repo": "BudgetGate/soroban-budget-dashboard",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "Stellar Wave"
-      ],
-      "comments": 2,
-      "body_excerpt": "## Description\nA mistyped or old link to the site leads to the host's bare error page, with no way to the dashboard.\n\n## Requirements and context\nThe app has only the route `/`, and the host has no fallback for other paths. Static hosts can serve a `404.html`; check how Vercel treats it for this kin"
     },
     {
       "title": "Show the numbers of a first run in a useful way",
@@ -2625,18 +2628,6 @@
       "body_excerpt": "`dvara-pii-detection` is a library on its own: the pattern registry, the regex detector, the checksum validators and the PII settings. It has no README, so a reader has to open the code to learn what it finds.\n\n**What to do**\n- Add `dvara-pii-detection/README.md`, a short page that says:\n  - what it"
     },
     {
-      "title": "test(stellar): cover the untested branches of DecodeChannelOpenEvent",
-      "url": "https://github.com/Tallybook-Org/tallybook/issues/500",
-      "repo": "Tallybook-Org/tallybook",
-      "labels": [
-        "good first issue",
-        "complexity: low",
-        "type: test"
-      ],
-      "comments": 0,
-      "body_excerpt": "## What's wrong\n\n`go tool cover -func` reports **72.7%** for this exported function at internal/stellar/events.go:291. The uncovered statements are the branches a test never drives, which in this repository are overwhelmingly the error returns — exactly what CLAUDE.md §8 requires be tested: “Every e"
-    },
-    {
       "title": "No `aria-current=\"page\"` on the active navbar link",
       "url": "https://github.com/StellarTickets/frontend/issues/500",
       "repo": "StellarTickets/frontend",
@@ -2737,6 +2728,18 @@
       ],
       "comments": 0,
       "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
+    },
+    {
+      "title": "corpus-repair: testdir:typeparam/issue47272.go — command exceeded time limit",
+      "url": "https://github.com/bashsharp/bashsharp-tests/issues/500",
+      "repo": "bashsharp/bashsharp-tests",
+      "labels": [
+        "good first issue",
+        "corpus-repair",
+        "group:G2-interpreter-speed"
+      ],
+      "comments": 0,
+      "body_excerpt": "**Root:** `testdir:typeparam/issue47272.go` (runner `testdir`, failing mode(s): interpreted)\n**Group:** `G2-interpreter-speed` — see [go-corpus-state-2026-09-24](https://github.com/bashsharp/bashsharp/blob/main/docs/go-corpus-state-2026-09-24.md). **Newly failing since 2026-09-17.**\n**First line of "
     }
   ]
 }
