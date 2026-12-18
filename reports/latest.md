@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-18T14:56:04+00:00
-- 扫描耗时：64.5 秒
+- 生成时间：2026-12-18T20:28:46+00:00
+- 扫描耗时：66.6 秒
 - GitHub 赏金候选：**6** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -17,7 +17,7 @@
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
 - 仓库信号：★169 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-17T16:57:05Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 89 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；零评论，竞品少；近期有 89 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
 
@@ -59,7 +59,7 @@
 - **可信度评分**：45.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
 - **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
 - **大陆可收款**：⛔ 否
-- 仓库信号：★547 ｜ 历史结清赏金 340 笔 ｜ 提交于 2026-12-18T13:25:45Z
+- 仓库信号：★547 ｜ 历史结清赏金 340 笔 ｜ 提交于 2026-12-18T16:31:07Z
 - 判断依据：未标注金额；零评论，竞品少；近期有 97 个真人合并PR，仓库真实运作；历史结清 340 笔赏金；0 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
@@ -206,30 +206,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- test(asgi): add WebSocket scope and nested ScopeContextMiddleware re-entrancy te — `harsha6107/mcp-hitl-guard` (0 评论)
-  - https://github.com/harsha6107/mcp-hitl-guard/issues/53
-- feat(contrib): add SQLiteReplayStore.prune_expired() and active_count() helpers — `harsha6107/mcp-hitl-guard` (0 评论)
-  - https://github.com/harsha6107/mcp-hitl-guard/issues/52
-- feat(scope): add AllOfPolicy and AnyOfPolicy combinators for composing AccessPol — `harsha6107/mcp-hitl-guard` (0 评论)
-  - https://github.com/harsha6107/mcp-hitl-guard/issues/51
-- feat(tokens): add ConfirmationChallenge.expires_in(now) and prompt summary helpe — `harsha6107/mcp-hitl-guard` (0 评论)
-  - https://github.com/harsha6107/mcp-hitl-guard/issues/50
-- feat(tabular): add SafeTabularView.from_bytes with UTF-8 BOM handling and size c — `harsha6107/mcp-hitl-guard` (0 评论)
-  - https://github.com/harsha6107/mcp-hitl-guard/issues/49
-- feat(contrib): add FastAPI/Starlette dependency helper wrapping current_scope_co — `harsha6107/mcp-hitl-guard` (0 评论)
-  - https://github.com/harsha6107/mcp-hitl-guard/issues/48
-- feat(cli): add --json output option to mcp-hitl-guard inspect — `harsha6107/mcp-hitl-guard` (0 评论)
-  - https://github.com/harsha6107/mcp-hitl-guard/issues/47
-- feat(xlsx): add format_json and format_markdown methods to SafeXlsxView — `harsha6107/mcp-hitl-guard` (0 评论)
-  - https://github.com/harsha6107/mcp-hitl-guard/issues/46
-- 🐛 Rework requeue budget resets when a PR briefly leaves stage 072, so same-head  — `hivecommons/hive` (1 评论)
-  - https://github.com/hivecommons/hive/issues/25169
-- [outreach] Document the Deployment Issues card (Deployments suite) in docs/compo — `kubestellar/console` (1 评论)
-  - https://github.com/kubestellar/console/issues/26087
-- Call for beta testers: try a two-window class and share what happened · Mời dùng — `nhhaituhpy-hue/openroom` (0 评论)
-  - https://github.com/nhhaituhpy-hue/openroom/issues/3
-- 给录屏实验室加一个「复制本轮数据」按钮 — `EasonZhu1997/AIUI-Mono3D` (0 评论)
-  - https://github.com/EasonZhu1997/AIUI-Mono3D/issues/1
+- ✨ Activity Monitor: star rows to pin them to the top and filter to them — `hivecommons/hive` (1 评论)
+  - https://github.com/hivecommons/hive/issues/25246
+- Research: lowest-memory-footprint agent harness (Rust pi alternative?) — `tuna-os/hive` (3 评论)
+  - https://github.com/tuna-os/hive/issues/379
+- [UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat — `hasan2733/panic-support-website` (0 评论)
+  - https://github.com/hasan2733/panic-support-website/issues/200
+- fix: write three values per keypoint when 0 0 marks a missing point — `lehuuchinh/labelint-rust` (0 评论)
+  - https://github.com/lehuuchinh/labelint-rust/issues/200
+- Show a helpful page for wrong addresses — `BudgetGate/soroban-budget-dashboard` (2 评论)
+  - https://github.com/BudgetGate/soroban-budget-dashboard/issues/200
+- Show the numbers of a first run in a useful way — `BudgetGate/soroban-budget-action` (0 评论)
+  - https://github.com/BudgetGate/soroban-budget-action/issues/200
+- Help test the Feishu channel in a mainland China tenant — `Crokily/pi-durable-bot` (0 评论)
+  - https://github.com/Crokily/pi-durable-bot/issues/200
+- Desktop table of contents: show section names on wide screens — `kalamiohq/kalamio` (1 评论)
+  - https://github.com/kalamiohq/kalamio/issues/200
+- ux(worker): surface actionable error message for InsufficientCommitmentCollatera — `PatrickEleeve/Syngrad` (0 评论)
+  - https://github.com/PatrickEleeve/Syngrad/issues/200
+- test(java): add edge-case self-tests to data-structures/disjoint-set/Template.ja — `Dash10107/dsa-cheatsheet` (0 评论)
+  - https://github.com/Dash10107/dsa-cheatsheet/issues/200
+- Implement Split PDF By Bookmarks — `nishanth-kj/Web-Utils` (0 评论)
+  - https://github.com/nishanth-kj/Web-Utils/issues/200
+- feat(library): Add zero-dependency Mailpit & MailHog REST adapters for E2E testi — `ProstoAndriuha/codesnap` (0 评论)
+  - https://github.com/ProstoAndriuha/codesnap/issues/200
 
 ---
 

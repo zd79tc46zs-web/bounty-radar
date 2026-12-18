@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T14:56:04+00:00",
-  "duration_sec": 64.5,
+  "generated_at": "2026-12-18T20:28:46+00:00",
+  "duration_sec": 66.6,
   "bounties": [
     {
       "number": "185",
@@ -43,7 +43,7 @@
           "未标注金额",
           "零评论，竞品少",
           "近期有 89 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "1 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -261,12 +261,12 @@
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 547,
         "forks": 235,
-        "open_issues": 308,
+        "open_issues": 310,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-18T13:25:45Z",
+        "pushed_at": "2026-12-18T16:31:07Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 144192,
+        "size_kb": 142259,
         "license": "Apache-2.0",
         "closed_bounties": 340,
         "merged_prs": 97,
@@ -2177,7 +2177,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 312 天无提交，项目停滞",
+          "已 313 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2201,7 +2201,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 43,
+        "forks": 44,
         "open_issues": 10,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-17T11:10:27Z",
@@ -2232,7 +2232,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 43,
+        "forks": 44,
         "open_issues": 10,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-17T11:10:27Z",
@@ -2290,7 +2290,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 43,
+        "forks": 44,
         "open_issues": 10,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-17T11:10:27Z",
@@ -2356,7 +2356,7 @@
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2367,247 +2367,252 @@
   ],
   "signals": [
     {
-      "title": "test(asgi): add WebSocket scope and nested ScopeContextMiddleware re-entrancy tests",
-      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/53",
-      "repo": "harsha6107/mcp-hitl-guard",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nExtend `tests/test_asgi.py` to verify `ScopeContextMiddleware` handles `websocket` scopes and restores the outer context cleanly when middlewares are nested.\n\n## Acceptance Criteria\n- Verify `scope['type'] == 'websocket'` invokes `context_factory`, exposes `current_scope_context()` inside"
-    },
-    {
-      "title": "feat(contrib): add SQLiteReplayStore.prune_expired() and active_count() helpers",
-      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/52",
-      "repo": "harsha6107/mcp-hitl-guard",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nAdd explicit maintenance helpers on `SQLiteReplayStore` so operators can proactively prune expired nonces and inspect active nonce counts.\n\n## Acceptance Criteria\n- Add `prune_expired(self, *, now: float | None = None) -> int` returning deleted expired row count.\n- Add `active_count(self,"
-    },
-    {
-      "title": "feat(scope): add AllOfPolicy and AnyOfPolicy combinators for composing AccessPolicy checks",
-      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/51",
-      "repo": "harsha6107/mcp-hitl-guard",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nAllow server authors to compose multiple `AccessPolicy` adapters (e.g. static roles + Casbin) declaratively via `AllOfPolicy` and `AnyOfPolicy`.\n\n## Acceptance Criteria\n- Add `AllOfPolicy` and `AnyOfPolicy` classes in `src/mcp_hitl_guard/scope.py` (exported in `__all__`) matching `AccessP"
-    },
-    {
-      "title": "feat(tokens): add ConfirmationChallenge.expires_in(now) and prompt summary helper",
-      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/50",
-      "repo": "harsha6107/mcp-hitl-guard",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nExpose a clean `expires_in(now: float | None = None) -> float` helper (clamped to `>= 0.0`) on `ConfirmationChallenge` and a standardized human prompt summary formatter.\n\n## Acceptance Criteria\n- Implement `ConfirmationChallenge.expires_in(self, *, now: float | None = None) -> float` retu"
-    },
-    {
-      "title": "feat(tabular): add SafeTabularView.from_bytes with UTF-8 BOM handling and size cap",
-      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/49",
-      "repo": "harsha6107/mcp-hitl-guard",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nSafely decode raw untrusted CSV/TSV attachment `bytes` into `SafeTabularView` with a pre-decode byte-length limit and UTF-8 BOM (`utf-8-sig`) stripping.\n\n## Acceptance Criteria\n- Add `SafeTabularView.from_bytes(data: bytes, *, max_bytes: int = 5_000_000, delimiter: str = ',', allowed_colu"
-    },
-    {
-      "title": "feat(contrib): add FastAPI/Starlette dependency helper wrapping current_scope_context",
-      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/48",
-      "repo": "harsha6107/mcp-hitl-guard",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nProvide a zero-dependency helper in `mcp_hitl_guard.contrib.asgi` (usable as a Starlette/FastAPI dependency or `@guard_mcp_write` `context_getter`) with explicit missing-context error handling.\n\n## Acceptance Criteria\n- Add a typed helper (e.g. `require_scope_context()`) and `ScopeContext"
-    },
-    {
-      "title": "feat(cli): add --json output option to mcp-hitl-guard inspect",
-      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/47",
-      "repo": "harsha6107/mcp-hitl-guard",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nSupport machine-readable JSON output in `mcp-hitl-guard inspect <token> --secret-env VAR --json` for scripts and CI checks.\n\n## Acceptance Criteria\n- Add `--json` flag to the `inspect` subparser in `src/mcp_hitl_guard/cli.py`.\n- Emit a JSON object with `tool`, `workspace`, `actor`, `expir"
-    },
-    {
-      "title": "feat(xlsx): add format_json and format_markdown methods to SafeXlsxView",
-      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/46",
-      "repo": "harsha6107/mcp-hitl-guard",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nAdd `format_json(query, *, limit=10)` and `format_markdown(query, *, limit=10)` to `SafeXlsxView` (`src/mcp_hitl_guard/contrib/xlsx_view.py`) for parity with `SafeTabularView` and `SafeJsonlView`.\n\n## Acceptance Criteria\n- Return identical bounded search JSON and Markdown-escaped table fo"
-    },
-    {
-      "title": "🐛 Rework requeue budget resets when a PR briefly leaves stage 072, so same-head requeues skip the 15-minute spacing and the 3-requeue cap",
-      "url": "https://github.com/hivecommons/hive/issues/25169",
+      "title": "✨ Activity Monitor: star rows to pin them to the top and filter to them",
+      "url": "https://github.com/hivecommons/hive/issues/25246",
       "repo": "hivecommons/hive",
       "labels": [
-        "bug",
+        "enhancement",
         "help wanted",
-        "kind/bug",
-        "stage/020-claimed",
+        "kind/feature",
+        "stage/040-covered-by-pr",
         "hive/claimed-by-human",
         "v6"
       ],
       "comments": 1,
-      "body_excerpt": "## Summary\n\nWhen a stage-072 PR leaves 072 for even one stage pass and then comes back **on the same head**, the contributor hub wipes its whole rework requeue budget, including the time of the last requeue. The PR then gets a fresh budget of `fixRecoverMaxRequeues` (3) and is requeued at once, with"
+      "body_excerpt": "## Summary\n\nOperators keep returning to a few specific items, such as a fix PR they are waiting on, and today they have to type the number into the Activity Monitor search box each time. This change adds a star toggle at the left edge of every Activity Monitor row:\n\n- **Pinned when no filter is set."
     },
     {
-      "title": "[outreach] Document the Deployment Issues card (Deployments suite) in docs/components/ (good first issue)",
-      "url": "https://github.com/kubestellar/console/issues/26087",
-      "repo": "kubestellar/console",
+      "title": "Research: lowest-memory-footprint agent harness (Rust pi alternative?)",
+      "url": "https://github.com/tuna-os/hive/issues/379",
+      "repo": "tuna-os/hive",
       "labels": [
+        "enhancement",
+        "help wanted",
+        "stage/045-needs-decision"
+      ],
+      "comments": 3,
+      "body_excerpt": "## Question\nWhat is the lowest-memory-footprint agent harness we can run many of concurrently? Is there a Rust (or Go) implementation of pi / pi-like harness, or another harness with much lower per-session overhead?\n\n## Context\nhive-lite spawns many pi sessions (67 observed 2026-12-18 on one host, e"
+    },
+    {
+      "title": "[UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat",
+      "url": "https://github.com/hasan2733/panic-support-website/issues/200",
+      "repo": "hasan2733/panic-support-website",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "A small SVG companion with idle breathing bob + blink, eyes-close during breathing exercises, soft smile after journal save; choice of leaf/orb in Settings, hideable, static under reduced-motion. Pure SVG/CSS, no assets, no chat-persona claims (never presented as human/therapist).\n\nAcceptance criter"
+    },
+    {
+      "title": "fix: write three values per keypoint when 0 0 marks a missing point",
+      "url": "https://github.com/lehuuchinh/labelint-rust/issues/200",
+      "repo": "lehuuchinh/labelint-rust",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "With `kpt_shape: [k, 2]` (two values per keypoint), Ultralytics cannot mark a point as missing: `0 0` is trained as a point in the top-left corner. `lint` now reports that as `keypoint-at-origin` (#196), but the fix is tedious by hand: every line of every label file must get a third value per point,"
+    },
+    {
+      "title": "Show a helpful page for wrong addresses",
+      "url": "https://github.com/BudgetGate/soroban-budget-dashboard/issues/200",
+      "repo": "BudgetGate/soroban-budget-dashboard",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "Stellar Wave"
+      ],
+      "comments": 2,
+      "body_excerpt": "## Description\nA mistyped or old link to the site leads to the host's bare error page, with no way to the dashboard.\n\n## Requirements and context\nThe app has only the route `/`, and the host has no fallback for other paths. Static hosts can serve a `404.html`; check how Vercel treats it for this kin"
+    },
+    {
+      "title": "Show the numbers of a first run in a useful way",
+      "url": "https://github.com/BudgetGate/soroban-budget-action/issues/200",
+      "repo": "BudgetGate/soroban-budget-action",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Description\nThe first pull request says 'No baseline found' and shows every function as new. New users think something is broken, and it is their first impression of the tool.\n\n## Requirements and context\nThe note is written in `resolveCachedBaseline`. The same text is used whether the project wa"
+    },
+    {
+      "title": "Help test the Feishu channel in a mainland China tenant",
+      "url": "https://github.com/Crokily/pi-durable-bot/issues/200",
+      "repo": "Crokily/pi-durable-bot",
+      "labels": [
+        "help wanted",
+        "status: planned"
+      ],
+      "comments": 0,
+      "body_excerpt": "The Feishu/Lark channel was tested live in a Lark (international) tenant. It was not yet tested in a Feishu (mainland China) tenant, with many people in a group, or at the free plan's monthly API limit. A Feishu tenant needs an account that the maintainers could not get.\n\n**How to help.** If you use"
+    },
+    {
+      "title": "Desktop table of contents: show section names on wide screens",
+      "url": "https://github.com/kalamiohq/kalamio/issues/200",
+      "repo": "kalamiohq/kalamio",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "accepted",
+        "difficulty: medium",
+        "level 2"
+      ],
+      "comments": 1,
+      "body_excerpt": "A follow-up to #95. On desktop, the article outline is a column of small tick marks at the right edge of the screen (`frontend/src/components/reading-progress.component.jsx`, lines 274–289). Section names only appear on hover or keyboard focus, so most readers never find out what the ticks are.\n\n**W"
+    },
+    {
+      "title": "ux(worker): surface actionable error message for InsufficientCommitmentCollateral in Python chain client",
+      "url": "https://github.com/PatrickEleeve/Syngrad/issues/200",
+      "repo": "PatrickEleeve/Syngrad",
+      "labels": [
+        "enhancement",
+        "help wanted",
         "good first issue",
-        "help wanted",
-        "community",
-        "agent/outreach"
+        "python"
       ],
-      "comments": 1,
-      "body_excerpt": "## What\n\nAdd a component reference page for the **Deployment Issues** card (`deployment_issues`): `docs/components/DeploymentIssues.md`, following `docs/components/TEMPLATE.md`, plus its one-line index row in `docs/README.md`.\n\nThis is the **second seed of the Deployments-suite docs funnel** (seed 1"
+      "comments": 0,
+      "body_excerpt": "## Context\n`docs/OPEN_ISSUES_2026-11-12.md` (§4) notes that when a worker lacks free balance for per-commitment collateral (`K`), the Python client currently surfaces only a generic `ExtrinsicFailed` error.\n\n## Deliverables\n- Decode `FlPow.InsufficientCommitmentCollateral` in `fl/flchain_fl/chain_cl"
     },
     {
-      "title": "Call for beta testers: try a two-window class and share what happened · Mời dùng thử",
-      "url": "https://github.com/nhhaituhpy-hue/openroom/issues/3",
-      "repo": "nhhaituhpy-hue/openroom",
+      "title": "test(java): add edge-case self-tests to data-structures/disjoint-set/Template.java",
+      "url": "https://github.com/Dash10107/dsa-cheatsheet/issues/200",
+      "repo": "Dash10107/dsa-cheatsheet",
       "labels": [
+        "help wanted",
+        "good first issue",
+        "lang:java",
+        "area:data-structures"
+      ],
+      "comments": 0,
+      "body_excerpt": "File: `data-structures/disjoint-set/Template.java`.\n\n### Why this matters\nCI currently compiles and runs this Java template, but `main()` only prints sample output without verifying expected answers. Adding real self-checks makes CI catch regressions automatically (and often catches edge-case bugs!)"
+    },
+    {
+      "title": "Implement Split PDF By Bookmarks",
+      "url": "https://github.com/nishanth-kj/Web-Utils/issues/200",
+      "repo": "nishanth-kj/Web-Utils",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "new-tool"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Objective\nImplement **Split PDF By Bookmarks** as a complete browser tool and replace Coming Soon on `/split-pdf-by-bookmarks` only after tests pass.\n\n## Tool details\n- **Route:** `/split-pdf-by-bookmarks`\n- **Catalog slug:** `split-pdf-by-bookmarks`\n- **Category:** pdf\n- **Category tracker:** #1"
+    },
+    {
+      "title": "feat(library): Add zero-dependency Mailpit & MailHog REST adapters for E2E testing",
+      "url": "https://github.com/ProstoAndriuha/codesnap/issues/200",
+      "repo": "ProstoAndriuha/codesnap",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "library"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nProvide tiny, zero-dependency HTTP adapters (using Node 20+ native `fetch`) to read and normalize messages from local **Mailpit** (`/api/v1/messages`) and **MailHog** (`/api/v2/messages`) servers directly into `codesnap-otp`'s `EmailMessage` format.\n\n## Motivation\nTeams avoiding paid SaaS"
+    },
+    {
+      "title": "Feature: кабинет заработка автора и безопасная подготовка выплат (без включения)",
+      "url": "https://github.com/AzizIo/crug-bot/issues/91",
+      "repo": "AzizIo/crug-bot",
+      "labels": [
+        "enhancement",
         "help wanted"
       ],
-      "comments": 0,
-      "body_excerpt": "Teachers, training teams and self-hosters: can you run one short class from the [local demo guide](https://github.com/nhhaituhpy-hue/openroom#try-it-on-one-computer)? Try with fictional names on your own computer. Use a private window for the guest. Raise a hand, approve it, turn on a device, pause "
+      "comments": 3,
+      "body_excerpt": "## Исполнитель\nВторой агент. Работать в отдельной ветке и отдельном PR. Не редактировать файлы первого потока.\n\n## Разрешённые файлы\n- Новый сервис: `app/services/creator_earnings.py`.\n- Новый handler/router: `app/handlers/creator_finance.py`.\n- Новые тесты: `tests/test_creator_earnings.py`, при нео"
     },
     {
-      "title": "给录屏实验室加一个「复制本轮数据」按钮",
-      "url": "https://github.com/EasonZhu1997/AIUI-Mono3D/issues/1",
-      "repo": "EasonZhu1997/AIUI-Mono3D",
+      "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
+      "url": "https://github.com/Philip44-0/mcrs/issues/200",
+      "repo": "Philip44-0/mcrs",
       "labels": [
         "help wanted",
-        "good first issue"
+        "feature",
+        "module"
       ],
       "comments": 0,
-      "body_excerpt": "**欢迎第一次提 PR 的朋友来试试！** 用浏览器就能完成，无需眼镜。想接手的话，可以在下面留一句「我来试试」，方便大家分工。\n\n现在切换四环的画法时，上一轮的数字就会清空。我们希望在切换前按一下按钮，把同一轮的结果贴进性能反馈里，方便比较不同设备。\n\n### 从这里开始\n\n双击打开仓库根目录的 `recording.html`，等三项数字出现，再从「原生线段」切到「精细网格」。源码在 [examples/lab.html.in](https://github.com/EasonZhu1997/AIUI-Mono3D/blob/main/examples/lab.html.in)。可以先看 "
+      "body_excerpt": "Store the signed receipts in a log that cannot be changed and export it in the format the tax audit expects. Include the quarterly backup reminder.\n\nPart of the milestone *M11 - Fiscal Support*. Background and the full list: [docs/fiscal-requirements.md](https://github.com/Philip44-0/mcrs/blob/main/"
     },
     {
-      "title": "visualise fd_index in VFIO_USER_DEVICE_GET_INFO",
-      "url": "https://github.com/nutanix/libvfio-user/issues/947",
-      "repo": "nutanix/libvfio-user",
-      "labels": [
-        "documentation",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "In [VFIO_USER_DEVICE_GET_INFO](https://www.qemu.org/docs/master/interop/vfio-user.html#id68), sparse areas can share the same FD, it would be nice if we could visualise it as an example in the spec. "
-    },
-    {
-      "title": "vfu_realize_ctx() accepts an MSI-X IRQ count that disagrees with the table size",
-      "url": "https://github.com/nutanix/libvfio-user/issues/946",
-      "repo": "nutanix/libvfio-user",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "(generated with AI, I haven't validated this yet)\n\n`vfu_setup_device_nr_irqs(ctx, VFU_DEV_MSIX_IRQ, count)` and the MSI-X Table Size are the same vector count. The client reads `count` from `VFIO_DEVICE_GET_IRQ_INFO`. The guest reads `ts + 1` from Message Control.\n\n`vfu_realize_ctx()` does not compa"
-    },
-    {
-      "title": "Homebrew cask",
-      "url": "https://github.com/jackal53/Tunluk/issues/3",
-      "repo": "jackal53/Tunluk",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "It would be great to install Tunluk with `brew install --cask tunluk`.\n\n**Task:** prepare a cask for the DMG in the latest release. Note: builds are ad hoc signed (no notarization yet), which Homebrew may require; investigating that is part of this issue."
-    },
-    {
-      "title": "🐛 just contribute-hive does not forward HIVE_CONTRIBUTOR_QUOTA_UNPROVISIONED or the budget switches, so a held Copilot relay cannot be released as the banner says",
-      "url": "https://github.com/hivecommons/hive/issues/25164",
-      "repo": "hivecommons/hive",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "comments": 1,
-      "body_excerpt": "## Summary\n\nA `copilot` relay started with `just contribute-hive` (docker or podman) is held as `quota_unmeasurable`. The relay's banner tells the operator to set `HIVE_CONTRIBUTOR_QUOTA_UNPROVISIONED=admit`, or `HIVE_CONTRIBUTOR_BUDGET_KIND=pay_per_use` plus `HIVE_CONTRIBUTOR_BUDGET_MONTHLY_CAP_USD"
-    },
-    {
-      "title": "Improve VFIO_USER_DEVICE_GET_REGION_INFO documentation",
-      "url": "https://github.com/nutanix/libvfio-user/issues/945",
-      "repo": "nutanix/libvfio-user",
-      "labels": [
-        "documentation",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "The layout of [VFIO_USER_DEVICE_GET_REGION_INFO](https://www.qemu.org/docs/master/interop/vfio-user.html#id71) is a bit hard to read, I had AI to generate a layout we could add to the spec:\n```\n       +----------------------------------------------+\n       | VFIO region info                         "
-    },
-    {
-      "title": "🐛 Parking a headless task lets the next task's exit stash the parked task's uncommitted work",
-      "url": "https://github.com/hivecommons/hive/issues/25163",
-      "repo": "hivecommons/hive",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "comments": 1,
-      "body_excerpt": "## Summary\n\nWhen a relay parks a headless task (`hivectl relay task park`, #25032 step 3, shipped in #25064 / v6.291.0), the next task runs in a new workspace slot (`$HIVE_WORKSPACE_DIR/.hive-slot-N`). The relay's task-exit checkout sweep (`preserveTaskLeftovers`, #7790) and the repo-toolchain insta"
-    },
-    {
-      "title": "Git Diff Preflight: detect reintroduced removed configuration keys in pyproject.toml and package.json",
-      "url": "https://github.com/emirhannavdar/AgentMemory/issues/155",
-      "repo": "emirhannavdar/AgentMemory",
+      "title": "Stand up component testing: 47 components, zero tests, and a .tsx test would be silently ignored today",
+      "url": "https://github.com/Kartik8Dwivedi/Ditto/issues/200",
+      "repo": "Kartik8Dwivedi/Ditto",
       "labels": [
         "enhancement",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "## Goal\n\nExtend deterministic Git Diff Preflight reintroduction detection (`#87` follow-up) to warn when a staged, working-tree, or `--base` diff reintroduces a configuration key that was previously removed from `pyproject.toml` or `package.json`.\n\n## Problem in current code\n\n`src/agentmemory/git_in"
+      "body_excerpt": "**Help wanted**, frontend infrastructure. Deliberately one of the harder issues on the board. This one unblocks a whole category of work rather than closing a single gap.\n\n### The situation\n\nThere are **47 component files** under `frontend/app` and `frontend/components`, and not one of them has a te"
     },
     {
-      "title": "Git Architecture: resolve static TypeScript tsconfig.json baseUrl and paths aliases",
-      "url": "https://github.com/emirhannavdar/AgentMemory/issues/154",
-      "repo": "emirhannavdar/AgentMemory",
+      "title": "Verify Plasma 5.27 and 6.0 to 6.4, and state the minimum version",
+      "url": "https://github.com/prostir-app/prostir/issues/200",
+      "repo": "prostir-app/prostir",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "linux",
+        "needs hardware",
+        "test"
+      ],
+      "comments": 1,
+      "body_excerpt": "## What and why\n\nOnly recent Plasma releases have been tried on a live session. The README should state the minimum version that is actually known to work.\n\n## Design\n\n- Try each on a live session (or a VM): create a monitor, capture, input. Record results.\n\n## Acceptance criteria\n\n- [ ] A table in "
+    },
+    {
+      "title": "The survey of open analysers is out of date, misses five open checkers, and records none of the side-by-side runs with seizurecheck",
+      "url": "https://github.com/martinfrancois/seizurecheck/issues/484",
+      "repo": "martinfrancois/seizurecheck",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "priority medium",
+        "size L"
+      ],
+      "comments": 9,
+      "body_excerpt": "### Problem\n\nThe sections of `docs/research/existing-tools.md` on the free and open tools (PEAT, EA IRIS, Apple VideoFlashingReduction, FFmpeg's photosensitivity filter, Luma, the small open-source projects and the Trace Center project) were written on 2026-11-13, mostly from reading code and web pa"
+    },
+    {
+      "title": "Ohm's Law Calculator",
+      "url": "https://github.com/adityapradhan10/squishkit/issues/200",
+      "repo": "adityapradhan10/squishkit",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "new tool",
+        "accepted",
+        "vouch:trusted",
+        "category:utilities",
+        "difficulty:S"
+      ],
+      "comments": 0,
+      "body_excerpt": "**Ohm's Law Calculator**, planned in [docs/tools.md](../blob/main/docs/tools.md).\n\n| | |\n|---|---|\n| Tool id | `ohms-law` (proposed; once built it becomes the URL `/en/ohms-law/` and never changes) |\n| Category | Utilities |\n| Approach · library (license) | own |\n| Difficulty | S: about a day or les"
+    },
+    {
+      "title": "Smaller duplication: Crates panel, key-binding lists, per-mode bests, daily randomness",
+      "url": "https://github.com/TMHSDigital/GH-Arcade/issues/200",
+      "repo": "TMHSDigital/GH-Arcade",
+      "labels": [
+        "help wanted",
+        "tech-debt",
+        "severity: low"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nFour smaller duplications, each with a safe, step-by-step plan. They share a theme: the same rule or UI written in two or more places that must be kept in step by hand.\n\n## Where\n- `shared/share-panel.ts:23-133` vs `games/crates/custom-panel.ts:31-164` (plus their CSS)\n- `shared/settings."
+    },
+    {
+      "title": "core: decide the left-out forms of globalThis tracking in the globals and timers walk",
+      "url": "https://github.com/kwitsch/claude-code-plugin-tooling/issues/200",
+      "repo": "kwitsch/claude-code-plugin-tooling",
       "labels": [
         "enhancement",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "## Goal\n\nSupport static resolution of TypeScript `tsconfig.json` `compilerOptions.baseUrl` and `compilerOptions.paths` aliases in Git Architecture so modern TypeScript/React/Next.js repositories do not lose module edges or cycle/boundary guardrail visibility when using aliases like `@/lib/auth` or `"
+      "body_excerpt": "### Problem\n\nPR #198 makes the `globals` and `timers` rules of `checkMod` follow `globalThis` through a name declared once from it and never written afterwards, through a rest pattern taken from it, and through a `for ... of` head over an array literal holding it. Several forms stay untracked and ar"
     },
     {
       "title": "Add a README for dvara-pii-detection",
@@ -2618,19 +2623,6 @@
       ],
       "comments": 1,
       "body_excerpt": "`dvara-pii-detection` is a library on its own: the pattern registry, the regex detector, the checksum validators and the PII settings. It has no README, so a reader has to open the code to learn what it finds.\n\n**What to do**\n- Add `dvara-pii-detection/README.md`, a short page that says:\n  - what it"
-    },
-    {
-      "title": "Change the guidelines to \"usually under 500 stars\"",
-      "url": "https://github.com/hannahro15/open-source-discovery-platform/issues/184",
-      "repo": "hannahro15/open-source-discovery-platform",
-      "labels": [
-        "documentation",
-        "good first issue",
-        "Should Have",
-        "MVP 2"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Description\n\nThe guidelines page says projects are usually under 1,000 stars. The site is meant for small projects, so lower the rough guide to 500. It stays a guide rather than a hard rule. Also make clear that it's checked when a project is listed, and that a project that grows past it afterwar"
     },
     {
       "title": "test(stellar): cover the untested branches of DecodeChannelOpenEvent",
@@ -2720,16 +2712,31 @@
       "body_excerpt": "## 📋 Project Organization & Tracking\n\n### Overview\nThis issue serves as a **central tracking point** for all project organization, documentation, and community building efforts.\n\n---\n\n## 🎯 Goals\n\n1. **Improve Documentation**\n   - [x] Create CONTRIBUTING.md (PR #165)\n   - [x] Create ROADMAP.md (PR #1"
     },
     {
-      "title": "Docs: add a Prometheus metrics page for GET /metrics",
-      "url": "https://github.com/OpsiMate/OpsiMate/issues/1333",
-      "repo": "OpsiMate/OpsiMate",
+      "title": "Submit Evergreen to relevant awesome lists",
+      "url": "https://github.com/arminazimi/evergreen/issues/297",
+      "repo": "arminazimi/evergreen",
       "labels": [
-        "documentation",
+        "help wanted",
         "good first issue",
-        "hacktoberfest"
+        "roadmap",
+        "lane: free-agent",
+        "size: XS",
+        "type: docs",
+        "area: community",
+        "priority: P2"
       ],
-      "comments": 4,
-      "body_excerpt": "> 📍 **Where this lives:** the change goes in the docs repository — https://github.com/OpsiMate/documentation (Docusaurus; pages under `opsimate-docs/docs/`). Fork it, run `npm install && npm start` inside `opsimate-docs/` to preview, and open your PR there with `Closes OpsiMate/OpsiMate#<this issue "
+      "comments": 1,
+      "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
+    },
+    {
+      "title": "Display project preview image",
+      "url": "https://github.com/osscameroon/website/issues/500",
+      "repo": "osscameroon/website",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
     }
   ]
 }
