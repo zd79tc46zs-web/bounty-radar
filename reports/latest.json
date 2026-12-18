@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-18T05:05:50+00:00",
-  "duration_sec": 72.7,
+  "generated_at": "2026-12-18T14:56:04+00:00",
+  "duration_sec": 64.5,
   "bounties": [
     {
       "number": "185",
       "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
@@ -29,7 +29,7 @@
         "reward"
       ],
       "created_at": "2026-11-02T10:36:30Z",
-      "updated_at": "2026-12-14T15:42:38Z",
+      "updated_at": "2026-12-18T10:01:00Z",
       "body_excerpt": "## 背景\n\n由于交大的院系和网络信息发布平台众多，并且尚不明确是否遵循相同的模板，如何让每个学生能够自由订阅并接收到自己官网的消息，是一个亟待解决的问题。\n\n## 要求\n\n需要建立一个框架，允许用户自己选择订阅那些消息源，比如教务处，自己的学院，创新创业官网等等。\n\n禁止将所有的院校公告发布网页直接硬编码穷举，每一个都做定制化适配。\n\n考虑到后续学校可能有新学院的成立，这套框架应该能够尽可能兼容用户自己输入的URL。\n\n附件，下载验证码等问题不在此不详述。\n\n## PR\n\n如果您有解决此issue的方法，欢迎发起PR。请在PR中描述清楚：\n- 该框架的原理\n- 使用的测试\n- 解析成功率 等等\n\n务必附上截图实例。\n\n可以在PR中直接 @ 作者，我们会尽快处理。\n\n## 其他\n\n如果PR能够解决此issue，我们会诚挚邀请你加入Dela的初始团队，并且你会在Dela后续的维护中承担更大的责任，并获得更大的决定权，并为您提供一些资金资助。\n\n我们也会考虑帮助您将此方案转化可以推荐给学校导师的成果。\n\n此issue向所有人公开，我们会根据PR顺序来审阅。",
       "analysis": {
         "score": 52.0,
@@ -52,11 +52,11 @@
     {
       "number": "39",
       "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 963,
+        "stars": 964,
         "forks": 139,
         "open_issues": 23,
         "created_at": "2026-08-24T06:36:40Z",
@@ -97,7 +97,7 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
@@ -108,7 +108,7 @@
     {
       "number": "6229",
       "title": "Automating Call To Action Delivery (Repo XP Report)",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -147,7 +147,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -157,7 +157,7 @@
     {
       "number": "6227",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -196,7 +196,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -206,7 +206,7 @@
     {
       "number": "4998",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -245,7 +245,7 @@
           "金额 $400",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -253,149 +253,50 @@
       }
     },
     {
-      "number": "63",
-      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2075 — [bounty] lsp-hover-signatures",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
-      "repo": "digitopia376-sketch/bounty-board",
+      "number": "6861",
+      "title": "[Bounty] `native path supported there` — answer 2 linked question(s)",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
+      "repo": "Ikalus1988/MisakaNet",
       "repo_info": {
-        "full_name": "digitopia376-sketch/bounty-board",
-        "stars": 0,
-        "forks": 4,
-        "open_issues": 31,
-        "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-17T15:43:42Z",
+        "full_name": "Ikalus1988/MisakaNet",
+        "stars": 547,
+        "forks": 235,
+        "open_issues": 308,
+        "created_at": "2026-04-29T15:16:22Z",
+        "pushed_at": "2026-12-18T13:25:45Z",
         "archived": false,
-        "watchers": 0,
-        "size_kb": 226,
-        "license": "MIT",
-        "closed_bounties": 25,
-        "merged_prs": 6,
-        "human_merged_prs": 6,
-        "external_merged_prs": 6,
-        "contributors": 6
+        "watchers": 26,
+        "size_kb": 144192,
+        "license": "Apache-2.0",
+        "closed_bounties": 340,
+        "merged_prs": 97,
+        "human_merged_prs": 97,
+        "external_merged_prs": 0,
+        "contributors": 87
       },
       "labels": [
-        "bounty",
-        "lang:python",
-        "open"
+        "bounty"
       ],
-      "created_at": "2026-12-16T22:49:49Z",
-      "updated_at": "2026-12-17T00:41:42Z",
-      "body_excerpt": "Bounty: $300\nLanguage: Python\nScore: 216.3\nLink: https://github.com/bad-antics/lateralus-lang/issues/2075\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "created_at": "2026-12-18T13:29:06Z",
+      "updated_at": "2026-12-18T13:40:09Z",
+      "body_excerpt": "<!-- misakanet-question-bounty:anchor-5794 -->\n# [Bounty] `native path supported there` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #5794 — [Question] On native Windows, is there a supported RedSkill install path when the published\n- #6253 — [Question] The current actor's foundation status reports: Native ",
       "analysis": {
-        "score": 48.0,
-        "amount": 300.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "中",
+        "score": 45.0,
+        "amount": null,
+        "rail": "opire_crypto",
+        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
+        "cn_payout_possible": false,
+        "auto_fit": "待判",
         "time_budget_min": null,
         "reasons": [
-          "金额 $300",
+          "未标注金额",
           "零评论，竞品少",
-          "有 6 个真人合并PR",
-          "历史结清 25 笔赏金",
+          "近期有 97 个真人合并PR，仓库真实运作",
+          "历史结清 340 笔赏金",
           "0 天内有提交，项目活跃",
-          "🚨 仓库极新且立即挂赏金，典型钓鱼特征",
-          "🤖 需求体量小，可能适合自动化"
-        ]
-      }
-    },
-    {
-      "number": "62",
-      "title": "[BOUNTY $300] bad-antics/lateralus-lang#2089 — [bounty] wasm-playground-live",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
-      "repo": "digitopia376-sketch/bounty-board",
-      "repo_info": {
-        "full_name": "digitopia376-sketch/bounty-board",
-        "stars": 0,
-        "forks": 4,
-        "open_issues": 31,
-        "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-17T15:43:42Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 226,
-        "license": "MIT",
-        "closed_bounties": 25,
-        "merged_prs": 6,
-        "human_merged_prs": 6,
-        "external_merged_prs": 6,
-        "contributors": 6
-      },
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "created_at": "2026-12-16T22:49:47Z",
-      "updated_at": "2026-12-17T00:40:29Z",
-      "body_excerpt": "Bounty: $300\nLanguage: Python\nScore: 653.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2089\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
-      "analysis": {
-        "score": 48.0,
-        "amount": 300.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "中",
-        "time_budget_min": null,
-        "reasons": [
-          "金额 $300",
-          "零评论，竞品少",
-          "有 6 个真人合并PR",
-          "历史结清 25 笔赏金",
-          "0 天内有提交，项目活跃",
-          "🚨 仓库极新且立即挂赏金，典型钓鱼特征",
-          "🤖 需求体量小，可能适合自动化"
-        ]
-      }
-    },
-    {
-      "number": "64",
-      "title": "[BOUNTY $200] bad-antics/lateralus-lang#2074 — [bounty] playground-gallery",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
-      "repo": "digitopia376-sketch/bounty-board",
-      "repo_info": {
-        "full_name": "digitopia376-sketch/bounty-board",
-        "stars": 0,
-        "forks": 4,
-        "open_issues": 31,
-        "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-17T15:43:42Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 226,
-        "license": "MIT",
-        "closed_bounties": 25,
-        "merged_prs": 6,
-        "human_merged_prs": 6,
-        "external_merged_prs": 6,
-        "contributors": 6
-      },
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "created_at": "2026-12-16T22:49:52Z",
-      "updated_at": "2026-12-17T00:42:55Z",
-      "body_excerpt": "Bounty: $200\nLanguage: Python\nScore: 432.5\nLink: https://github.com/bad-antics/lateralus-lang/issues/2074\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
-      "analysis": {
-        "score": 45.8,
-        "amount": 200.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "中",
-        "time_budget_min": null,
-        "reasons": [
-          "金额 $200",
-          "零评论，竞品少",
-          "有 6 个真人合并PR",
-          "历史结清 25 笔赏金",
-          "0 天内有提交，项目活跃",
-          "🚨 仓库极新且立即挂赏金，典型钓鱼特征",
-          "🤖 需求体量小，可能适合自动化"
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
         ]
       }
     }
@@ -441,7 +342,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -488,7 +389,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -535,7 +436,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -582,7 +483,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -629,7 +530,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -676,7 +577,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -723,7 +624,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -770,7 +671,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -817,7 +718,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -864,7 +765,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -911,7 +812,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -958,7 +859,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1005,7 +906,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1052,7 +953,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1099,7 +1000,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1146,7 +1047,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1193,7 +1094,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1240,7 +1141,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1287,7 +1188,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1334,7 +1235,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1381,7 +1282,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1428,7 +1329,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1475,7 +1376,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1522,7 +1423,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1569,7 +1470,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1616,7 +1517,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1663,7 +1564,7 @@
           "金额 $300",
           "11 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1710,7 +1611,7 @@
           "金额 $300",
           "9 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1757,7 +1658,7 @@
           "金额 $300",
           "7 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1804,7 +1705,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1851,7 +1752,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1945,7 +1846,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1993,7 +1894,7 @@
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -2040,7 +1941,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -2087,7 +1988,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2181,7 +2082,7 @@
           "金额 $75",
           "57 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "4 天内有提交，项目活跃",
+          "5 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2228,7 +2129,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 273 天无提交，项目停滞",
+          "已 274 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2418,8 +2319,8 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 75,
-        "open_issues": 58,
+        "forks": 76,
+        "open_issues": 59,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
         "archived": false,
@@ -2466,252 +2367,257 @@
   ],
   "signals": [
     {
-      "title": "[Roadmap] [Data] Migrate energy amounts from floating point to exact decimal representation",
-      "url": "https://github.com/daree-dev/Africanking/issues/200",
-      "repo": "daree-dev/Africanking",
+      "title": "test(asgi): add WebSocket scope and nested ScopeContextMiddleware re-entrancy tests",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/53",
+      "repo": "harsha6107/mcp-hitl-guard",
       "labels": [
         "enhancement",
         "help wanted",
-        "Stellar Wave"
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nExtend `tests/test_asgi.py` to verify `ScopeContextMiddleware` handles `websocket` scopes and restores the outer context cleanly when middlewares are nested.\n\n## Acceptance Criteria\n- Verify `scope['type'] == 'websocket'` invokes `context_factory`, exposes `current_scope_context()` inside"
+    },
+    {
+      "title": "feat(contrib): add SQLiteReplayStore.prune_expired() and active_count() helpers",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/52",
+      "repo": "harsha6107/mcp-hitl-guard",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nAdd explicit maintenance helpers on `SQLiteReplayStore` so operators can proactively prune expired nonces and inspect active nonce counts.\n\n## Acceptance Criteria\n- Add `prune_expired(self, *, now: float | None = None) -> int` returning deleted expired row count.\n- Add `active_count(self,"
+    },
+    {
+      "title": "feat(scope): add AllOfPolicy and AnyOfPolicy combinators for composing AccessPolicy checks",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/51",
+      "repo": "harsha6107/mcp-hitl-guard",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nAllow server authors to compose multiple `AccessPolicy` adapters (e.g. static roles + Casbin) declaratively via `AllOfPolicy` and `AnyOfPolicy`.\n\n## Acceptance Criteria\n- Add `AllOfPolicy` and `AnyOfPolicy` classes in `src/mcp_hitl_guard/scope.py` (exported in `__all__`) matching `AccessP"
+    },
+    {
+      "title": "feat(tokens): add ConfirmationChallenge.expires_in(now) and prompt summary helper",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/50",
+      "repo": "harsha6107/mcp-hitl-guard",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nExpose a clean `expires_in(now: float | None = None) -> float` helper (clamped to `>= 0.0`) on `ConfirmationChallenge` and a standardized human prompt summary formatter.\n\n## Acceptance Criteria\n- Implement `ConfirmationChallenge.expires_in(self, *, now: float | None = None) -> float` retu"
+    },
+    {
+      "title": "feat(tabular): add SafeTabularView.from_bytes with UTF-8 BOM handling and size cap",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/49",
+      "repo": "harsha6107/mcp-hitl-guard",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nSafely decode raw untrusted CSV/TSV attachment `bytes` into `SafeTabularView` with a pre-decode byte-length limit and UTF-8 BOM (`utf-8-sig`) stripping.\n\n## Acceptance Criteria\n- Add `SafeTabularView.from_bytes(data: bytes, *, max_bytes: int = 5_000_000, delimiter: str = ',', allowed_colu"
+    },
+    {
+      "title": "feat(contrib): add FastAPI/Starlette dependency helper wrapping current_scope_context",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/48",
+      "repo": "harsha6107/mcp-hitl-guard",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nProvide a zero-dependency helper in `mcp_hitl_guard.contrib.asgi` (usable as a Starlette/FastAPI dependency or `@guard_mcp_write` `context_getter`) with explicit missing-context error handling.\n\n## Acceptance Criteria\n- Add a typed helper (e.g. `require_scope_context()`) and `ScopeContext"
+    },
+    {
+      "title": "feat(cli): add --json output option to mcp-hitl-guard inspect",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/47",
+      "repo": "harsha6107/mcp-hitl-guard",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nSupport machine-readable JSON output in `mcp-hitl-guard inspect <token> --secret-env VAR --json` for scripts and CI checks.\n\n## Acceptance Criteria\n- Add `--json` flag to the `inspect` subparser in `src/mcp_hitl_guard/cli.py`.\n- Emit a JSON object with `tool`, `workspace`, `actor`, `expir"
+    },
+    {
+      "title": "feat(xlsx): add format_json and format_markdown methods to SafeXlsxView",
+      "url": "https://github.com/harsha6107/mcp-hitl-guard/issues/46",
+      "repo": "harsha6107/mcp-hitl-guard",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nAdd `format_json(query, *, limit=10)` and `format_markdown(query, *, limit=10)` to `SafeXlsxView` (`src/mcp_hitl_guard/contrib/xlsx_view.py`) for parity with `SafeTabularView` and `SafeJsonlView`.\n\n## Acceptance Criteria\n- Return identical bounded search JSON and Markdown-escaped table fo"
+    },
+    {
+      "title": "🐛 Rework requeue budget resets when a PR briefly leaves stage 072, so same-head requeues skip the 15-minute spacing and the 3-requeue cap",
+      "url": "https://github.com/hivecommons/hive/issues/25169",
+      "repo": "hivecommons/hive",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/020-claimed",
+        "hive/claimed-by-human",
+        "v6"
       ],
       "comments": 1,
-      "body_excerpt": "## Context\nThis is a new, actively tracked implementation issue based on the scope of the previously closed tracker #40. The repository has evolved since that issue was written: verify the current code and identify the remaining gap before changing anything. If the acceptance criteria are already sa"
+      "body_excerpt": "## Summary\n\nWhen a stage-072 PR leaves 072 for even one stage pass and then comes back **on the same head**, the contributor hub wipes its whole rework requeue budget, including the time of the last requeue. The PR then gets a fresh budget of `fixRecoverMaxRequeues` (3) and is requeued at once, with"
     },
     {
-      "title": "Show a helpful page for wrong addresses",
-      "url": "https://github.com/BudgetGate/soroban-budget-dashboard/issues/200",
-      "repo": "BudgetGate/soroban-budget-dashboard",
+      "title": "[outreach] Document the Deployment Issues card (Deployments suite) in docs/components/ (good first issue)",
+      "url": "https://github.com/kubestellar/console/issues/26087",
+      "repo": "kubestellar/console",
       "labels": [
-        "enhancement",
+        "good first issue",
         "help wanted",
-        "Stellar Wave"
-      ],
-      "comments": 2,
-      "body_excerpt": "## Description\nA mistyped or old link to the site leads to the host's bare error page, with no way to the dashboard.\n\n## Requirements and context\nThe app has only the route `/`, and the host has no fallback for other paths. Static hosts can serve a `404.html`; check how Vercel treats it for this kin"
-    },
-    {
-      "title": "Write a guide to finding and fixing a cost regression",
-      "url": "https://github.com/BudgetGate/soroban-budget-core/issues/200",
-      "repo": "BudgetGate/soroban-budget-core",
-      "labels": [
-        "documentation",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Description\nThe tool says a function became 54% more expensive and stops there. A guide that goes from the red check to the line of code makes it far more useful.\n\n## Requirements and context\nMetrics point to different causes: CPU to hashing, loops and cross-contract calls; entries to storage lay"
-    },
-    {
-      "title": "Show the numbers of a first run in a useful way",
-      "url": "https://github.com/BudgetGate/soroban-budget-action/issues/200",
-      "repo": "BudgetGate/soroban-budget-action",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Description\nThe first pull request says 'No baseline found' and shows every function as new. New users think something is broken, and it is their first impression of the tool.\n\n## Requirements and context\nThe note is written in `resolveCachedBaseline`. The same text is used whether the project wa"
-    },
-    {
-      "title": "Help test the Feishu channel in a mainland China tenant",
-      "url": "https://github.com/Crokily/pi-durable-bot/issues/200",
-      "repo": "Crokily/pi-durable-bot",
-      "labels": [
-        "help wanted",
-        "status: planned"
-      ],
-      "comments": 0,
-      "body_excerpt": "The Feishu/Lark channel was tested live in a Lark (international) tenant. It was not yet tested in a Feishu (mainland China) tenant, with many people in a group, or at the free plan's monthly API limit. A Feishu tenant needs an account that the maintainers could not get.\n\n**How to help.** If you use"
-    },
-    {
-      "title": "Desktop table of contents: show section names on wide screens",
-      "url": "https://github.com/kalamiohq/kalamio/issues/200",
-      "repo": "kalamiohq/kalamio",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "accepted",
-        "difficulty: medium",
-        "level 2"
+        "community",
+        "agent/outreach"
       ],
       "comments": 1,
-      "body_excerpt": "A follow-up to #95. On desktop, the article outline is a column of small tick marks at the right edge of the screen (`frontend/src/components/reading-progress.component.jsx`, lines 274–289). Section names only appear on hover or keyboard focus, so most readers never find out what the ticks are.\n\n**W"
+      "body_excerpt": "## What\n\nAdd a component reference page for the **Deployment Issues** card (`deployment_issues`): `docs/components/DeploymentIssues.md`, following `docs/components/TEMPLATE.md`, plus its one-line index row in `docs/README.md`.\n\nThis is the **second seed of the Deployments-suite docs funnel** (seed 1"
     },
     {
-      "title": "ux(worker): surface actionable error message for InsufficientCommitmentCollateral in Python chain client",
-      "url": "https://github.com/PatrickEleeve/Syngrad/issues/200",
-      "repo": "PatrickEleeve/Syngrad",
+      "title": "Call for beta testers: try a two-window class and share what happened · Mời dùng thử",
+      "url": "https://github.com/nhhaituhpy-hue/openroom/issues/3",
+      "repo": "nhhaituhpy-hue/openroom",
       "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue",
-        "python"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Context\n`docs/OPEN_ISSUES_2026-11-12.md` (§4) notes that when a worker lacks free balance for per-commitment collateral (`K`), the Python client currently surfaces only a generic `ExtrinsicFailed` error.\n\n## Deliverables\n- Decode `FlPow.InsufficientCommitmentCollateral` in `fl/flchain_fl/chain_cl"
-    },
-    {
-      "title": "test(java): add edge-case self-tests to data-structures/disjoint-set/Template.java",
-      "url": "https://github.com/Dash10107/dsa-cheatsheet/issues/200",
-      "repo": "Dash10107/dsa-cheatsheet",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "lang:java",
-        "area:data-structures"
-      ],
-      "comments": 0,
-      "body_excerpt": "File: `data-structures/disjoint-set/Template.java`.\n\n### Why this matters\nCI currently compiles and runs this Java template, but `main()` only prints sample output without verifying expected answers. Adding real self-checks makes CI catch regressions automatically (and often catches edge-case bugs!)"
-    },
-    {
-      "title": "Implement Split PDF By Bookmarks",
-      "url": "https://github.com/nishanth-kj/Web-Utils/issues/200",
-      "repo": "nishanth-kj/Web-Utils",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "new-tool"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Objective\nImplement **Split PDF By Bookmarks** as a complete browser tool and replace Coming Soon on `/split-pdf-by-bookmarks` only after tests pass.\n\n## Tool details\n- **Route:** `/split-pdf-by-bookmarks`\n- **Catalog slug:** `split-pdf-by-bookmarks`\n- **Category:** pdf\n- **Category tracker:** #1"
-    },
-    {
-      "title": "feat(library): Add zero-dependency Mailpit & MailHog REST adapters for E2E testing",
-      "url": "https://github.com/ProstoAndriuha/codesnap/issues/200",
-      "repo": "ProstoAndriuha/codesnap",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue",
-        "library"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nProvide tiny, zero-dependency HTTP adapters (using Node 20+ native `fetch`) to read and normalize messages from local **Mailpit** (`/api/v1/messages`) and **MailHog** (`/api/v2/messages`) servers directly into `codesnap-otp`'s `EmailMessage` format.\n\n## Motivation\nTeams avoiding paid SaaS"
-    },
-    {
-      "title": "Feature: кабинет заработка автора и безопасная подготовка выплат (без включения)",
-      "url": "https://github.com/AzizIo/crug-bot/issues/91",
-      "repo": "AzizIo/crug-bot",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 3,
-      "body_excerpt": "## Исполнитель\nВторой агент. Работать в отдельной ветке и отдельном PR. Не редактировать файлы первого потока.\n\n## Разрешённые файлы\n- Новый сервис: `app/services/creator_earnings.py`.\n- Новый handler/router: `app/handlers/creator_finance.py`.\n- Новые тесты: `tests/test_creator_earnings.py`, при нео"
-    },
-    {
-      "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
-      "url": "https://github.com/Philip44-0/mcrs/issues/200",
-      "repo": "Philip44-0/mcrs",
-      "labels": [
-        "help wanted",
-        "feature",
-        "module"
-      ],
-      "comments": 0,
-      "body_excerpt": "Store the signed receipts in a log that cannot be changed and export it in the format the tax audit expects. Include the quarterly backup reminder.\n\nPart of the milestone *M11 - Fiscal Support*. Background and the full list: [docs/fiscal-requirements.md](https://github.com/Philip44-0/mcrs/blob/main/"
-    },
-    {
-      "title": "Stand up component testing: 47 components, zero tests, and a .tsx test would be silently ignored today",
-      "url": "https://github.com/Kartik8Dwivedi/Ditto/issues/200",
-      "repo": "Kartik8Dwivedi/Ditto",
-      "labels": [
-        "enhancement",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "**Help wanted**, frontend infrastructure. Deliberately one of the harder issues on the board. This one unblocks a whole category of work rather than closing a single gap.\n\n### The situation\n\nThere are **47 component files** under `frontend/app` and `frontend/components`, and not one of them has a te"
+      "body_excerpt": "Teachers, training teams and self-hosters: can you run one short class from the [local demo guide](https://github.com/nhhaituhpy-hue/openroom#try-it-on-one-computer)? Try with fictional names on your own computer. Use a private window for the guest. Raise a hand, approve it, turn on a device, pause "
     },
     {
-      "title": "Verify Plasma 5.27 and 6.0 to 6.4, and state the minimum version",
-      "url": "https://github.com/prostir-app/prostir/issues/200",
-      "repo": "prostir-app/prostir",
+      "title": "给录屏实验室加一个「复制本轮数据」按钮",
+      "url": "https://github.com/EasonZhu1997/AIUI-Mono3D/issues/1",
+      "repo": "EasonZhu1997/AIUI-Mono3D",
       "labels": [
         "help wanted",
-        "good first issue",
-        "linux",
-        "needs hardware",
-        "test"
+        "good first issue"
       ],
-      "comments": 1,
-      "body_excerpt": "## What and why\n\nOnly recent Plasma releases have been tried on a live session. The README should state the minimum version that is actually known to work.\n\n## Design\n\n- Try each on a live session (or a VM): create a monitor, capture, input. Record results.\n\n## Acceptance criteria\n\n- [ ] A table in "
+      "comments": 0,
+      "body_excerpt": "**欢迎第一次提 PR 的朋友来试试！** 用浏览器就能完成，无需眼镜。想接手的话，可以在下面留一句「我来试试」，方便大家分工。\n\n现在切换四环的画法时，上一轮的数字就会清空。我们希望在切换前按一下按钮，把同一轮的结果贴进性能反馈里，方便比较不同设备。\n\n### 从这里开始\n\n双击打开仓库根目录的 `recording.html`，等三项数字出现，再从「原生线段」切到「精细网格」。源码在 [examples/lab.html.in](https://github.com/EasonZhu1997/AIUI-Mono3D/blob/main/examples/lab.html.in)。可以先看 "
     },
     {
-      "title": "The survey of open analysers is out of date, misses five open checkers, and records none of the side-by-side runs with seizurecheck",
-      "url": "https://github.com/martinfrancois/seizurecheck/issues/484",
-      "repo": "martinfrancois/seizurecheck",
+      "title": "visualise fd_index in VFIO_USER_DEVICE_GET_INFO",
+      "url": "https://github.com/nutanix/libvfio-user/issues/947",
+      "repo": "nutanix/libvfio-user",
       "labels": [
         "documentation",
         "help wanted",
-        "priority medium",
-        "size L"
-      ],
-      "comments": 9,
-      "body_excerpt": "### Problem\n\nThe sections of `docs/research/existing-tools.md` on the free and open tools (PEAT, EA IRIS, Apple VideoFlashingReduction, FFmpeg's photosensitivity filter, Luma, the small open-source projects and the Trace Center project) were written on 2026-11-13, mostly from reading code and web pa"
-    },
-    {
-      "title": "Ohm's Law Calculator",
-      "url": "https://github.com/adityapradhan10/squishkit/issues/200",
-      "repo": "adityapradhan10/squishkit",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "new tool",
-        "accepted",
-        "vouch:trusted",
-        "category:utilities",
-        "difficulty:S"
+        "good first issue"
       ],
       "comments": 0,
-      "body_excerpt": "**Ohm's Law Calculator**, planned in [docs/tools.md](../blob/main/docs/tools.md).\n\n| | |\n|---|---|\n| Tool id | `ohms-law` (proposed; once built it becomes the URL `/en/ohms-law/` and never changes) |\n| Category | Utilities |\n| Approach · library (license) | own |\n| Difficulty | S: about a day or les"
+      "body_excerpt": "In [VFIO_USER_DEVICE_GET_INFO](https://www.qemu.org/docs/master/interop/vfio-user.html#id68), sparse areas can share the same FD, it would be nice if we could visualise it as an example in the spec. "
     },
     {
-      "title": "Smaller duplication: Crates panel, key-binding lists, per-mode bests, daily randomness",
-      "url": "https://github.com/TMHSDigital/GH-Arcade/issues/200",
-      "repo": "TMHSDigital/GH-Arcade",
+      "title": "vfu_realize_ctx() accepts an MSI-X IRQ count that disagrees with the table size",
+      "url": "https://github.com/nutanix/libvfio-user/issues/946",
+      "repo": "nutanix/libvfio-user",
       "labels": [
+        "bug",
         "help wanted",
-        "tech-debt",
-        "severity: low"
+        "good first issue"
       ],
       "comments": 0,
-      "body_excerpt": "## Summary\nFour smaller duplications, each with a safe, step-by-step plan. They share a theme: the same rule or UI written in two or more places that must be kept in step by hand.\n\n## Where\n- `shared/share-panel.ts:23-133` vs `games/crates/custom-panel.ts:31-164` (plus their CSS)\n- `shared/settings."
+      "body_excerpt": "(generated with AI, I haven't validated this yet)\n\n`vfu_setup_device_nr_irqs(ctx, VFU_DEV_MSIX_IRQ, count)` and the MSI-X Table Size are the same vector count. The client reads `count` from `VFIO_DEVICE_GET_IRQ_INFO`. The guest reads `ts + 1` from Message Control.\n\n`vfu_realize_ctx()` does not compa"
     },
     {
-      "title": "core: decide the left-out forms of globalThis tracking in the globals and timers walk",
-      "url": "https://github.com/kwitsch/claude-code-plugin-tooling/issues/200",
-      "repo": "kwitsch/claude-code-plugin-tooling",
+      "title": "Homebrew cask",
+      "url": "https://github.com/jackal53/Tunluk/issues/3",
+      "repo": "jackal53/Tunluk",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "It would be great to install Tunluk with `brew install --cask tunluk`.\n\n**Task:** prepare a cask for the DMG in the latest release. Note: builds are ad hoc signed (no notarization yet), which Homebrew may require; investigating that is part of this issue."
+    },
+    {
+      "title": "🐛 just contribute-hive does not forward HIVE_CONTRIBUTOR_QUOTA_UNPROVISIONED or the budget switches, so a held Copilot relay cannot be released as the banner says",
+      "url": "https://github.com/hivecommons/hive/issues/25164",
+      "repo": "hivecommons/hive",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "comments": 1,
+      "body_excerpt": "## Summary\n\nA `copilot` relay started with `just contribute-hive` (docker or podman) is held as `quota_unmeasurable`. The relay's banner tells the operator to set `HIVE_CONTRIBUTOR_QUOTA_UNPROVISIONED=admit`, or `HIVE_CONTRIBUTOR_BUDGET_KIND=pay_per_use` plus `HIVE_CONTRIBUTOR_BUDGET_MONTHLY_CAP_USD"
+    },
+    {
+      "title": "Improve VFIO_USER_DEVICE_GET_REGION_INFO documentation",
+      "url": "https://github.com/nutanix/libvfio-user/issues/945",
+      "repo": "nutanix/libvfio-user",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "The layout of [VFIO_USER_DEVICE_GET_REGION_INFO](https://www.qemu.org/docs/master/interop/vfio-user.html#id71) is a bit hard to read, I had AI to generate a layout we could add to the spec:\n```\n       +----------------------------------------------+\n       | VFIO region info                         "
+    },
+    {
+      "title": "🐛 Parking a headless task lets the next task's exit stash the parked task's uncommitted work",
+      "url": "https://github.com/hivecommons/hive/issues/25163",
+      "repo": "hivecommons/hive",
+      "labels": [
+        "bug",
+        "help wanted",
+        "kind/bug",
+        "stage/040-covered-by-pr",
+        "hive/claimed-by-human",
+        "v6"
+      ],
+      "comments": 1,
+      "body_excerpt": "## Summary\n\nWhen a relay parks a headless task (`hivectl relay task park`, #25032 step 3, shipped in #25064 / v6.291.0), the next task runs in a new workspace slot (`$HIVE_WORKSPACE_DIR/.hive-slot-N`). The relay's task-exit checkout sweep (`preserveTaskLeftovers`, #7790) and the repo-toolchain insta"
+    },
+    {
+      "title": "Git Diff Preflight: detect reintroduced removed configuration keys in pyproject.toml and package.json",
+      "url": "https://github.com/emirhannavdar/AgentMemory/issues/155",
+      "repo": "emirhannavdar/AgentMemory",
       "labels": [
         "enhancement",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "### Problem\n\nPR #198 makes the `globals` and `timers` rules of `checkMod` follow `globalThis` through a name declared once from it and never written afterwards, through a rest pattern taken from it, and through a `for ... of` head over an array literal holding it. Several forms stay untracked and ar"
+      "body_excerpt": "## Goal\n\nExtend deterministic Git Diff Preflight reintroduction detection (`#87` follow-up) to warn when a staged, working-tree, or `--base` diff reintroduces a configuration key that was previously removed from `pyproject.toml` or `package.json`.\n\n## Problem in current code\n\n`src/agentmemory/git_in"
     },
     {
-      "title": "Add Mantine color-input",
-      "url": "https://github.com/Awesome-UI-collections/Awesome-UI-Design-System/issues/200",
-      "repo": "Awesome-UI-collections/Awesome-UI-Design-System",
+      "title": "Git Architecture: resolve static TypeScript tsconfig.json baseUrl and paths aliases",
+      "url": "https://github.com/emirhannavdar/AgentMemory/issues/154",
+      "repo": "emirhannavdar/AgentMemory",
       "labels": [
-        "help wanted",
-        "good first issue",
-        "new-component",
-        "source:mantine"
+        "enhancement",
+        "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "Add the `color-input` component from Mantine to this collection.\n\n- **Source:** https://github.com/mantinedev/mantine/tree/49e2bcbfe10f2b231370cd7761d7e777dcca5f16/packages/@mantine/core/src/components/ColorInput\n- **Licence:** MIT. Check the repo's `LICENSE` at the pinned commit before you start.\n-"
+      "body_excerpt": "## Goal\n\nSupport static resolution of TypeScript `tsconfig.json` `compilerOptions.baseUrl` and `compilerOptions.paths` aliases in Git Architecture so modern TypeScript/React/Next.js repositories do not lose module edges or cycle/boundary guardrail visibility when using aliases like `@/lib/auth` or `"
     },
     {
-      "title": "Native command engine: retire Python command protocol, controller and command families",
-      "url": "https://github.com/ContributionRich/Narwhal3D/issues/200",
-      "repo": "ContributionRich/Narwhal3D",
+      "title": "Add a README for dvara-pii-detection",
+      "url": "https://github.com/dvarahq/dvara-ai-gateway/issues/500",
+      "repo": "dvarahq/dvara-ai-gateway",
       "labels": [
-        "help wanted",
-        "roadmap",
-        "type: rust-port",
-        "size: L"
+        "good first issue"
       ],
       "comments": 1,
-      "body_excerpt": "Move actual session progression, option/input handling and command orchestration into Rust, then retire superseded Python family implementations. This is not a metadata-only registry rewrite.\n\nTracking umbrella: child implementation issues will be linked here. Claim one child, not the entire program"
+      "body_excerpt": "`dvara-pii-detection` is a library on its own: the pattern registry, the regex detector, the checksum validators and the PII settings. It has no README, so a reader has to open the code to learn what it finds.\n\n**What to do**\n- Add `dvara-pii-detection/README.md`, a short page that says:\n  - what it"
     },
     {
       "title": "Change the guidelines to \"usually under 500 stars\"",
@@ -2725,31 +2631,6 @@
       ],
       "comments": 0,
       "body_excerpt": "## Description\n\nThe guidelines page says projects are usually under 1,000 stars. The site is meant for small projects, so lower the rough guide to 500. It stays a guide rather than a hard rule. Also make clear that it's checked when a project is listed, and that a project that grows past it afterwar"
-    },
-    {
-      "title": "Update the component list in CONTRIBUTING.md",
-      "url": "https://github.com/boundlessfi/builders/issues/500",
-      "repo": "boundlessfi/builders",
-      "labels": [
-        "documentation",
-        "good first issue",
-        "Stellar Wave"
-      ],
-      "comments": 2,
-      "body_excerpt": "## Context\n\n`CONTRIBUTING.md` has a list of components that contributors should reuse. Many of them were removed from the repo, such as `card`, `input`, `select`, `tabs`, `faq`, and `testimonials`. Some that do exist are missing, such as `radio-group`, `count-up`, and `builder-card`. New contributor"
-    },
-    {
-      "title": "db/migrate.ts down(): non-numeric/zero/negative steps reach SQL; applied_at ties make revert order arbitrary",
-      "url": "https://github.com/Konfirm-xyz/konfirm-backend/issues/500",
-      "repo": "Konfirm-xyz/konfirm-backend",
-      "labels": [
-        "bug",
-        "good first issue",
-        "Stellar Wave",
-        "priority:low"
-      ],
-      "comments": 1,
-      "body_excerpt": "## Summary\n`npm run migrate:down -- abc` passes `NaN` to `LIMIT`, `0` or `-1` produce a Postgres error or nothing, with no usage message. Separately, `down` orders only by `applied_at`, and ties are possible (rows backfilled from older installs, or several migrations recorded in one transaction), so"
     },
     {
       "title": "test(stellar): cover the untested branches of DecodeChannelOpenEvent",
@@ -2837,6 +2718,18 @@
       ],
       "comments": 27,
       "body_excerpt": "## 📋 Project Organization & Tracking\n\n### Overview\nThis issue serves as a **central tracking point** for all project organization, documentation, and community building efforts.\n\n---\n\n## 🎯 Goals\n\n1. **Improve Documentation**\n   - [x] Create CONTRIBUTING.md (PR #165)\n   - [x] Create ROADMAP.md (PR #1"
+    },
+    {
+      "title": "Docs: add a Prometheus metrics page for GET /metrics",
+      "url": "https://github.com/OpsiMate/OpsiMate/issues/1333",
+      "repo": "OpsiMate/OpsiMate",
+      "labels": [
+        "documentation",
+        "good first issue",
+        "hacktoberfest"
+      ],
+      "comments": 4,
+      "body_excerpt": "> 📍 **Where this lives:** the change goes in the docs repository — https://github.com/OpsiMate/documentation (Docusaurus; pages under `opsimate-docs/docs/`). Fork it, run `npm install && npm start` inside `opsimate-docs/` to preview, and open your PR there with `Closes OpsiMate/OpsiMate#<this issue "
     }
   ]
 }
