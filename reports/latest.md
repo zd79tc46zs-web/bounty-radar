@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-19T19:45:27+00:00
-- 扫描耗时：65.4 秒
+- 生成时间：2026-12-19T22:57:48+00:00
+- 扫描耗时：73.4 秒
 - GitHub 赏金候选：**5** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -24,7 +24,7 @@
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★965 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
+- 仓库信号：★966 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
 - 判断依据：未标注金额；零评论，竞品少；0 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
@@ -198,30 +198,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Taida_Century_nRF52_minidev - pin mapping — `sandeepmistry/arduino-nRF5` (9 评论)
-  - https://github.com/sandeepmistry/arduino-nRF5/issues/200
-- Increase the performance of parsing and evaluation speed — `haskell-nix/hnix` (35 评论)
-  - https://github.com/haskell-nix/hnix/issues/200
-- Publish on Debian/Ubuntu repositories — `editorconfig-checker/editorconfig-checker` (3 评论)
-  - https://github.com/editorconfig-checker/editorconfig-checker/issues/200
-- GitLab CI yaml includes custom tags that cannot be resolved by from_yaml  — `JonathonReinhart/scuba` (2 评论)
-  - https://github.com/JonathonReinhart/scuba/issues/200
-- CON-7: Discover connectors, checkers and channels through entry points — `HelloTrillion/trillion` (0 评论)
-  - https://github.com/HelloTrillion/trillion/issues/200
-- Chinese formatting crash on dedicated servers — `joshiejack/Harvest-Festival` (9 评论)
-  - https://github.com/joshiejack/Harvest-Festival/issues/200
-- Windows - RAM SEARCH:  The ability to edit an address value. — `TASEmulators/desmume` (2 评论)
-  - https://github.com/TASEmulators/desmume/issues/200
-- Apply Solution Upgrade — `WaelHamze/dyn365-ce-vsts-tasks` (1 评论)
-  - https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200
-- PHP postfix templates blank in settings — `xylo/intellij-postfix-templates` (2 评论)
-  - https://github.com/xylo/intellij-postfix-templates/issues/200
-- Add type information — `aesara-devs/aesara` (2 评论)
-  - https://github.com/aesara-devs/aesara/issues/200
-- [Console] refresh based on changes — `drogue-iot/drogue-cloud` (2 评论)
-  - https://github.com/drogue-iot/drogue-cloud/issues/200
-- Insulin Resistance — `dwyl/health` (2 评论)
-  - https://github.com/dwyl/health/issues/200
+- Docs: bring the migrate table and the self-hosted MCP row to the German, Spanish — `mirabase/mirabase` (0 评论)
+  - https://github.com/mirabase/mirabase/issues/200
+- [Help Wanted] Cap. 115A Specified Talent & Capital Scheme Two-Tier Visa Fees (26 — `DUCKJAIII/hk-rules-mcp` (0 评论)
+  - https://github.com/DUCKJAIII/hk-rules-mcp/issues/200
+- Clipped bright stars get near-random brightness ranks, so the solver never sees  — `Adrit-3001/AstroIdentify` (0 评论)
+  - https://github.com/Adrit-3001/AstroIdentify/issues/9
+- Black-clipped (zero-noise) images turn 1-count speckle into thousands of fake st — `Adrit-3001/AstroIdentify` (1 评论)
+  - https://github.com/Adrit-3001/AstroIdentify/issues/6
+- Research: lowest-memory-footprint agent harness (Rust pi alternative?) — `tuna-os/hive` (3 评论)
+  - https://github.com/tuna-os/hive/issues/379
+- [UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat — `hasan2733/panic-support-website` (0 评论)
+  - https://github.com/hasan2733/panic-support-website/issues/200
+- fix: write three values per keypoint when 0 0 marks a missing point — `lehuuchinh/labelint-rust` (0 评论)
+  - https://github.com/lehuuchinh/labelint-rust/issues/200
+- Show the numbers of a first run in a useful way — `BudgetGate/soroban-budget-action` (0 评论)
+  - https://github.com/BudgetGate/soroban-budget-action/issues/200
+- Help test the Feishu channel in a mainland China tenant — `Crokily/pi-durable-bot` (0 评论)
+  - https://github.com/Crokily/pi-durable-bot/issues/200
+- Desktop table of contents: show section names on wide screens — `kalamiohq/kalamio` (1 评论)
+  - https://github.com/kalamiohq/kalamio/issues/200
+- ux(worker): surface actionable error message for InsufficientCommitmentCollatera — `PatrickEleeve/Syngrad` (0 评论)
+  - https://github.com/PatrickEleeve/Syngrad/issues/200
+- test(java): add edge-case self-tests to data-structures/disjoint-set/Template.ja — `Dash10107/dsa-cheatsheet` (0 评论)
+  - https://github.com/Dash10107/dsa-cheatsheet/issues/200
 
 ---
 

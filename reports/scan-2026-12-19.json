@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T19:45:27+00:00",
-  "duration_sec": 65.4,
+  "generated_at": "2026-12-19T22:57:48+00:00",
+  "duration_sec": 73.4,
   "bounties": [
     {
       "number": "185",
@@ -56,7 +56,7 @@
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 965,
+        "stars": 966,
         "forks": 139,
         "open_issues": 24,
         "created_at": "2026-08-24T06:36:40Z",
@@ -2129,7 +2129,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 313 天无提交，项目停滞",
+          "已 314 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2319,187 +2319,184 @@
   ],
   "signals": [
     {
-      "title": "Taida_Century_nRF52_minidev - pin mapping",
-      "url": "https://github.com/sandeepmistry/arduino-nRF5/issues/200",
-      "repo": "sandeepmistry/arduino-nRF5",
+      "title": "Docs: bring the migrate table and the self-hosted MCP row to the German, Spanish, French, Japanese and Korean READMEs",
+      "url": "https://github.com/mirabase/mirabase/issues/200",
+      "repo": "mirabase/mirabase",
       "labels": [
-        "help wanted"
-      ],
-      "comments": 9,
-      "body_excerpt": "First up - the README reference no longer has a valid link. Im planning on hosting the schematics i was provided, so i can provide somewhere to point to if needed. For reference, it seems to also be called 'Gold Core' at this point in time on aliexpress.\n\nRegarding the variant.h pin mapping by @carl"
-    },
-    {
-      "title": "Increase the performance of parsing and evaluation speed",
-      "url": "https://github.com/haskell-nix/hnix/issues/200",
-      "repo": "haskell-nix/hnix",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 35,
-      "body_excerpt": "Here's the bar:\r\n\r\n```\r\n[nix-shell:~/src/hnix]$ time nix-instantiate -I nix=$PWD/data/nix/corepkgs --eval --expr \"import $HOME/src/nix/nixpkgs {}\" > /dev/null\r\n\r\nreal\t0m0.089s\r\nuser\t0m0.077s\r\nsys\t0m0.010s\r\n\r\n[nix-shell:~/src/hnix]$ time ./dist/build/hnix/hnix -I nix=$PWD/data/nix/corepkgs --eval --e"
-    },
-    {
-      "title": "Publish on Debian/Ubuntu repositories",
-      "url": "https://github.com/editorconfig-checker/editorconfig-checker/issues/200",
-      "repo": "editorconfig-checker/editorconfig-checker",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 3,
-      "body_excerpt": "Hey! :wave:\r\n\r\nIt would be cool if `editorconfig-checker` would be published on other repositories than Arch, like Debian/Ubuntu repositories.\r\nPractically it would be cool that with my Ubuntu 22.04 LTS version, I will be able to do `sudo apt install editorconfig-checker` to install it easily.\r\n\r\nI "
-    },
-    {
-      "title": "GitLab CI yaml includes custom tags that cannot be resolved by from_yaml ",
-      "url": "https://github.com/JonathonReinhart/scuba/issues/200",
-      "repo": "JonathonReinhart/scuba",
-      "labels": [
-        "enhancement",
+        "good first issue",
         "help wanted",
-        "gitlab-ci"
-      ],
-      "comments": 2,
-      "body_excerpt": "GitLab has added a custom yaml tag: [!reference](https://docs.gitlab.com/ee/ci/yaml/yaml_optimization.html#reference-tags). This tag copies content from another path within the yaml document. The example use cases are to reuse script blocks in other CI jobs. Implementation in ruby is here: [lib/gitl"
-    },
-    {
-      "title": "CON-7: Discover connectors, checkers and channels through entry points",
-      "url": "https://github.com/HelloTrillion/trillion/issues/200",
-      "repo": "HelloTrillion/trillion",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "area:connectors",
-        "P0"
+        "area/docs",
+        "type/docs",
+        "area/migrate"
       ],
       "comments": 0,
-      "body_excerpt": "pyproject.toml declares trillion.connectors, trillion.checkers and trillion.channels with no entries, and only trillion.tools is discovered. Connectors (src/trillion/connectors/), watchers (src/trillion/attention/) and channels (src/trillion/channels/manager.py) are wired by hand. Give each a small "
+      "body_excerpt": "## Background\nThe English README has a section near the top, \"Migrate from Mem0, Zep, Letta, Hindsight and more\" (`README.md` lines 154-175), right after the self-hosted/Cloud comparison and before \"Let your agent set it up\". It has a two-line preview/`--apply` example, mentions `--space-per-user`, "
     },
     {
-      "title": "Chinese formatting crash on dedicated servers",
-      "url": "https://github.com/joshiejack/Harvest-Festival/issues/200",
-      "repo": "joshiejack/Harvest-Festival",
-      "labels": [
-        "to investigate",
-        "help wanted"
-      ],
-      "comments": 9,
-      "body_excerpt": "when talking to blacksmith game crashed,version:Harvest-Festival-1.10.2-0.6.0-219,follow the log:\r\nTranslatableComponent{key='disconnect.genericReason', args=[Internal Exception: java.io.IOException: Error while read(...): Connection reset by peer], siblings=[], style=Style{hasParent=false, color=nu"
-    },
-    {
-      "title": "Windows - RAM SEARCH:  The ability to edit an address value.",
-      "url": "https://github.com/TASEmulators/desmume/issues/200",
-      "repo": "TASEmulators/desmume",
+      "title": "[Help Wanted] Cap. 115A Specified Talent & Capital Scheme Two-Tier Visa Fees (26 Feb 2025 HK$600 Application + HK$600 / HK$1,300 180-Day Issuance Cliff) (Python + Lean 4)",
+      "url": "https://github.com/DUCKJAIII/hk-rules-mcp/issues/200",
+      "repo": "DUCKJAIII/hk-rules-mcp",
       "labels": [
         "enhancement",
-        "help wanted",
-        "winport"
-      ],
-      "comments": 2,
-      "body_excerpt": "The ram search (and ram watch too) would be complete if it has a poke feature by double clicking an address value in the ram search results to make a change to it on the fly. \r\n\r\nA feature like this would be useful when searching the games ASM or static addresses and would speed things up wile hacki"
-    },
-    {
-      "title": "Apply Solution Upgrade",
-      "url": "https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200",
-      "repo": "WaelHamze/dyn365-ce-vsts-tasks",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 1,
-      "body_excerpt": "Hi,\r\n\r\nI was wondering if somebody could help. We are using these Power Devops tools. When we apply solution upgrade it is not deleting old web resources which are not part of our new version of solution.\r\n\r\n\r\n![Capture-CICD](https://user-images.githubusercontent.com/66673559/89392120-03634d00-d701-"
-    },
-    {
-      "title": "PHP postfix templates blank in settings",
-      "url": "https://github.com/xylo/intellij-postfix-templates/issues/200",
-      "repo": "xylo/intellij-postfix-templates",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 2,
-      "body_excerpt": "![image](https://user-images.githubusercontent.com/2361308/123330232-5855bf00-d570-11eb-804b-6ddb43aad962.png)\r\n\r\nI have tried to reinstall the plugin.\r\n\r\nAlso tried to remove `/Users/{me}/Library/Application Support/JetBrains/Toolbox/apps/PhpStorm/ch-0/211.7142.44/PhpStorm.app.plugins/intellij-post"
-    },
-    {
-      "title": "Add type information",
-      "url": "https://github.com/aesara-devs/aesara/issues/200",
-      "repo": "aesara-devs/aesara",
-      "labels": [
-        "documentation",
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 2,
-      "body_excerpt": "This project would probably be a lot easier to understand and navigate with type annotations."
-    },
-    {
-      "title": "[Console] refresh based on changes",
-      "url": "https://github.com/drogue-iot/drogue-cloud/issues/200",
-      "repo": "drogue-iot/drogue-cloud",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "component/console"
-      ],
-      "comments": 2,
-      "body_excerpt": "Currently in the console we refresh after executing a change. e.g. in the device registry, we remove/add/update a device, and then refresh.\r\n\r\nHowever, sometimes (like deletions) this takes a bit longer so one needs to manually refresh. Which also isn't always obvious how to achieve that.\r\n\r\nIt woul"
-    },
-    {
-      "title": "Insulin Resistance",
-      "url": "https://github.com/dwyl/health/issues/200",
-      "repo": "dwyl/health",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "priority-1",
-        "chore",
-        "T1h",
-        "research"
-      ],
-      "comments": 2,
-      "body_excerpt": "https://m.youtube.com/watch?v=NyFSkGMWP5Q\n\nWe need to focus on this. 🎯 "
-    },
-    {
-      "title": "Collect possible \"places\" where a loading indicator might be useful",
-      "url": "https://github.com/locator-kn/web/issues/200",
-      "repo": "locator-kn/web",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "uiux",
-        "discuss"
-      ],
-      "comments": 1,
-      "body_excerpt": "- Open dev tools and use network-throttling (eg. 3G or less)\n\nplease extend the following list:\n- [ ] welcome.latestLocations\n- [ ] insertTrip.locations\n- [ ] search.searchResults\n- [ ] locationDetail.content\n"
-    },
-    {
-      "title": "Add a CSS preprocessor to the build tooling",
-      "url": "https://github.com/jaegertracing/jaeger-ui/issues/200",
-      "repo": "jaegertracing/jaeger-ui",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 1,
-      "body_excerpt": "A preprocessor would reduce duplicate styles by allowing code reuse, mixins, etc.\r\n\r\n[PostCSS](http://postcss.org/) is a primary candidate.\r\n\r\n[This selection of plugins](https://jf.io/2015/10/26/a-selection-of-postcss-plugins#plugin-selection) is a good starting point, but it may need to be refresh"
-    },
-    {
-      "title": "Publish to Arch User Repository (AUR)",
-      "url": "https://github.com/Riff-Developers/riff/issues/200",
-      "repo": "Riff-Developers/riff",
-      "labels": [
         "help wanted",
         "good first issue"
       ],
-      "comments": 6,
-      "body_excerpt": "### Problem\nThe current version of Riff on the Arch User Repository (AUR) is outdated and unmaintained. This has caused us to receive multiple bug reports from Arch users using outdated versions of Riff. \n\n### Goal\nTo address this we want a way to automatically push updates to the AUR when a new bui"
+      "comments": 0,
+      "body_excerpt": "<!-- hk-rules-backlog: immd_specified_scheme_fees_2025:python -->\n## Voluntary Unpaid MIT Open-Source Contribution\n\nContributions to `hk-rules-mcp` compile on pure Python (zero floats, exact integer cents and basis points) and optional pure Lean 4.36.0 (zero Mathlib, zero Float, zero sorry, admit, a"
     },
     {
-      "title": "Actualizar - Pasos del tutorial Learn Angular",
-      "url": "https://github.com/angular-hispano/angular-docs-es/issues/200",
-      "repo": "angular-hispano/angular-docs-es",
+      "title": "Clipped bright stars get near-random brightness ranks, so the solver never sees them: add a saturated-core-area attempt",
+      "url": "https://github.com/Adrit-3001/AstroIdentify/issues/9",
+      "repo": "Adrit-3001/AstroIdentify",
       "labels": [
-        "help wanted",
-        "docs-translation"
+        "bug",
+        "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "El original cambió después de traducirse. Solo hay que aplicar el delta al español, no retraducir.\n\nCómo hacerlo: [actualizar una traducción](https://github.com/angular-hispano/angular-docs-es/blob/main/CONTRIBUTING.md#actualizar). El número entre paréntesis son las líneas de prosa que cambiaron.\n\n#"
+      "body_excerpt": "## Goal\nWhen many bright stars are clipped (saturated), send the solver the stars that are *really* brightest. Add a solver attempt that ranks saturated stars by the size of their clipped core instead of by measured flux.\n\n## Why\nBlind plate solving works by matching the brightest stars in the image"
+    },
+    {
+      "title": "Black-clipped (zero-noise) images turn 1-count speckle into thousands of fake stars",
+      "url": "https://github.com/Adrit-3001/AstroIdentify/issues/6",
+      "repo": "Adrit-3001/AstroIdentify",
+      "labels": [
+        "bug",
+        "help wanted"
+      ],
+      "comments": 1,
+      "body_excerpt": "## Goal\nWhen an image's background has been clipped to pure black (no measurable noise), detection must not turn single-count pixel speckle into thousands of \"stars\". Detect this condition, report it, and use a detection floor that a 1-count bump cannot pass.\n\n## Why\nA real 1280×960 8-bit RGB image "
+    },
+    {
+      "title": "Research: lowest-memory-footprint agent harness (Rust pi alternative?)",
+      "url": "https://github.com/tuna-os/hive/issues/379",
+      "repo": "tuna-os/hive",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "stage/045-needs-decision"
+      ],
+      "comments": 3,
+      "body_excerpt": "## Question\nWhat is the lowest-memory-footprint agent harness we can run many of concurrently? Is there a Rust (or Go) implementation of pi / pi-like harness, or another harness with much lower per-session overhead?\n\n## Context\nhive-lite spawns many pi sessions (67 observed 2026-12-18 on one host, e"
+    },
+    {
+      "title": "[UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat",
+      "url": "https://github.com/hasan2733/panic-support-website/issues/200",
+      "repo": "hasan2733/panic-support-website",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "A small SVG companion with idle breathing bob + blink, eyes-close during breathing exercises, soft smile after journal save; choice of leaf/orb in Settings, hideable, static under reduced-motion. Pure SVG/CSS, no assets, no chat-persona claims (never presented as human/therapist).\n\nAcceptance criter"
+    },
+    {
+      "title": "fix: write three values per keypoint when 0 0 marks a missing point",
+      "url": "https://github.com/lehuuchinh/labelint-rust/issues/200",
+      "repo": "lehuuchinh/labelint-rust",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "With `kpt_shape: [k, 2]` (two values per keypoint), Ultralytics cannot mark a point as missing: `0 0` is trained as a point in the top-left corner. `lint` now reports that as `keypoint-at-origin` (#196), but the fix is tedious by hand: every line of every label file must get a third value per point,"
+    },
+    {
+      "title": "Show the numbers of a first run in a useful way",
+      "url": "https://github.com/BudgetGate/soroban-budget-action/issues/200",
+      "repo": "BudgetGate/soroban-budget-action",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Description\nThe first pull request says 'No baseline found' and shows every function as new. New users think something is broken, and it is their first impression of the tool.\n\n## Requirements and context\nThe note is written in `resolveCachedBaseline`. The same text is used whether the project wa"
+    },
+    {
+      "title": "Help test the Feishu channel in a mainland China tenant",
+      "url": "https://github.com/Crokily/pi-durable-bot/issues/200",
+      "repo": "Crokily/pi-durable-bot",
+      "labels": [
+        "help wanted",
+        "status: planned"
+      ],
+      "comments": 0,
+      "body_excerpt": "The Feishu/Lark channel was tested live in a Lark (international) tenant. It was not yet tested in a Feishu (mainland China) tenant, with many people in a group, or at the free plan's monthly API limit. A Feishu tenant needs an account that the maintainers could not get.\n\n**How to help.** If you use"
+    },
+    {
+      "title": "Desktop table of contents: show section names on wide screens",
+      "url": "https://github.com/kalamiohq/kalamio/issues/200",
+      "repo": "kalamiohq/kalamio",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "accepted",
+        "difficulty: medium",
+        "level 2"
+      ],
+      "comments": 1,
+      "body_excerpt": "A follow-up to #95. On desktop, the article outline is a column of small tick marks at the right edge of the screen (`frontend/src/components/reading-progress.component.jsx`, lines 274–289). Section names only appear on hover or keyboard focus, so most readers never find out what the ticks are.\n\n**W"
+    },
+    {
+      "title": "ux(worker): surface actionable error message for InsufficientCommitmentCollateral in Python chain client",
+      "url": "https://github.com/PatrickEleeve/Syngrad/issues/200",
+      "repo": "PatrickEleeve/Syngrad",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "python"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Context\n`docs/OPEN_ISSUES_2026-11-12.md` (§4) notes that when a worker lacks free balance for per-commitment collateral (`K`), the Python client currently surfaces only a generic `ExtrinsicFailed` error.\n\n## Deliverables\n- Decode `FlPow.InsufficientCommitmentCollateral` in `fl/flchain_fl/chain_cl"
+    },
+    {
+      "title": "test(java): add edge-case self-tests to data-structures/disjoint-set/Template.java",
+      "url": "https://github.com/Dash10107/dsa-cheatsheet/issues/200",
+      "repo": "Dash10107/dsa-cheatsheet",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "lang:java",
+        "area:data-structures"
+      ],
+      "comments": 0,
+      "body_excerpt": "File: `data-structures/disjoint-set/Template.java`.\n\n### Why this matters\nCI currently compiles and runs this Java template, but `main()` only prints sample output without verifying expected answers. Adding real self-checks makes CI catch regressions automatically (and often catches edge-case bugs!)"
+    },
+    {
+      "title": "Implement Split PDF By Bookmarks",
+      "url": "https://github.com/nishanth-kj/Web-Utils/issues/200",
+      "repo": "nishanth-kj/Web-Utils",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "new-tool"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Objective\nImplement **Split PDF By Bookmarks** as a complete browser tool and replace Coming Soon on `/split-pdf-by-bookmarks` only after tests pass.\n\n## Tool details\n- **Route:** `/split-pdf-by-bookmarks`\n- **Catalog slug:** `split-pdf-by-bookmarks`\n- **Category:** pdf\n- **Category tracker:** #1"
+    },
+    {
+      "title": "feat(library): Add zero-dependency Mailpit & MailHog REST adapters for E2E testing",
+      "url": "https://github.com/ProstoAndriuha/codesnap/issues/200",
+      "repo": "ProstoAndriuha/codesnap",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "library"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nProvide tiny, zero-dependency HTTP adapters (using Node 20+ native `fetch`) to read and normalize messages from local **Mailpit** (`/api/v1/messages`) and **MailHog** (`/api/v2/messages`) servers directly into `codesnap-otp`'s `EmailMessage` format.\n\n## Motivation\nTeams avoiding paid SaaS"
+    },
+    {
+      "title": "Feature: кабинет заработка автора и безопасная подготовка выплат (без включения)",
+      "url": "https://github.com/AzizIo/crug-bot/issues/91",
+      "repo": "AzizIo/crug-bot",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 3,
+      "body_excerpt": "## Исполнитель\nВторой агент. Работать в отдельной ветке и отдельном PR. Не редактировать файлы первого потока.\n\n## Разрешённые файлы\n- Новый сервис: `app/services/creator_earnings.py`.\n- Новый handler/router: `app/handlers/creator_finance.py`.\n- Новые тесты: `tests/test_creator_earnings.py`, при нео"
     },
     {
       "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
@@ -2514,36 +2511,58 @@
       "body_excerpt": "Store the signed receipts in a log that cannot be changed and export it in the format the tax audit expects. Include the quarterly backup reminder.\n\nPart of the milestone *M11 - Fiscal Support*. Background and the full list: [docs/fiscal-requirements.md](https://github.com/Philip44-0/mcrs/blob/main/"
     },
     {
-      "title": "Document approach to form submit buttons",
-      "url": "https://github.com/springernature/frontend-playbook/issues/200",
-      "repo": "springernature/frontend-playbook",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "There was recently a discussion on Slack wrt whether to use `<input type=\"submit\">` or `<button>` for form submit buttons. It was agreed in the end that we should use `<button>`.\r\n\r\nSee #frontend 26th Sept 1:54PM: https://springernature.slack.com/archives/C0GDUEGMS/p1506430489000133\r\n\r\nSomeone needs"
-    },
-    {
-      "title": "Upgrade knex to version 0.21.8",
-      "url": "https://github.com/splashinn/nog/issues/200",
-      "repo": "splashinn/nog",
+      "title": "Stand up component testing: 47 components, zero tests, and a .tsx test would be silently ignored today",
+      "url": "https://github.com/Kartik8Dwivedi/Ditto/issues/200",
+      "repo": "Kartik8Dwivedi/Ditto",
       "labels": [
         "enhancement",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "Libraries.io has found that there is a newer version of knex that this project depends on.\n\nMore info: https://libraries.io/npm/knex/0.21.8"
+      "body_excerpt": "**Help wanted**, frontend infrastructure. Deliberately one of the harder issues on the board. This one unblocks a whole category of work rather than closing a single gap.\n\n### The situation\n\nThere are **47 component files** under `frontend/app` and `frontend/components`, and not one of them has a te"
     },
     {
-      "title": "uniapp使用官网示例报错",
-      "url": "https://github.com/spritejs/spritejs/issues/200",
-      "repo": "spritejs/spritejs",
+      "title": "Verify Plasma 5.27 and 6.0 to 6.4, and state the minimum version",
+      "url": "https://github.com/prostir-app/prostir/issues/200",
+      "repo": "prostir-app/prostir",
       "labels": [
         "help wanted",
-        "compatibility"
+        "good first issue",
+        "linux",
+        "needs hardware",
+        "test"
       ],
       "comments": 1,
-      "body_excerpt": "新建了一个uniapp项目，试用官网示例时报错。以下是代码：\r\n```html\r\n\t<div class=\"content\">\r\n\r\n\t\t<div id=\"stage\"></div>\r\n\t</div>\r\n\r\n\r\n<script>\r\n\timport * as spritejs from 'spritejs'\r\n\texport default {\r\n\t\tdata() {\r\n\t\t\treturn {\r\n\t\t\t\ttitle: 'Hello'\r\n\t\t\t}\r\n\t\t},\r\n\t\tonLoad() {\r\n\r\n\t\t},\r\n\t\tonShow() {\r\n\r\n\t\t},\r\n\t\tmounted() {\r\n\t\t\tdebugge"
+      "body_excerpt": "## What and why\n\nOnly recent Plasma releases have been tried on a live session. The README should state the minimum version that is actually known to work.\n\n## Design\n\n- Try each on a live session (or a VM): create a monitor, capture, input. Record results.\n\n## Acceptance criteria\n\n- [ ] A table in "
+    },
+    {
+      "title": "The survey of open analysers is out of date, misses five open checkers, and records none of the side-by-side runs with seizurecheck",
+      "url": "https://github.com/martinfrancois/seizurecheck/issues/484",
+      "repo": "martinfrancois/seizurecheck",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "priority medium",
+        "size L"
+      ],
+      "comments": 9,
+      "body_excerpt": "### Problem\n\nThe sections of `docs/research/existing-tools.md` on the free and open tools (PEAT, EA IRIS, Apple VideoFlashingReduction, FFmpeg's photosensitivity filter, Luma, the small open-source projects and the Trace Center project) were written on 2026-11-13, mostly from reading code and web pa"
+    },
+    {
+      "title": "Ohm's Law Calculator",
+      "url": "https://github.com/adityapradhan10/squishkit/issues/200",
+      "repo": "adityapradhan10/squishkit",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "new tool",
+        "accepted",
+        "vouch:trusted",
+        "category:utilities",
+        "difficulty:S"
+      ],
+      "comments": 0,
+      "body_excerpt": "**Ohm's Law Calculator**, planned in [docs/tools.md](../blob/main/docs/tools.md).\n\n| | |\n|---|---|\n| Tool id | `ohms-law` (proposed; once built it becomes the URL `/en/ohms-law/` and never changes) |\n| Category | Utilities |\n| Approach · library (license) | own |\n| Difficulty | S: about a day or les"
     },
     {
       "title": "Add a README for dvara-pii-detection",
