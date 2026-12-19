@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-19T14:02:23+00:00
-- 扫描耗时：65.9 秒
-- GitHub 赏金候选：**6** 条
+- 生成时间：2026-12-19T19:45:27+00:00
+- 扫描耗时：65.4 秒
+- GitHub 赏金候选：**5** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -24,7 +24,7 @@
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★965 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T12:12:34Z
+- 仓库信号：★965 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
 - 判断依据：未标注金额；零评论，竞品少；0 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
@@ -53,14 +53,6 @@
 - **大陆可收款**：⛔ 否
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；7 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
-
-### 6. [[Bounty] `files local path task` — answer 2 linked question(s)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
-
-- **可信度评分**：45.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
-- **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
-- **大陆可收款**：⛔ 否
-- 仓库信号：★548 ｜ 历史结清赏金 347 笔 ｜ 提交于 2026-12-19T12:45:42Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 97 个真人合并PR，仓库真实运作；历史结清 347 笔赏金；0 天内有提交，项目活跃；需求描述详实；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -206,30 +198,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- ✨ Release several filed-for-help issues at once from the activity monitor select — `hivecommons/hive` (0 评论)
-  - https://github.com/hivecommons/hive/issues/25437
-- 🐛 Let the filer work on it does nothing on a stuck filed-for-help issue row — `hivecommons/hive` (0 评论)
-  - https://github.com/hivecommons/hive/issues/25435
-- 🐛 Adopted PR stays at adopted-by-hive with nobody asked when a required check ne — `hivecommons/hive` (0 评论)
-  - https://github.com/hivecommons/hive/issues/25434
-- 🐛 PRs the merge step can never merge sit at awaiting-merge-admission listed as " — `hivecommons/hive` (0 评论)
-  - https://github.com/hivecommons/hive/issues/25433
-- Add a regression check for the Sonnenjoch demo button — `Diamonblack/SkiDownhillLegends` (0 评论)
-  - https://github.com/Diamonblack/SkiDownhillLegends/issues/3
-- Add a regression case for a docs-only commit near a CPU spike — `neerajiitb/sre-iitb` (0 评论)
-  - https://github.com/neerajiitb/sre-iitb/issues/1
-- ✨ Show the last action's result on the activity monitor row for ten minutes — `hivecommons/hive` (1 评论)
-  - https://github.com/hivecommons/hive/issues/25432
-- 🐛 Merge now as maintainer does not re-check CI or the head at click time — `hivecommons/hive` (1 评论)
-  - https://github.com/hivecommons/hive/issues/25431
-- ✨ Inbox: let the owner find and recover items and folders hidden from them — `hivecommons/hive` (1 评论)
-  - https://github.com/hivecommons/hive/issues/25430
-- [operations] the v0.9.28 gate re-armed a ninth time (7 bullets under [Unreleased — `kubestellar/kubestellar-mcp` (2 评论)
-  - https://github.com/kubestellar/kubestellar-mcp/issues/1743
-- check.mjs on PRs fetches ~600 live URLs; add offline and changed-only modes — `TMHSDigital/GitHub-Profile-Elements` (0 评论)
-  - https://github.com/TMHSDigital/GitHub-Profile-Elements/issues/30
-- Add recall --format markdown for readable results — `Xylos-Labs/agent-memory-mini` (0 评论)
-  - https://github.com/Xylos-Labs/agent-memory-mini/issues/248
+- Taida_Century_nRF52_minidev - pin mapping — `sandeepmistry/arduino-nRF5` (9 评论)
+  - https://github.com/sandeepmistry/arduino-nRF5/issues/200
+- Increase the performance of parsing and evaluation speed — `haskell-nix/hnix` (35 评论)
+  - https://github.com/haskell-nix/hnix/issues/200
+- Publish on Debian/Ubuntu repositories — `editorconfig-checker/editorconfig-checker` (3 评论)
+  - https://github.com/editorconfig-checker/editorconfig-checker/issues/200
+- GitLab CI yaml includes custom tags that cannot be resolved by from_yaml  — `JonathonReinhart/scuba` (2 评论)
+  - https://github.com/JonathonReinhart/scuba/issues/200
+- CON-7: Discover connectors, checkers and channels through entry points — `HelloTrillion/trillion` (0 评论)
+  - https://github.com/HelloTrillion/trillion/issues/200
+- Chinese formatting crash on dedicated servers — `joshiejack/Harvest-Festival` (9 评论)
+  - https://github.com/joshiejack/Harvest-Festival/issues/200
+- Windows - RAM SEARCH:  The ability to edit an address value. — `TASEmulators/desmume` (2 评论)
+  - https://github.com/TASEmulators/desmume/issues/200
+- Apply Solution Upgrade — `WaelHamze/dyn365-ce-vsts-tasks` (1 评论)
+  - https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200
+- PHP postfix templates blank in settings — `xylo/intellij-postfix-templates` (2 评论)
+  - https://github.com/xylo/intellij-postfix-templates/issues/200
+- Add type information — `aesara-devs/aesara` (2 评论)
+  - https://github.com/aesara-devs/aesara/issues/200
+- [Console] refresh based on changes — `drogue-iot/drogue-cloud` (2 评论)
+  - https://github.com/drogue-iot/drogue-cloud/issues/200
+- Insulin Resistance — `dwyl/health` (2 评论)
+  - https://github.com/dwyl/health/issues/200
 
 ---
 

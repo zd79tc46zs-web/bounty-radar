@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T14:02:23+00:00",
-  "duration_sec": 65.9,
+  "generated_at": "2026-12-19T19:45:27+00:00",
+  "duration_sec": 65.4,
   "bounties": [
     {
       "number": "185",
@@ -60,10 +60,10 @@
         "forks": 139,
         "open_issues": 24,
         "created_at": "2026-08-24T06:36:40Z",
-        "pushed_at": "2026-12-19T12:12:34Z",
+        "pushed_at": "2026-12-19T14:53:19Z",
         "archived": false,
         "watchers": 8,
-        "size_kb": 11637,
+        "size_kb": 11640,
         "license": "Apache-2.0",
         "closed_bounties": 4,
         "merged_prs": null,
@@ -249,54 +249,6 @@
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
-        ]
-      }
-    },
-    {
-      "number": "6865",
-      "title": "[Bounty] `files local path task` — answer 2 linked question(s)",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
-      "repo": "Ikalus1988/MisakaNet",
-      "repo_info": {
-        "full_name": "Ikalus1988/MisakaNet",
-        "stars": 548,
-        "forks": 235,
-        "open_issues": 246,
-        "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-19T12:45:42Z",
-        "archived": false,
-        "watchers": 26,
-        "size_kb": 142273,
-        "license": "Apache-2.0",
-        "closed_bounties": 347,
-        "merged_prs": 97,
-        "human_merged_prs": 97,
-        "external_merged_prs": 0,
-        "contributors": 87
-      },
-      "labels": [
-        "bounty"
-      ],
-      "created_at": "2026-12-19T12:51:03Z",
-      "updated_at": "2026-12-19T13:07:21Z",
-      "body_excerpt": "<!-- misakanet-question-bounty:anchor-4129 -->\n# [Bounty] `files local path task` — answer 2 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #4129 — [Question] How do I bulk-upload PDF files into the MiCO knowledge base (mico wiki)? Task: u\n- #5795 — [Question] The task workspace path <PATH> returned `fatal: not a git re",
-      "analysis": {
-        "score": 45.0,
-        "amount": null,
-        "rail": "opire_crypto",
-        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
-        "cn_payout_possible": false,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "零评论，竞品少",
-          "近期有 97 个真人合并PR，仓库真实运作",
-          "历史结清 347 笔赏金",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
         ]
       }
     }
@@ -1767,8 +1719,8 @@
       "repo_info": {
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
-        "forks": 38,
-        "open_issues": 6,
+        "forks": 39,
+        "open_issues": 7,
         "created_at": "2025-09-03T16:52:42Z",
         "pushed_at": "2026-12-09T04:05:09Z",
         "archived": false,
@@ -1799,7 +1751,7 @@
           "金额 $75",
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
-          "🚨 刷量/农场特征：零关注者、fork/star=38/1 异常",
+          "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
           "10 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1861,8 +1813,8 @@
       "repo_info": {
         "full_name": "ubiquity/ubq.fi-router",
         "stars": 1,
-        "forks": 29,
-        "open_issues": 4,
+        "forks": 30,
+        "open_issues": 5,
         "created_at": "2025-06-18T08:58:46Z",
         "pushed_at": "2026-12-07T14:37:10Z",
         "archived": false,
@@ -1893,8 +1845,8 @@
           "金额 $75",
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "🚨 刷量/农场特征：零关注者、fork/star=29/1 异常",
-          "11 天内有提交，项目活跃",
+          "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
+          "12 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1956,8 +1908,8 @@
       "repo_info": {
         "full_name": "ubiquity-os-marketplace/daemon-disqualifier",
         "stars": 1,
-        "forks": 46,
-        "open_issues": 10,
+        "forks": 48,
+        "open_issues": 12,
         "created_at": "2024-06-02T09:23:38Z",
         "pushed_at": "2026-12-12T06:13:24Z",
         "archived": false,
@@ -2002,8 +1954,8 @@
       "repo_info": {
         "full_name": "ubiquity/stake.ubq.fi",
         "stars": 1,
-        "forks": 38,
-        "open_issues": 6,
+        "forks": 39,
+        "open_issues": 7,
         "created_at": "2025-09-03T16:52:42Z",
         "pushed_at": "2026-12-09T04:05:09Z",
         "archived": false,
@@ -2034,7 +1986,7 @@
           "金额 $300",
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
-          "🚨 刷量/农场特征：零关注者、fork/star=38/1 异常",
+          "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
           "10 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
@@ -2367,257 +2319,231 @@
   ],
   "signals": [
     {
-      "title": "✨ Release several filed-for-help issues at once from the activity monitor selection",
-      "url": "https://github.com/hivecommons/hive/issues/25437",
-      "repo": "hivecommons/hive",
+      "title": "Taida_Century_nRF52_minidev - pin mapping",
+      "url": "https://github.com/sandeepmistry/arduino-nRF5/issues/200",
+      "repo": "sandeepmistry/arduino-nRF5",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 9,
+      "body_excerpt": "First up - the README reference no longer has a valid link. Im planning on hosting the schematics i was provided, so i can provide somewhere to point to if needed. For reference, it seems to also be called 'Gold Core' at this point in time on aliexpress.\n\nRegarding the variant.h pin mapping by @carl"
+    },
+    {
+      "title": "Increase the performance of parsing and evaluation speed",
+      "url": "https://github.com/haskell-nix/hnix/issues/200",
+      "repo": "haskell-nix/hnix",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 35,
+      "body_excerpt": "Here's the bar:\r\n\r\n```\r\n[nix-shell:~/src/hnix]$ time nix-instantiate -I nix=$PWD/data/nix/corepkgs --eval --expr \"import $HOME/src/nix/nixpkgs {}\" > /dev/null\r\n\r\nreal\t0m0.089s\r\nuser\t0m0.077s\r\nsys\t0m0.010s\r\n\r\n[nix-shell:~/src/hnix]$ time ./dist/build/hnix/hnix -I nix=$PWD/data/nix/corepkgs --eval --e"
+    },
+    {
+      "title": "Publish on Debian/Ubuntu repositories",
+      "url": "https://github.com/editorconfig-checker/editorconfig-checker/issues/200",
+      "repo": "editorconfig-checker/editorconfig-checker",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 3,
+      "body_excerpt": "Hey! :wave:\r\n\r\nIt would be cool if `editorconfig-checker` would be published on other repositories than Arch, like Debian/Ubuntu repositories.\r\nPractically it would be cool that with my Ubuntu 22.04 LTS version, I will be able to do `sudo apt install editorconfig-checker` to install it easily.\r\n\r\nI "
+    },
+    {
+      "title": "GitLab CI yaml includes custom tags that cannot be resolved by from_yaml ",
+      "url": "https://github.com/JonathonReinhart/scuba/issues/200",
+      "repo": "JonathonReinhart/scuba",
       "labels": [
         "enhancement",
         "help wanted",
-        "kind/feature",
-        "stage/010-actionable",
-        "v6"
+        "gitlab-ci"
       ],
-      "comments": 0,
-      "body_excerpt": "Split out of #24141 (part P2) on 2026-12-19.\n\n## Summary\n\nIn the Activity monitor, a maintainer can already release one filed-for-help row with **Let \\<agent\\> work on this** (#24319). With several such rows, they have to click each row one at a time. This issue adds one bulk action to the selection"
+      "comments": 2,
+      "body_excerpt": "GitLab has added a custom yaml tag: [!reference](https://docs.gitlab.com/ee/ci/yaml/yaml_optimization.html#reference-tags). This tag copies content from another path within the yaml document. The example use cases are to reuse script blocks in other CI jobs. Implementation in ruby is here: [lib/gitl"
     },
     {
-      "title": "🐛 Let the filer work on it does nothing on a stuck filed-for-help issue row",
-      "url": "https://github.com/hivecommons/hive/issues/25435",
-      "repo": "hivecommons/hive",
+      "title": "CON-7: Discover connectors, checkers and channels through entry points",
+      "url": "https://github.com/HelloTrillion/trillion/issues/200",
+      "repo": "HelloTrillion/trillion",
       "labels": [
-        "bug",
+        "enhancement",
         "help wanted",
-        "kind/bug",
-        "stage/010-actionable",
-        "v6"
+        "area:connectors",
+        "P0"
       ],
       "comments": 0,
-      "body_excerpt": "## Summary\n\nIn the activity monitor, the lead button **Let \\<filer\\> work on this** on a stuck filed-for-help **issue** row does nothing. The click answers \"Let the filer work on it: nothing to act on\" and sends no request, so the issue stays bound to its filer. The same action on a PR row held for "
+      "body_excerpt": "pyproject.toml declares trillion.connectors, trillion.checkers and trillion.channels with no entries, and only trillion.tools is discovered. Connectors (src/trillion/connectors/), watchers (src/trillion/attention/) and channels (src/trillion/channels/manager.py) are wired by hand. Give each a small "
     },
     {
-      "title": "🐛 Adopted PR stays at adopted-by-hive with nobody asked when a required check never reports",
-      "url": "https://github.com/hivecommons/hive/issues/25434",
-      "repo": "hivecommons/hive",
+      "title": "Chinese formatting crash on dedicated servers",
+      "url": "https://github.com/joshiejack/Harvest-Festival/issues/200",
+      "repo": "joshiejack/Harvest-Festival",
       "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/010-actionable",
-        "v6"
+        "to investigate",
+        "help wanted"
       ],
-      "comments": 0,
-      "body_excerpt": "## Summary\n\nA pull request the hive adopted (stage `074-adopted-by-hive`) is supposed to be handed to a person once it has sat on the same head for the stage's dwell with nothing moving. That hand-off never happens when the merge lane's reason is `required-check-missing:<check>`: the hive counts a r"
+      "comments": 9,
+      "body_excerpt": "when talking to blacksmith game crashed,version:Harvest-Festival-1.10.2-0.6.0-219,follow the log:\r\nTranslatableComponent{key='disconnect.genericReason', args=[Internal Exception: java.io.IOException: Error while read(...): Connection reset by peer], siblings=[], style=Style{hasParent=false, color=nu"
     },
     {
-      "title": "🐛 PRs the merge step can never merge sit at awaiting-merge-admission listed as \"Will merge on its own\"",
-      "url": "https://github.com/hivecommons/hive/issues/25433",
-      "repo": "hivecommons/hive",
+      "title": "Windows - RAM SEARCH:  The ability to edit an address value.",
+      "url": "https://github.com/TASEmulators/desmume/issues/200",
+      "repo": "TASEmulators/desmume",
       "labels": [
-        "bug",
+        "enhancement",
         "help wanted",
-        "kind/bug",
-        "stage/010-actionable",
-        "v6"
+        "winport"
       ],
-      "comments": 0,
-      "body_excerpt": "## Summary\n\nWhen the hive's merge step skips a pull request for a reason that no later pass can cure, the PR stays at `stage/080-awaiting-merge-admission` for ever. The Activity Monitor says \"Green and approved; waiting for the automerge lane to admit it\", the Overview card lists it under \"Will merg"
+      "comments": 2,
+      "body_excerpt": "The ram search (and ram watch too) would be complete if it has a poke feature by double clicking an address value in the ram search results to make a change to it on the fly. \r\n\r\nA feature like this would be useful when searching the games ASM or static addresses and would speed things up wile hacki"
     },
     {
-      "title": "Add a regression check for the Sonnenjoch demo button",
-      "url": "https://github.com/Diamonblack/SkiDownhillLegends/issues/3",
-      "repo": "Diamonblack/SkiDownhillLegends",
+      "title": "Apply Solution Upgrade",
+      "url": "https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200",
+      "repo": "WaelHamze/dyn365-ce-vsts-tasks",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 1,
+      "body_excerpt": "Hi,\r\n\r\nI was wondering if somebody could help. We are using these Power Devops tools. When we apply solution upgrade it is not deleting old web resources which are not part of our new version of solution.\r\n\r\n\r\n![Capture-CICD](https://user-images.githubusercontent.com/66673559/89392120-03634d00-d701-"
+    },
+    {
+      "title": "PHP postfix templates blank in settings",
+      "url": "https://github.com/xylo/intellij-postfix-templates/issues/200",
+      "repo": "xylo/intellij-postfix-templates",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 2,
+      "body_excerpt": "![image](https://user-images.githubusercontent.com/2361308/123330232-5855bf00-d570-11eb-804b-6ddb43aad962.png)\r\n\r\nI have tried to reinstall the plugin.\r\n\r\nAlso tried to remove `/Users/{me}/Library/Application Support/JetBrains/Toolbox/apps/PhpStorm/ch-0/211.7142.44/PhpStorm.app.plugins/intellij-post"
+    },
+    {
+      "title": "Add type information",
+      "url": "https://github.com/aesara-devs/aesara/issues/200",
+      "repo": "aesara-devs/aesara",
+      "labels": [
+        "documentation",
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 2,
+      "body_excerpt": "This project would probably be a lot easier to understand and navigate with type annotations."
+    },
+    {
+      "title": "[Console] refresh based on changes",
+      "url": "https://github.com/drogue-iot/drogue-cloud/issues/200",
+      "repo": "drogue-iot/drogue-cloud",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "component/console"
+      ],
+      "comments": 2,
+      "body_excerpt": "Currently in the console we refresh after executing a change. e.g. in the device registry, we remove/add/update a device, and then refresh.\r\n\r\nHowever, sometimes (like deletions) this takes a bit longer so one needs to manually refresh. Which also isn't always obvious how to achieve that.\r\n\r\nIt woul"
+    },
+    {
+      "title": "Insulin Resistance",
+      "url": "https://github.com/dwyl/health/issues/200",
+      "repo": "dwyl/health",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "priority-1",
+        "chore",
+        "T1h",
+        "research"
+      ],
+      "comments": 2,
+      "body_excerpt": "https://m.youtube.com/watch?v=NyFSkGMWP5Q\n\nWe need to focus on this. 🎯 "
+    },
+    {
+      "title": "Collect possible \"places\" where a loading indicator might be useful",
+      "url": "https://github.com/locator-kn/web/issues/200",
+      "repo": "locator-kn/web",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "uiux",
+        "discuss"
+      ],
+      "comments": 1,
+      "body_excerpt": "- Open dev tools and use network-throttling (eg. 3G or less)\n\nplease extend the following list:\n- [ ] welcome.latestLocations\n- [ ] insertTrip.locations\n- [ ] search.searchResults\n- [ ] locationDetail.content\n"
+    },
+    {
+      "title": "Add a CSS preprocessor to the build tooling",
+      "url": "https://github.com/jaegertracing/jaeger-ui/issues/200",
+      "repo": "jaegertracing/jaeger-ui",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 1,
+      "body_excerpt": "A preprocessor would reduce duplicate styles by allowing code reuse, mixins, etc.\r\n\r\n[PostCSS](http://postcss.org/) is a primary candidate.\r\n\r\n[This selection of plugins](https://jf.io/2015/10/26/a-selection-of-postcss-plugins#plugin-selection) is a good starting point, but it may need to be refresh"
+    },
+    {
+      "title": "Publish to Arch User Repository (AUR)",
+      "url": "https://github.com/Riff-Developers/riff/issues/200",
+      "repo": "Riff-Developers/riff",
       "labels": [
         "help wanted",
         "good first issue"
       ],
-      "comments": 0,
-      "body_excerpt": "Extend Launcher/Check.cs to select Sonnenjoch, verify Testfahrt is disabled, then return to Saslong with sunny weather and verify it becomes available again. Exercise the existing click handlers without launching Unreal. Run Launcher/Build.ps1 -Check and include the result."
+      "comments": 6,
+      "body_excerpt": "### Problem\nThe current version of Riff on the Arch User Repository (AUR) is outdated and unmaintained. This has caused us to receive multiple bug reports from Arch users using outdated versions of Riff. \n\n### Goal\nTo address this we want a way to automatically push updates to the AUR when a new bui"
     },
     {
-      "title": "Add a regression case for a docs-only commit near a CPU spike",
-      "url": "https://github.com/neerajiitb/sre-iitb/issues/1",
-      "repo": "neerajiitb/sre-iitb",
+      "title": "Actualizar - Pasos del tutorial Learn Angular",
+      "url": "https://github.com/angular-hispano/angular-docs-es/issues/200",
+      "repo": "angular-hispano/angular-docs-es",
       "labels": [
         "help wanted",
-        "invalid"
+        "docs-translation"
       ],
       "comments": 0,
-      "body_excerpt": "In `eval/results.md`, payment-cpu-v3 ranks a documentation change first. Can we reproduce this error when only the timing of that change varies?\n\n1. Add a synthetic variant under eval/fixtures/ and register it in eval/scenarios.jsonl. Keep the original fixture intact.\n2. Run `make setup` and `make e"
+      "body_excerpt": "El original cambió después de traducirse. Solo hay que aplicar el delta al español, no retraducir.\n\nCómo hacerlo: [actualizar una traducción](https://github.com/angular-hispano/angular-docs-es/blob/main/CONTRIBUTING.md#actualizar). El número entre paréntesis son las líneas de prosa que cambiaron.\n\n#"
     },
     {
-      "title": "✨ Show the last action's result on the activity monitor row for ten minutes",
-      "url": "https://github.com/hivecommons/hive/issues/25432",
-      "repo": "hivecommons/hive",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "comments": 1,
-      "body_excerpt": "Split out of #24141 (part P1-3) on 2026-12-19.\n\n## Summary\n\nAfter a maintainer acts on an Activity Monitor row (Approve, Merge PR, Let hive decide, Accept triage, Adopt, and so on), the result toast says what happened and what comes next, then closes after 15 seconds. The row itself keeps only the s"
-    },
-    {
-      "title": "🐛 Merge now as maintainer does not re-check CI or the head at click time",
-      "url": "https://github.com/hivecommons/hive/issues/25431",
-      "repo": "hivecommons/hive",
-      "labels": [
-        "bug",
-        "help wanted",
-        "kind/bug",
-        "stage/020-claimed",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "comments": 1,
-      "body_excerpt": "Split out of #24141 (part P1-4) on 2026-12-19.\n\n## Summary\n\n\"Merge PR…\" (merge now as maintainer) in the dashboard activity monitor does not look at CI when it is clicked. The server merges whatever head it reads at click time, and only GitHub branch protection can stop it. A new push, a re-run or a"
-    },
-    {
-      "title": "✨ Inbox: let the owner find and recover items and folders hidden from them",
-      "url": "https://github.com/hivecommons/hive/issues/25430",
-      "repo": "hivecommons/hive",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
-        "v6"
-      ],
-      "comments": 1,
-      "body_excerpt": "## Summary\n\nThe owner of a hive can make an Inbox item or folder private with an access list that leaves the owner out. The code allows this on purpose. Once that happens the entry disappears from the owner's own Inbox, and there is no way in the dashboard to find it again. The server already lets t"
-    },
-    {
-      "title": "[operations] the v0.9.28 gate re-armed a ninth time (7 bullets under [Unreleased], main 5a660838): the by-hand fold is pushed on ops/fold-pre-1737-release and must reach main before Sunday 05:00 UTC - the scheduled fold cannot deliver it (App-token mint fails #1740, its next run 06:43 UTC fires after the tag attempt)",
-      "url": "https://github.com/kubestellar/kubestellar-mcp/issues/1743",
-      "repo": "kubestellar/kubestellar-mcp",
+      "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
+      "url": "https://github.com/Philip44-0/mcrs/issues/200",
+      "repo": "Philip44-0/mcrs",
       "labels": [
         "help wanted",
-        "stage/040-covered-by-pr",
-        "hive/claimed-by-operations"
-      ],
-      "comments": 2,
-      "body_excerpt": "## CI Issue\n\nThe v0.9.28 changelog pre-flight gate is **armed on `main` right now**\n(seven entry bullets under `[Unreleased]`, `TAG=v0.9.28\nscripts/check-release-changelog.sh` exits 1 on current main\n`5a660838`), and the weekly stable that cuts through that gate fires\n**Sunday 2026-12-20 05:00 UTC**"
-    },
-    {
-      "title": "check.mjs on PRs fetches ~600 live URLs; add offline and changed-only modes",
-      "url": "https://github.com/TMHSDigital/GitHub-Profile-Elements/issues/30",
-      "repo": "TMHSDigital/GitHub-Profile-Elements",
-      "labels": [
-        "help wanted",
-        "severity: low",
-        "ci"
+        "feature",
+        "module"
       ],
       "comments": 0,
-      "body_excerpt": "## Summary\nOn pull requests, check.yml leaves out `--remote`, but check.mjs still fetches every third-party image URL (628 today). There is no way to check only local rules, or only the URLs a change added.\n\n## Where\n- `.github/workflows/check.yml:26-27`\n- `scripts/check.mjs:140-151, 179-180`\n\n## Im"
+      "body_excerpt": "Store the signed receipts in a log that cannot be changed and export it in the format the tax audit expects. Include the quarterly backup reminder.\n\nPart of the milestone *M11 - Fiscal Support*. Background and the full list: [docs/fiscal-requirements.md](https://github.com/Philip44-0/mcrs/blob/main/"
     },
     {
-      "title": "Add recall --format markdown for readable results",
-      "url": "https://github.com/Xylos-Labs/agent-memory-mini/issues/248",
-      "repo": "Xylos-Labs/agent-memory-mini",
+      "title": "Document approach to form submit buttons",
+      "url": "https://github.com/springernature/frontend-playbook/issues/200",
+      "repo": "springernature/frontend-playbook",
       "labels": [
-        "enhancement",
-        "good first issue",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "## What\n\nAdd `agent-memory recall \"query\" --format markdown` to print matches as Markdown headings with date, session, tags and text, like `summary --format markdown` and `export --format markdown`. Default output stays JSON; `--json` keeps single-line JSON.\n\n## Why\n\nRecall results are often pasted "
+      "body_excerpt": "There was recently a discussion on Slack wrt whether to use `<input type=\"submit\">` or `<button>` for form submit buttons. It was agreed in the end that we should use `<button>`.\r\n\r\nSee #frontend 26th Sept 1:54PM: https://springernature.slack.com/archives/C0GDUEGMS/p1506430489000133\r\n\r\nSomeone needs"
     },
     {
-      "title": "Weekly image check fails silently instead of opening an issue",
-      "url": "https://github.com/TMHSDigital/GitHub-Profile-Elements/issues/22",
-      "repo": "TMHSDigital/GitHub-Profile-Elements",
+      "title": "Upgrade knex to version 0.21.8",
+      "url": "https://github.com/splashinn/nog/issues/200",
+      "repo": "splashinn/nog",
       "labels": [
         "enhancement",
-        "help wanted",
-        "severity: medium"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nThe README promises that every image URL is checked weekly. When the scheduled run fails, the only signal is a red run in the Actions tab.\n\n## Where\n- `.github/workflows/check.yml:6-12, 24-27`\n- `scripts/check.mjs:186-191`\n- `README.md:5-6`\n\n## Impact\nA broken stats card or badge stays in"
-    },
-    {
-      "title": "Gallery filter misses common short names and can't be linked",
-      "url": "https://github.com/TMHSDigital/GitHub-Profile-Elements/issues/21",
-      "repo": "TMHSDigital/GitHub-Profile-Elements",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "severity: medium"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nBadge tiles are matched only on their display name (`data-alt`), so searches like `cpp`, `csharp`, `js`, `k8s` or `golang` find nothing. The query isn't kept in the URL.\n\n## Where\n- `site/app.js:227-236 (applyFilter)`\n- `scripts/site.mjs:85 (badge tile attributes)`\n- `src/catalog.mjs:20-2"
-    },
-    {
-      "title": "Header builder forgets typed values and ignores the assembler's name and handle",
-      "url": "https://github.com/TMHSDigital/GitHub-Profile-Elements/issues/20",
-      "repo": "TMHSDigital/GitHub-Profile-Elements",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "severity: medium"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nThe builder keeps its values only in memory. Reloading, or going to the assembler and back, loses every field. The name and handle already typed in the assembler aren't used.\n\n## Where\n- `site/app.js:305, 334-341 (values)`\n- `site/assemble.js:52, 77 (gpe-readme state)`\n\n## Impact\nPeople r"
-    },
-    {
-      "title": "Let badges made in the badge maker go into the assembled README",
-      "url": "https://github.com/TMHSDigital/GitHub-Profile-Elements/issues/19",
-      "repo": "TMHSDigital/GitHub-Profile-Elements",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "severity: medium"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nBoth pages point people at the badge maker for anything the catalog lacks, but a badge made there can't be added to the assembler's \"Your badges\" block.\n\n## Where\n- `site/assemble.js:117-129`\n- `src/assemble.mjs:57-58`\n- `site/app.js:433-472`\n\n## Impact\nPeople have to paste custom badges "
-    },
-    {
-      "title": "Add node --test unit tests for the SVG generators, assembler and rewriter",
-      "url": "https://github.com/TMHSDigital/GitHub-Profile-Elements/issues/13",
-      "repo": "TMHSDigital/GitHub-Profile-Elements",
-      "labels": [
-        "help wanted",
-        "severity: medium",
-        "testing"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nThe repository has no unit tests. The code that turns visitor input into SVG and README text (`src/svg.mjs`, `src/assemble.mjs`) runs in CI only with default input. `check.mjs`'s `wellFormed()` passes some broken SVG. Node's built-in test runner needs no dependencies.\n\n## Where\n- `src/svg"
-    },
-    {
-      "title": "A link to a gallery shelf or tile renders all 520 tiles at once",
-      "url": "https://github.com/TMHSDigital/GitHub-Profile-Elements/issues/9",
-      "repo": "TMHSDigital/GitHub-Profile-Elements",
-      "labels": [
-        "help wanted",
-        "performance",
-        "severity: medium"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nWhen the page loads with a hash that points inside a shelf, `app.js` calls `releaseAll()`. That builds every deferred row shelf, inflates every template preview and releases all tiles in one synchronous task, skipping the progressive loading the rest of the page relies on.\n\n## Where\n- `si"
-    },
-    {
-      "title": "Read Arabic and Russian section 5 headings, route labels, gate tables and mode lines in the decision brief",
-      "url": "https://github.com/shuxiachai/academic-commercialization-agent/issues/1134",
-      "repo": "shuxiachai/academic-commercialization-agent",
-      "labels": [
-        "bug",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "## Why\n\nSeen on the live site on 2026-12-19 (production `e2985cd`), on the first Arabic and Russian reports. The decision brief, on the page and in the PDF, reads neither report's section 5:\n- **Russian report, conclusion DEFER.** The plan in section 5 is a table headed \"| Этап | Необходимые доказат"
+      "body_excerpt": "Libraries.io has found that there is a newer version of knex that this project depends on.\n\nMore info: https://libraries.io/npm/knex/0.21.8"
     },
     {
-      "title": "Write an Arabic or Russian report's scope paragraph, mode words and \"not established\" in its own language",
-      "url": "https://github.com/shuxiachai/academic-commercialization-agent/issues/1132",
-      "repo": "shuxiachai/academic-commercialization-agent",
+      "title": "uniapp使用官网示例报错",
+      "url": "https://github.com/spritejs/spritejs/issues/200",
+      "repo": "spritejs/spritejs",
       "labels": [
-        "bug",
-        "help wanted"
+        "help wanted",
+        "compatibility"
       ],
-      "comments": 0,
-      "body_excerpt": "## Why\n\nSeen on the live site on 2026-12-19 (production `e2985cd`). An Arabic and a Russian report were run for the first time, and both show English that the code wrote:\n- **Arabic report, no decision context.** The scope paragraph is all English: \"**Scope of this assessment:** An orientation brief"
+      "comments": 1,
+      "body_excerpt": "新建了一个uniapp项目，试用官网示例时报错。以下是代码：\r\n```html\r\n\t<div class=\"content\">\r\n\r\n\t\t<div id=\"stage\"></div>\r\n\t</div>\r\n\r\n\r\n<script>\r\n\timport * as spritejs from 'spritejs'\r\n\texport default {\r\n\t\tdata() {\r\n\t\t\treturn {\r\n\t\t\t\ttitle: 'Hello'\r\n\t\t\t}\r\n\t\t},\r\n\t\tonLoad() {\r\n\r\n\t\t},\r\n\t\tonShow() {\r\n\r\n\t\t},\r\n\t\tmounted() {\r\n\t\t\tdebugge"
     },
     {
       "title": "Add a README for dvara-pii-detection",
@@ -2626,7 +2552,7 @@
       "labels": [
         "good first issue"
       ],
-      "comments": 1,
+      "comments": 2,
       "body_excerpt": "`dvara-pii-detection` is a library on its own: the pattern registry, the regex detector, the checksum validators and the PII settings. It has no README, so a reader has to open the code to learn what it finds.\n\n**What to do**\n- Add `dvara-pii-detection/README.md`, a short page that says:\n  - what it"
     },
     {
