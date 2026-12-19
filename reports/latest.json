@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T23:52:28+00:00",
-  "duration_sec": 76.3,
+  "generated_at": "2026-12-19T04:57:13+00:00",
+  "duration_sec": 65.9,
   "bounties": [
     {
       "number": "185",
@@ -56,7 +56,7 @@
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 964,
+        "stars": 965,
         "forks": 139,
         "open_issues": 23,
         "created_at": "2026-08-24T06:36:40Z",
@@ -261,9 +261,9 @@
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 547,
         "forks": 235,
-        "open_issues": 310,
+        "open_issues": 309,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-18T16:31:07Z",
+        "pushed_at": "2026-12-19T04:29:29Z",
         "archived": false,
         "watchers": 26,
         "size_kb": 142259,
@@ -1800,7 +1800,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=38/1 异常",
-          "9 天内有提交，项目活跃",
+          "10 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -2035,7 +2035,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=38/1 异常",
-          "9 天内有提交，项目活跃",
+          "10 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2349,14 +2349,14 @@
         "full_name": "flowese/UdioWrapper",
         "stars": 185,
         "forks": 95,
-        "open_issues": 49,
+        "open_issues": 48,
         "created_at": "2024-04-12T16:10:59Z",
         "pushed_at": "2024-07-22T17:47:47Z",
         "archived": false,
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2390,7 +2390,6 @@
         "help wanted",
         "kind/feature",
         "stage/040-covered-by-pr",
-        "hive/claimed-by-human",
         "v6"
       ],
       "comments": 1,
