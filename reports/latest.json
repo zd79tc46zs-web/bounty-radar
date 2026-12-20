@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:23:14+00:00",
+  "generated_at": "2026-12-20T19:58:13+00:00",
   "duration_sec": 72.4,
   "bounties": [
     {
@@ -28,10 +28,10 @@
         "bounty"
       ],
       "created_at": "2026-12-20T12:34:58Z",
-      "updated_at": "2026-12-20T12:46:26Z",
+      "updated_at": "2026-12-20T18:03:46Z",
       "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nbased off of the latest <#1286464904450146409> - change the clumsy tail quirk to cause items to spin visually (with no mechanical impact, i.e. liquids inside spinning), with maybe like an easily changeable 10% chance or something of moving an item so it's not purely cosmetic/entirely gone from its old state\n\n**Reason:**\n[BOUNTY] Reduce clumsy tail to cosmetic only with a low % chance to move an item per old functionality. Increase to CD also acceptable.\n\n**Results:**\n11x <:In_help:1056296636348899408>\n2x <:In_harm:10562966379091927",
       "analysis": {
-        "score": 63.0,
+        "score": 59.0,
         "amount": null,
         "rail": "paypal",
         "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
@@ -40,7 +40,7 @@
         "time_budget_min": null,
         "reasons": [
           "未标注金额",
-          "零评论，竞品少",
+          "仅 3 条评论",
           "近期有 25 个真人合并PR，仓库真实运作",
           "历史结清 46 笔赏金",
           "0 天内有提交，项目活跃",
@@ -57,7 +57,7 @@
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
-        "stars": 169,
+        "stars": 172,
         "forks": 28,
         "open_issues": 12,
         "created_at": "2026-09-09T15:56:29Z",
@@ -104,7 +104,7 @@
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 966,
+        "stars": 967,
         "forks": 140,
         "open_issues": 29,
         "created_at": "2026-08-24T06:36:40Z",
@@ -113,7 +113,7 @@
         "watchers": 8,
         "size_kb": 11640,
         "license": "Apache-2.0",
-        "closed_bounties": 4,
+        "closed_bounties": null,
         "merged_prs": null,
         "human_merged_prs": null,
         "external_merged_prs": null,
@@ -145,7 +145,7 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "0 天内有提交，项目活跃",
+          "1 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
@@ -1894,7 +1894,7 @@
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -2204,10 +2204,10 @@
         "forks": 44,
         "open_issues": 10,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-17T11:10:27Z",
+        "pushed_at": "2026-12-20T15:07:36Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2591,
+        "size_kb": 2594,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2235,10 +2235,10 @@
         "forks": 44,
         "open_issues": 10,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-17T11:10:27Z",
+        "pushed_at": "2026-12-20T15:07:36Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2591,
+        "size_kb": 2594,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2293,10 +2293,10 @@
         "forks": 44,
         "open_issues": 10,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-17T11:10:27Z",
+        "pushed_at": "2026-12-20T15:07:36Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2591,
+        "size_kb": 2594,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2319,8 +2319,8 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 76,
-        "open_issues": 59,
+        "forks": 77,
+        "open_issues": 60,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
         "archived": false,
@@ -2614,6 +2614,18 @@
       "body_excerpt": "## Summary\nFour smaller duplications, each with a safe, step-by-step plan. They share a theme: the same rule or UI written in two or more places that must be kept in step by hand.\n\n## Where\n- `shared/share-panel.ts:23-133` vs `games/crates/custom-panel.ts:31-164` (plus their CSS)\n- `shared/settings."
     },
     {
+      "title": "Add MPL to punkpeye/awesome-mcp-devtools",
+      "url": "https://github.com/tokenshore/mpl/issues/28",
+      "repo": "tokenshore/mpl",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "listing"
+      ],
+      "comments": 0,
+      "body_excerpt": "[awesome-mcp-devtools](https://github.com/punkpeye/awesome-mcp-devtools) lists developer tools for the Model Context Protocol, with a **Proxies and Gateways** subsection. MPL is a proxy for MCP traffic that adds schema contracts, quality scores and an audit log.\n\n## The list\n\n- **List:** [punkpeye/a"
+    },
+    {
       "title": "Add a README for dvara-pii-detection",
       "url": "https://github.com/dvarahq/dvara-ai-gateway/issues/500",
       "repo": "dvarahq/dvara-ai-gateway",
@@ -2724,19 +2736,6 @@
       ],
       "comments": 0,
       "body_excerpt": "**Root:** `testdir:typeparam/issue47272.go` (runner `testdir`, failing mode(s): interpreted)\n**Group:** `G2-interpreter-speed` — see [go-corpus-state-2026-09-24](https://github.com/bashsharp/bashsharp/blob/main/docs/go-corpus-state-2026-09-24.md). **Newly failing since 2026-09-17.**\n**First line of "
-    },
-    {
-      "title": "leads: UI follow-ups from the #476 review",
-      "url": "https://github.com/dentalpin/dentalpin/issues/500",
-      "repo": "dentalpin/dentalpin",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue",
-        "frontend"
-      ],
-      "comments": 7,
-      "body_excerpt": "Small items found while reviewing #476 (merged). None blocks use; all in `backend/app/modules/leads/frontend/`.\n\n- [ ] **Key rotation has no confirmation.** `LeadsIntakeSettingsPage.vue` rotates on one click; the module CLAUDE.md itself says rotating breaks the clinic website with no undo (that is w"
     }
   ]
 }
