@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-19T22:57:48+00:00
-- 扫描耗时：73.4 秒
+- 生成时间：2026-12-20T04:47:07+00:00
+- 扫描耗时：75.2 秒
 - GitHub 赏金候选：**5** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -204,8 +204,6 @@
   - https://github.com/DUCKJAIII/hk-rules-mcp/issues/200
 - Clipped bright stars get near-random brightness ranks, so the solver never sees  — `Adrit-3001/AstroIdentify` (0 评论)
   - https://github.com/Adrit-3001/AstroIdentify/issues/9
-- Black-clipped (zero-noise) images turn 1-count speckle into thousands of fake st — `Adrit-3001/AstroIdentify` (1 评论)
-  - https://github.com/Adrit-3001/AstroIdentify/issues/6
 - Research: lowest-memory-footprint agent harness (Rust pi alternative?) — `tuna-os/hive` (3 评论)
   - https://github.com/tuna-os/hive/issues/379
 - [UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat — `hasan2733/panic-support-website` (0 评论)
@@ -222,6 +220,8 @@
   - https://github.com/PatrickEleeve/Syngrad/issues/200
 - test(java): add edge-case self-tests to data-structures/disjoint-set/Template.ja — `Dash10107/dsa-cheatsheet` (0 评论)
   - https://github.com/Dash10107/dsa-cheatsheet/issues/200
+- Implement Split PDF By Bookmarks — `nishanth-kj/Web-Utils` (0 评论)
+  - https://github.com/nishanth-kj/Web-Utils/issues/200
 
 ---
 

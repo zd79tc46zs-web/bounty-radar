@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T22:57:48+00:00",
-  "duration_sec": 73.4,
+  "generated_at": "2026-12-20T04:47:07+00:00",
+  "duration_sec": 75.2,
   "bounties": [
     {
       "number": "185",
@@ -58,7 +58,7 @@
         "full_name": "XHToken/Spark-X2.6",
         "stars": 966,
         "forks": 139,
-        "open_issues": 24,
+        "open_issues": 26,
         "created_at": "2026-08-24T06:36:40Z",
         "pushed_at": "2026-12-19T14:53:19Z",
         "archived": false,
@@ -1752,7 +1752,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -1987,7 +1987,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2153,8 +2153,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 44,
-        "open_issues": 10,
+        "forks": 45,
+        "open_issues": 11,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-17T11:10:27Z",
         "archived": false,
@@ -2184,8 +2184,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 44,
-        "open_issues": 10,
+        "forks": 45,
+        "open_issues": 11,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-17T11:10:27Z",
         "archived": false,
@@ -2242,8 +2242,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 44,
-        "open_issues": 10,
+        "forks": 45,
+        "open_issues": 11,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-17T11:10:27Z",
         "archived": false,
@@ -2354,17 +2354,6 @@
       ],
       "comments": 0,
       "body_excerpt": "## Goal\nWhen many bright stars are clipped (saturated), send the solver the stars that are *really* brightest. Add a solver attempt that ranks saturated stars by the size of their clipped core instead of by measured flux.\n\n## Why\nBlind plate solving works by matching the brightest stars in the image"
-    },
-    {
-      "title": "Black-clipped (zero-noise) images turn 1-count speckle into thousands of fake stars",
-      "url": "https://github.com/Adrit-3001/AstroIdentify/issues/6",
-      "repo": "Adrit-3001/AstroIdentify",
-      "labels": [
-        "bug",
-        "help wanted"
-      ],
-      "comments": 1,
-      "body_excerpt": "## Goal\nWhen an image's background has been clipped to pure black (no measurable noise), detection must not turn single-count pixel speckle into thousands of \"stars\". Detect this condition, report it, and use a detection floor that a 1-count bump cannot pass.\n\n## Why\nA real 1280×960 8-bit RGB image "
     },
     {
       "title": "Research: lowest-memory-footprint agent harness (Rust pi alternative?)",
@@ -2565,6 +2554,29 @@
       "body_excerpt": "**Ohm's Law Calculator**, planned in [docs/tools.md](../blob/main/docs/tools.md).\n\n| | |\n|---|---|\n| Tool id | `ohms-law` (proposed; once built it becomes the URL `/en/ohms-law/` and never changes) |\n| Category | Utilities |\n| Approach · library (license) | own |\n| Difficulty | S: about a day or les"
     },
     {
+      "title": "Smaller duplication: Crates panel, key-binding lists, per-mode bests, daily randomness",
+      "url": "https://github.com/TMHSDigital/GH-Arcade/issues/200",
+      "repo": "TMHSDigital/GH-Arcade",
+      "labels": [
+        "help wanted",
+        "tech-debt",
+        "severity: low"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Summary\nFour smaller duplications, each with a safe, step-by-step plan. They share a theme: the same rule or UI written in two or more places that must be kept in step by hand.\n\n## Where\n- `shared/share-panel.ts:23-133` vs `games/crates/custom-panel.ts:31-164` (plus their CSS)\n- `shared/settings."
+    },
+    {
+      "title": "docker-bake.hcl: the cli target's cache references read {$SWOOLE}",
+      "url": "https://github.com/symfony-swoole/swoole-bundle/issues/500",
+      "repo": "symfony-swoole/swoole-bundle",
+      "labels": [
+        "bug",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "In `docker-bake.hcl`, the `cli` target's `cache-from` and `cache-to` (lines 14 and 15) write `{$SWOOLE}`. Every other target writes `${SWOOLE}`, which HCL interpolates; `{$SWOOLE}` is passed on literally, so the cache reference is invalid. CI never bakes the `cli` target, so it was never noticed.\n\n*"
+    },
+    {
       "title": "Add a README for dvara-pii-detection",
       "url": "https://github.com/dvarahq/dvara-ai-gateway/issues/500",
       "repo": "dvarahq/dvara-ai-gateway",
@@ -2675,18 +2687,6 @@
       ],
       "comments": 0,
       "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
-    },
-    {
-      "title": "corpus-repair: testdir:typeparam/issue47272.go — command exceeded time limit",
-      "url": "https://github.com/bashsharp/bashsharp-tests/issues/500",
-      "repo": "bashsharp/bashsharp-tests",
-      "labels": [
-        "good first issue",
-        "corpus-repair",
-        "group:G2-interpreter-speed"
-      ],
-      "comments": 0,
-      "body_excerpt": "**Root:** `testdir:typeparam/issue47272.go` (runner `testdir`, failing mode(s): interpreted)\n**Group:** `G2-interpreter-speed` — see [go-corpus-state-2026-09-24](https://github.com/bashsharp/bashsharp/blob/main/docs/go-corpus-state-2026-09-24.md). **Newly failing since 2026-09-17.**\n**First line of "
     }
   ]
 }
