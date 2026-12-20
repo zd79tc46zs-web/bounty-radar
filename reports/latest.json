@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-20T04:47:07+00:00",
-  "duration_sec": 75.2,
+  "generated_at": "2026-12-20T14:23:14+00:00",
+  "duration_sec": 72.4,
   "bounties": [
+    {
+      "number": "1480",
+      "title": "[BOUNTY] Suggestion #1390",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
+      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "repo_info": {
+        "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
+        "stars": 65,
+        "forks": 421,
+        "open_issues": 147,
+        "created_at": "2024-06-03T00:09:18Z",
+        "pushed_at": "2026-12-20T11:09:42Z",
+        "archived": false,
+        "watchers": 4,
+        "size_kb": 3741607,
+        "license": "AGPL-3.0",
+        "closed_bounties": 46,
+        "merged_prs": 25,
+        "human_merged_prs": 25,
+        "external_merged_prs": 25,
+        "contributors": 100
+      },
+      "labels": [
+        "bounty"
+      ],
+      "created_at": "2026-12-20T12:34:58Z",
+      "updated_at": "2026-12-20T12:46:26Z",
+      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nbased off of the latest <#1286464904450146409> - change the clumsy tail quirk to cause items to spin visually (with no mechanical impact, i.e. liquids inside spinning), with maybe like an easily changeable 10% chance or something of moving an item so it's not purely cosmetic/entirely gone from its old state\n\n**Reason:**\n[BOUNTY] Reduce clumsy tail to cosmetic only with a low % chance to move an item per old functionality. Increase to CD also acceptable.\n\n**Results:**\n11x <:In_help:1056296636348899408>\n2x <:In_harm:10562966379091927",
+      "analysis": {
+        "score": 63.0,
+        "amount": null,
+        "rail": "paypal",
+        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
+        "cn_payout_possible": true,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "零评论，竞品少",
+          "近期有 25 个真人合并PR，仓库真实运作",
+          "历史结清 46 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
     {
       "number": "185",
       "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
@@ -18,7 +66,7 @@
         "watchers": 0,
         "size_kb": 74316,
         "license": "GPL-3.0",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 96,
         "human_merged_prs": 90,
         "external_merged_prs": 3,
@@ -43,7 +91,7 @@
           "未标注金额",
           "零评论，竞品少",
           "近期有 90 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "1 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -57,8 +105,8 @@
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
         "stars": 966,
-        "forks": 139,
-        "open_issues": 26,
+        "forks": 140,
+        "open_issues": 29,
         "created_at": "2026-08-24T06:36:40Z",
         "pushed_at": "2026-12-19T14:53:19Z",
         "archived": false,
@@ -147,7 +195,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -196,7 +244,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -245,7 +293,7 @@
           "金额 $400",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -294,7 +342,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -341,7 +389,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -388,7 +436,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -435,7 +483,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -482,7 +530,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -529,7 +577,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -576,7 +624,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -623,7 +671,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -670,7 +718,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -717,7 +765,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -764,7 +812,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -811,7 +859,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -858,7 +906,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -905,7 +953,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -952,7 +1000,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -999,7 +1047,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1046,7 +1094,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1093,7 +1141,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1140,7 +1188,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1187,7 +1235,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1234,7 +1282,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1281,7 +1329,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1328,7 +1376,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1375,7 +1423,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1422,7 +1470,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1469,7 +1517,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1516,7 +1564,7 @@
           "金额 $300",
           "11 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1563,7 +1611,7 @@
           "金额 $300",
           "9 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1610,7 +1658,7 @@
           "金额 $300",
           "7 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1657,7 +1705,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1704,7 +1752,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1798,7 +1846,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1893,7 +1941,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -1940,7 +1988,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "7 天内有提交，项目活跃",
+          "8 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2034,7 +2082,7 @@
           "金额 $75",
           "57 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "6 天内有提交，项目活跃",
+          "7 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2081,7 +2129,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 275 天无提交，项目停滞",
+          "已 276 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2153,8 +2201,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 45,
-        "open_issues": 11,
+        "forks": 44,
+        "open_issues": 10,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-17T11:10:27Z",
         "archived": false,
@@ -2184,8 +2232,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 45,
-        "open_issues": 11,
+        "forks": 44,
+        "open_issues": 10,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-17T11:10:27Z",
         "archived": false,
@@ -2242,8 +2290,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 45,
-        "open_issues": 11,
+        "forks": 44,
+        "open_issues": 10,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-17T11:10:27Z",
         "archived": false,
@@ -2271,8 +2319,8 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 75,
-        "open_issues": 58,
+        "forks": 76,
+        "open_issues": 59,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
         "archived": false,
@@ -2319,6 +2367,18 @@
   ],
   "signals": [
     {
+      "title": "Add regulog to vonzosten/awesome-LangGraph",
+      "url": "https://github.com/esploro-group/regulog/issues/86",
+      "repo": "esploro-group/regulog",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "listing"
+      ],
+      "comments": 0,
+      "body_excerpt": "\n[awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) is a community list for the LangChain and LangGraph ecosystem. regulog has a tested LangGraph adapter, so listing it under **Security & Governance** helps LangGraph users who need compliance checks find it. This issue asks you to p"
+    },
+    {
       "title": "Docs: bring the migrate table and the self-hosted MCP row to the German, Spanish, French, Japanese and Korean READMEs",
       "url": "https://github.com/mirabase/mirabase/issues/200",
       "repo": "mirabase/mirabase",
@@ -2354,18 +2414,6 @@
       ],
       "comments": 0,
       "body_excerpt": "## Goal\nWhen many bright stars are clipped (saturated), send the solver the stars that are *really* brightest. Add a solver attempt that ranks saturated stars by the size of their clipped core instead of by measured flux.\n\n## Why\nBlind plate solving works by matching the brightest stars in the image"
-    },
-    {
-      "title": "Research: lowest-memory-footprint agent harness (Rust pi alternative?)",
-      "url": "https://github.com/tuna-os/hive/issues/379",
-      "repo": "tuna-os/hive",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "stage/045-needs-decision"
-      ],
-      "comments": 3,
-      "body_excerpt": "## Question\nWhat is the lowest-memory-footprint agent harness we can run many of concurrently? Is there a Rust (or Go) implementation of pi / pi-like harness, or another harness with much lower per-session overhead?\n\n## Context\nhive-lite spawns many pi sessions (67 observed 2026-12-18 on one host, e"
     },
     {
       "title": "[UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat",
@@ -2566,17 +2614,6 @@
       "body_excerpt": "## Summary\nFour smaller duplications, each with a safe, step-by-step plan. They share a theme: the same rule or UI written in two or more places that must be kept in step by hand.\n\n## Where\n- `shared/share-panel.ts:23-133` vs `games/crates/custom-panel.ts:31-164` (plus their CSS)\n- `shared/settings."
     },
     {
-      "title": "docker-bake.hcl: the cli target's cache references read {$SWOOLE}",
-      "url": "https://github.com/symfony-swoole/swoole-bundle/issues/500",
-      "repo": "symfony-swoole/swoole-bundle",
-      "labels": [
-        "bug",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "In `docker-bake.hcl`, the `cli` target's `cache-from` and `cache-to` (lines 14 and 15) write `{$SWOOLE}`. Every other target writes `${SWOOLE}`, which HCL interpolates; `{$SWOOLE}` is passed on literally, so the cache reference is invalid. CI never bakes the `cli` target, so it was never noticed.\n\n*"
-    },
-    {
       "title": "Add a README for dvara-pii-detection",
       "url": "https://github.com/dvarahq/dvara-ai-gateway/issues/500",
       "repo": "dvarahq/dvara-ai-gateway",
@@ -2585,18 +2622,6 @@
       ],
       "comments": 2,
       "body_excerpt": "`dvara-pii-detection` is a library on its own: the pattern registry, the regex detector, the checksum validators and the PII settings. It has no README, so a reader has to open the code to learn what it finds.\n\n**What to do**\n- Add `dvara-pii-detection/README.md`, a short page that says:\n  - what it"
-    },
-    {
-      "title": "No `aria-current=\"page\"` on the active navbar link",
-      "url": "https://github.com/StellarTickets/frontend/issues/500",
-      "repo": "StellarTickets/frontend",
-      "labels": [
-        "good first issue",
-        "low",
-        "accessibility"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Problem\n\nIn `src/components/navbar.tsx`, the active page link is visually styled differently but has no `aria-current=\"page\"` attribute. Screen reader users can't identify which page they're on from the navigation.\n\n## Affected Code\n\n`src/components/navbar.tsx` — the link rendering logic that use"
     },
     {
       "title": "[Frontend DX] Contributor UI architecture guide: Storybook / doc example",
@@ -2687,6 +2712,31 @@
       ],
       "comments": 0,
       "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
+    },
+    {
+      "title": "corpus-repair: testdir:typeparam/issue47272.go — command exceeded time limit",
+      "url": "https://github.com/bashsharp/bashsharp-tests/issues/500",
+      "repo": "bashsharp/bashsharp-tests",
+      "labels": [
+        "good first issue",
+        "corpus-repair",
+        "group:G2-interpreter-speed"
+      ],
+      "comments": 0,
+      "body_excerpt": "**Root:** `testdir:typeparam/issue47272.go` (runner `testdir`, failing mode(s): interpreted)\n**Group:** `G2-interpreter-speed` — see [go-corpus-state-2026-09-24](https://github.com/bashsharp/bashsharp/blob/main/docs/go-corpus-state-2026-09-24.md). **Newly failing since 2026-09-17.**\n**First line of "
+    },
+    {
+      "title": "leads: UI follow-ups from the #476 review",
+      "url": "https://github.com/dentalpin/dentalpin/issues/500",
+      "repo": "dentalpin/dentalpin",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue",
+        "frontend"
+      ],
+      "comments": 7,
+      "body_excerpt": "Small items found while reviewing #476 (merged). None blocks use; all in `backend/app/modules/leads/frontend/`.\n\n- [ ] **Key rotation has no confirmation.** `LeadsIntakeSettingsPage.vue` rotates on one click; the module CLAUDE.md itself says rotating breaks the clinic website with no undo (that is w"
     }
   ]
 }
