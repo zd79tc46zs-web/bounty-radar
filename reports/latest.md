@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-20T19:58:13+00:00
-- 扫描耗时：72.4 秒
+- 生成时间：2026-12-20T23:24:14+00:00
+- 扫描耗时：64.6 秒
 - GitHub 赏金候选：**6** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -206,6 +206,8 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
+- Add fast-langgraph to von-development/awesome-LangGraph (Packages) — `neul-labs/fast-langgraph` (0 评论)
+  - https://github.com/neul-labs/fast-langgraph/issues/52
 - Add regulog to vonzosten/awesome-LangGraph — `esploro-group/regulog` (0 评论)
   - https://github.com/esploro-group/regulog/issues/86
 - Docs: bring the migrate table and the self-hosted MCP row to the German, Spanish — `mirabase/mirabase` (0 评论)
@@ -228,8 +230,6 @@
   - https://github.com/PatrickEleeve/Syngrad/issues/200
 - test(java): add edge-case self-tests to data-structures/disjoint-set/Template.ja — `Dash10107/dsa-cheatsheet` (0 评论)
   - https://github.com/Dash10107/dsa-cheatsheet/issues/200
-- Implement Split PDF By Bookmarks — `nishanth-kj/Web-Utils` (0 评论)
-  - https://github.com/nishanth-kj/Web-Utils/issues/200
 
 ---
 

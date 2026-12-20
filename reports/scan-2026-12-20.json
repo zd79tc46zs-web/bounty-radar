@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T19:58:13+00:00",
-  "duration_sec": 72.4,
+  "generated_at": "2026-12-20T23:24:14+00:00",
+  "duration_sec": 64.6,
   "bounties": [
     {
       "number": "1480",
@@ -105,7 +105,7 @@
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
         "stars": 967,
-        "forks": 140,
+        "forks": 139,
         "open_issues": 29,
         "created_at": "2026-08-24T06:36:40Z",
         "pushed_at": "2026-12-19T14:53:19Z",
@@ -2177,7 +2177,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 314 天无提交，项目停滞",
+          "已 315 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2366,6 +2366,18 @@
     }
   ],
   "signals": [
+    {
+      "title": "Add fast-langgraph to von-development/awesome-LangGraph (Packages)",
+      "url": "https://github.com/neul-labs/fast-langgraph/issues/52",
+      "repo": "neul-labs/fast-langgraph",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "listing"
+      ],
+      "comments": 0,
+      "body_excerpt": "[awesome-LangGraph](https://github.com/von-development/awesome-LangGraph) is the main community list for the LangGraph and LangChain ecosystem. Its **Packages** table lists installable libraries that extend LangGraph, which is what fast-langgraph is.\n\n## The list\n\n- **List:** [von-development/awesom"
+    },
     {
       "title": "Add regulog to vonzosten/awesome-LangGraph",
       "url": "https://github.com/esploro-group/regulog/issues/86",
@@ -2600,18 +2612,6 @@
       ],
       "comments": 0,
       "body_excerpt": "**Ohm's Law Calculator**, planned in [docs/tools.md](../blob/main/docs/tools.md).\n\n| | |\n|---|---|\n| Tool id | `ohms-law` (proposed; once built it becomes the URL `/en/ohms-law/` and never changes) |\n| Category | Utilities |\n| Approach · library (license) | own |\n| Difficulty | S: about a day or les"
-    },
-    {
-      "title": "Smaller duplication: Crates panel, key-binding lists, per-mode bests, daily randomness",
-      "url": "https://github.com/TMHSDigital/GH-Arcade/issues/200",
-      "repo": "TMHSDigital/GH-Arcade",
-      "labels": [
-        "help wanted",
-        "tech-debt",
-        "severity: low"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nFour smaller duplications, each with a safe, step-by-step plan. They share a theme: the same rule or UI written in two or more places that must be kept in step by hand.\n\n## Where\n- `shared/share-panel.ts:23-133` vs `games/crates/custom-panel.ts:31-164` (plus their CSS)\n- `shared/settings."
     },
     {
       "title": "Add MPL to punkpeye/awesome-mcp-devtools",
