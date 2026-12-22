@@ -1,54 +1,7 @@
 {
-  "generated_at": "2026-12-22T02:04:32+00:00",
-  "duration_sec": 76.2,
+  "generated_at": "2026-12-22T11:23:21+00:00",
+  "duration_sec": 69.8,
   "bounties": [
-    {
-      "number": "185",
-      "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
-      "repo": "Chang-Yo/Dela",
-      "repo_info": {
-        "full_name": "Chang-Yo/Dela",
-        "stars": 174,
-        "forks": 28,
-        "open_issues": 16,
-        "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-21T17:57:49Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 78206,
-        "license": "GPL-3.0",
-        "closed_bounties": 0,
-        "merged_prs": 96,
-        "human_merged_prs": 90,
-        "external_merged_prs": 3,
-        "contributors": 17
-      },
-      "labels": [
-        "enhancement",
-        "reward"
-      ],
-      "created_at": "2026-11-02T10:36:30Z",
-      "updated_at": "2026-12-18T10:01:00Z",
-      "body_excerpt": "## 背景\n\n由于交大的院系和网络信息发布平台众多，并且尚不明确是否遵循相同的模板，如何让每个学生能够自由订阅并接收到自己官网的消息，是一个亟待解决的问题。\n\n## 要求\n\n需要建立一个框架，允许用户自己选择订阅那些消息源，比如教务处，自己的学院，创新创业官网等等。\n\n禁止将所有的院校公告发布网页直接硬编码穷举，每一个都做定制化适配。\n\n考虑到后续学校可能有新学院的成立，这套框架应该能够尽可能兼容用户自己输入的URL。\n\n附件，下载验证码等问题不在此不详述。\n\n## PR\n\n如果您有解决此issue的方法，欢迎发起PR。请在PR中描述清楚：\n- 该框架的原理\n- 使用的测试\n- 解析成功率 等等\n\n务必附上截图实例。\n\n可以在PR中直接 @ 作者，我们会尽快处理。\n\n## 其他\n\n如果PR能够解决此issue，我们会诚挚邀请你加入Dela的初始团队，并且你会在Dela后续的维护中承担更大的责任，并获得更大的决定权，并为您提供一些资金资助。\n\n我们也会考虑帮助您将此方案转化可以推荐给学校导师的成果。\n\n此issue向所有人公开，我们会根据PR顺序来审阅。",
-      "analysis": {
-        "score": 52.0,
-        "amount": null,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "零评论，竞品少",
-          "近期有 90 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
     {
       "number": "39",
       "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
@@ -56,9 +9,9 @@
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 967,
+        "stars": 969,
         "forks": 139,
-        "open_issues": 30,
+        "open_issues": 32,
         "created_at": "2026-08-24T06:36:40Z",
         "pushed_at": "2026-12-19T14:53:19Z",
         "archived": false,
@@ -249,6 +202,53 @@
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "185",
+      "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
+      "repo": "Chang-Yo/Dela",
+      "repo_info": {
+        "full_name": "Chang-Yo/Dela",
+        "stars": 174,
+        "forks": 28,
+        "open_issues": 16,
+        "created_at": "2026-09-09T15:56:29Z",
+        "pushed_at": "2026-12-22T07:01:20Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 79033,
+        "license": "GPL-3.0",
+        "closed_bounties": 0,
+        "merged_prs": 96,
+        "human_merged_prs": 90,
+        "external_merged_prs": 3,
+        "contributors": 17
+      },
+      "labels": [
+        "enhancement",
+        "reward"
+      ],
+      "created_at": "2026-11-02T10:36:30Z",
+      "updated_at": "2026-12-22T06:00:30Z",
+      "body_excerpt": "## 背景\n\n由于交大的院系和网络信息发布平台众多，并且尚不明确是否遵循相同的模板，如何让每个学生能够自由订阅并接收到自己官网的消息，是一个亟待解决的问题。\n\n## 要求\n\n需要建立一个框架，允许用户自己选择订阅那些消息源，比如教务处，自己的学院，创新创业官网等等。\n\n禁止将所有的院校公告发布网页直接硬编码穷举，每一个都做定制化适配。\n\n考虑到后续学校可能有新学院的成立，这套框架应该能够尽可能兼容用户自己输入的URL。\n\n附件，下载验证码等问题不在此不详述。\n\n## PR\n\n如果您有解决此issue的方法，欢迎发起PR。请在PR中描述清楚：\n- 该框架的原理\n- 使用的测试\n- 解析成功率 等等\n\n务必附上截图实例。\n\n可以在PR中直接 @ 作者，我们会尽快处理。\n\n## 其他\n\n如果PR能够解决此issue，我们会诚挚邀请你加入Dela的初始团队，并且你会在Dela后续的维护中承担更大的责任，并获得更大的决定权，并为您提供一些资金资助。\n\n我们也会考虑帮助您将此方案转化可以推荐给学校导师的成果。\n\n此issue向所有人公开，我们会根据PR顺序来审阅。",
+      "analysis": {
+        "score": 48.0,
+        "amount": null,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "仅 1 条评论",
+          "近期有 90 个真人合并PR，仓库真实运作",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "⏱ 无工时标注，需人工判断是否可自动化"
         ]
       }
     }
@@ -1752,7 +1752,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -1940,7 +1940,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "9 天内有提交，项目活跃",
+          "10 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -1987,7 +1987,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2081,7 +2081,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 277 天无提交，项目停滞",
+          "已 278 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2153,8 +2153,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 47,
-        "open_issues": 15,
+        "forks": 49,
+        "open_issues": 17,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-21T16:45:53Z",
         "archived": false,
@@ -2184,8 +2184,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 47,
-        "open_issues": 15,
+        "forks": 49,
+        "open_issues": 17,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-21T16:45:53Z",
         "archived": false,
@@ -2242,8 +2242,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 47,
-        "open_issues": 15,
+        "forks": 49,
+        "open_issues": 17,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-21T16:45:53Z",
         "archived": false,
@@ -2279,7 +2279,7 @@
         "watchers": 0,
         "size_kb": 2924,
         "license": "Apache-2.0",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2300,15 +2300,15 @@
       "repo_info": {
         "full_name": "flowese/UdioWrapper",
         "stars": 185,
-        "forks": 95,
-        "open_issues": 48,
+        "forks": 94,
+        "open_issues": 46,
         "created_at": "2024-04-12T16:10:59Z",
         "pushed_at": "2024-07-22T17:47:47Z",
         "archived": false,
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2329,6 +2329,17 @@
       ],
       "comments": 0,
       "body_excerpt": "Brief: [https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md](https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md)\n\nTrack: I — Integration surfaces (each item independent) · Size: Full · Roadmap §5 ite"
+    },
+    {
+      "title": "svg: apply six-component matrix transforms to painted geometry",
+      "url": "https://github.com/lucid-softworks/browser/issues/200",
+      "repo": "lucid-softworks/browser",
+      "labels": [
+        "bug",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "The first SVG matrix fixture uses matrix(2 0 0 1 0 0), which should double the rectangle width. Trace the six components from presentation attribute parsing through transform composition and painting.\n\n## WPT evidence\n\nOn Linux at [4e02c61](https://github.com/lucid-softworks/browser/commit/4e02c613a"
     },
     {
       "title": "Multiaxial cycle counting, phase 2: Modified Wang-Brown counting of general load paths",
@@ -2390,17 +2401,6 @@
       ],
       "comments": 0,
       "body_excerpt": "<!-- hk-rules-backlog: immd_specified_scheme_fees_2025:python -->\n## Voluntary Unpaid MIT Open-Source Contribution\n\nContributions to `hk-rules-mcp` compile on pure Python (zero floats, exact integer cents and basis points) and optional pure Lean 4.36.0 (zero Mathlib, zero Float, zero sorry, admit, a"
-    },
-    {
-      "title": "Clipped bright stars get near-random brightness ranks, so the solver never sees them: add a saturated-core-area attempt",
-      "url": "https://github.com/Adrit-3001/AstroIdentify/issues/9",
-      "repo": "Adrit-3001/AstroIdentify",
-      "labels": [
-        "bug",
-        "help wanted"
-      ],
-      "comments": 1,
-      "body_excerpt": "## Goal\nWhen many bright stars are clipped (saturated), send the solver the stars that are *really* brightest. Add a solver attempt that ranks saturated stars by the size of their clipped core instead of by measured flux.\n\n## Why\nBlind plate solving works by matching the brightest stars in the image"
     },
     {
       "title": "[UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat",
@@ -2542,7 +2542,7 @@
         "help wanted",
         "stage/005-excluded"
       ],
-      "comments": 63,
+      "comments": 67,
       "body_excerpt": "This issue collects advisory findings from Hive agents.\n\nAt lower ACMM levels, some agents work in advisory mode — they analyze code and post findings here but do not create issues or PRs. At higher levels, designated agents (e.g. quality) can open issues and PRs directly, while other agents remain "
     },
     {
@@ -2557,6 +2557,20 @@
       ],
       "comments": 9,
       "body_excerpt": "### Problem\n\nThe sections of `docs/research/existing-tools.md` on the free and open tools (PEAT, EA IRIS, Apple VideoFlashingReduction, FFmpeg's photosensitivity filter, Luma, the small open-source projects and the Trace Center project) were written on 2026-11-13, mostly from reading code and web pa"
+    },
+    {
+      "title": "[telemetry] Scorecard's weekly scheduled run fails with no tracking issue — a persistently red run passes the schedule-freshness gate forever",
+      "url": "https://github.com/hivecommons/hivecommons.github.io/issues/500",
+      "repo": "hivecommons/hivecommons.github.io",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "agent/telemetry",
+        "agent/unknown",
+        "observability"
+      ],
+      "comments": 1,
+      "body_excerpt": "## Finding\n`.github/workflows/scorecard.yml` runs weekly on `schedule:` (cron `23 5 * * 1`). When a scheduled run fails — a Scorecard action incompatibility, the SARIF upload to code scanning failing, an upstream API change — the only notification GitHub sends is an email to whoever last edited the "
     },
     {
       "title": "Add a CITATION.cff so GitHub shows \"Cite this repository\"",
@@ -2670,16 +2684,6 @@
       ],
       "comments": 1,
       "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
-    },
-    {
-      "title": "Display project preview image",
-      "url": "https://github.com/osscameroon/website/issues/500",
-      "repo": "osscameroon/website",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
     }
   ]
 }

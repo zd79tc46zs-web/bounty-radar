@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-22T02:04:32+00:00
-- 扫描耗时：76.2 秒
+- 生成时间：2026-12-22T11:23:21+00:00
+- 扫描耗时：69.8 秒
 - GitHub 赏金候选：**5** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -11,23 +11,24 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
-
-- **可信度评分**：52.0/100 ｜ 仓库：`Chang-Yo/Dela`
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★174 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-21T17:57:49Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 90 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
-
-### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
+### 1. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
 
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★967 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
+- 仓库信号：★969 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
 - 判断依据：未标注金额；零评论，竞品少；2 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
+### 2. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；9 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 3. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
@@ -43,16 +44,15 @@
 - **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
 - **大陆可收款**：⛔ 否
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
-- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；9 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
-
-### 5. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
-
-- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
-- **金额**：$400
-- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
-- **大陆可收款**：⛔ 否
-- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；9 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 5. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/Priivacy-ai/agent-log-analyzer/issues/30)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`Chang-Yo/Dela`
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★174 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-22T07:01:20Z
+- 判断依据：未标注金额；仅 1 条评论；近期有 90 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -200,6 +200,8 @@
 
 - Plan 104 — Named and External Credentials and HTTP callouts — `occupysaas/salescompel` (0 评论)
   - https://github.com/occupysaas/salescompel/issues/200
+- svg: apply six-component matrix transforms to painted geometry — `lucid-softworks/browser` (0 评论)
+  - https://github.com/lucid-softworks/browser/issues/200
 - Multiaxial cycle counting, phase 2: Modified Wang-Brown counting of general load — `andreachiocca/multiaxial-fatigue` (0 评论)
   - https://github.com/andreachiocca/multiaxial-fatigue/issues/200
 - Add fast-langgraph to von-development/awesome-LangGraph (Packages) — `neul-labs/fast-langgraph` (0 评论)
@@ -210,8 +212,6 @@
   - https://github.com/mirabase/mirabase/issues/200
 - [Help Wanted] Cap. 115A Specified Talent & Capital Scheme Two-Tier Visa Fees (26 — `DUCKJAIII/hk-rules-mcp` (0 评论)
   - https://github.com/DUCKJAIII/hk-rules-mcp/issues/200
-- Clipped bright stars get near-random brightness ranks, so the solver never sees  — `Adrit-3001/AstroIdentify` (1 评论)
-  - https://github.com/Adrit-3001/AstroIdentify/issues/9
 - [UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat — `hasan2733/panic-support-website` (0 评论)
   - https://github.com/hasan2733/panic-support-website/issues/200
 - fix: write three values per keypoint when 0 0 marks a missing point — `lehuuchinh/labelint-rust` (0 评论)
