@@ -1,55 +1,7 @@
 {
-  "generated_at": "2026-12-21T17:50:59+00:00",
-  "duration_sec": 67.8,
+  "generated_at": "2026-12-22T02:04:32+00:00",
+  "duration_sec": 76.2,
   "bounties": [
-    {
-      "number": "1480",
-      "title": "[BOUNTY] Suggestion #1390",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
-      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "repo_info": {
-        "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
-        "stars": 65,
-        "forks": 421,
-        "open_issues": 148,
-        "created_at": "2024-06-03T00:09:18Z",
-        "pushed_at": "2026-12-21T10:23:05Z",
-        "archived": false,
-        "watchers": 4,
-        "size_kb": 3742358,
-        "license": "AGPL-3.0",
-        "closed_bounties": 46,
-        "merged_prs": 25,
-        "human_merged_prs": 25,
-        "external_merged_prs": 25,
-        "contributors": 100
-      },
-      "labels": [
-        "bounty"
-      ],
-      "created_at": "2026-12-20T12:34:58Z",
-      "updated_at": "2026-12-20T18:03:46Z",
-      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nbased off of the latest <#1286464904450146409> - change the clumsy tail quirk to cause items to spin visually (with no mechanical impact, i.e. liquids inside spinning), with maybe like an easily changeable 10% chance or something of moving an item so it's not purely cosmetic/entirely gone from its old state\n\n**Reason:**\n[BOUNTY] Reduce clumsy tail to cosmetic only with a low % chance to move an item per old functionality. Increase to CD also acceptable.\n\n**Results:**\n11x <:In_help:1056296636348899408>\n2x <:In_harm:10562966379091927",
-      "analysis": {
-        "score": 59.0,
-        "amount": null,
-        "rail": "paypal",
-        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
-        "cn_payout_possible": true,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "仅 3 条评论",
-          "近期有 25 个真人合并PR，仓库真实运作",
-          "历史结清 46 笔赏金",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
     {
       "number": "185",
       "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
@@ -61,12 +13,12 @@
         "forks": 28,
         "open_issues": 16,
         "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-21T17:48:34Z",
+        "pushed_at": "2026-12-21T17:57:49Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 77199,
+        "size_kb": 78206,
         "license": "GPL-3.0",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 96,
         "human_merged_prs": 90,
         "external_merged_prs": 3,
@@ -104,7 +56,7 @@
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 966,
+        "stars": 967,
         "forks": 139,
         "open_issues": 30,
         "created_at": "2026-08-24T06:36:40Z",
@@ -113,7 +65,7 @@
         "watchers": 8,
         "size_kb": 11640,
         "license": "Apache-2.0",
-        "closed_bounties": null,
+        "closed_bounties": 4,
         "merged_prs": null,
         "human_merged_prs": null,
         "external_merged_prs": null,
@@ -297,54 +249,6 @@
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
-        ]
-      }
-    },
-    {
-      "number": "6875",
-      "title": "[Bounty] `checks distinguish` — answer 3 linked question(s)",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/30",
-      "repo": "Ikalus1988/MisakaNet",
-      "repo_info": {
-        "full_name": "Ikalus1988/MisakaNet",
-        "stars": 548,
-        "forks": 234,
-        "open_issues": 153,
-        "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-21T16:12:12Z",
-        "archived": false,
-        "watchers": 26,
-        "size_kb": 139946,
-        "license": "Apache-2.0",
-        "closed_bounties": 367,
-        "merged_prs": 97,
-        "human_merged_prs": 94,
-        "external_merged_prs": 0,
-        "contributors": 87
-      },
-      "labels": [
-        "bounty"
-      ],
-      "created_at": "2026-12-21T16:10:31Z",
-      "updated_at": "2026-12-21T16:24:42Z",
-      "body_excerpt": "<!-- misakanet-question-bounty:anchor-6324 -->\n# [Bounty] `checks distinguish` — answer 3 linked question(s)\n\n## Context\n\nThese intakes ask about something no lesson covers. Measured through the production retrieval path (BM25 plus the IDF-weighted relevance floor), every one of them returns `no_match` — so there is nothing to link the asker to, and the answer has to be written by someone who saw the failure.\n\n- #6324 — [Question] An isolated Sonarr service reports active but its download-client health check l\n- #6451 — [Question] A conversation recall backend returns 'session could not be ini",
-      "analysis": {
-        "score": 45.0,
-        "amount": null,
-        "rail": "opire_crypto",
-        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
-        "cn_payout_possible": false,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "零评论，竞品少",
-          "近期有 94 个真人合并PR，仓库真实运作",
-          "历史结清 367 笔赏金",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
         ]
       }
     }
@@ -2225,7 +2129,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 315 天无提交，项目停滞",
+          "已 316 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2249,8 +2153,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 45,
-        "open_issues": 13,
+        "forks": 47,
+        "open_issues": 15,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-21T16:45:53Z",
         "archived": false,
@@ -2280,8 +2184,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 45,
-        "open_issues": 13,
+        "forks": 47,
+        "open_issues": 15,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-21T16:45:53Z",
         "archived": false,
@@ -2338,8 +2242,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 45,
-        "open_issues": 13,
+        "forks": 47,
+        "open_issues": 15,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-21T16:45:53Z",
         "archived": false,
@@ -2375,7 +2279,7 @@
         "watchers": 0,
         "size_kb": 2924,
         "license": "Apache-2.0",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2404,7 +2308,7 @@
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2414,6 +2318,18 @@
     }
   ],
   "signals": [
+    {
+      "title": "Plan 104 — Named and External Credentials and HTTP callouts",
+      "url": "https://github.com/occupysaas/salescompel/issues/200",
+      "repo": "occupysaas/salescompel",
+      "labels": [
+        "help wanted",
+        "path",
+        "track:i"
+      ],
+      "comments": 0,
+      "body_excerpt": "Brief: [https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md](https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md)\n\nTrack: I — Integration surfaces (each item independent) · Size: Full · Roadmap §5 ite"
+    },
     {
       "title": "Multiaxial cycle counting, phase 2: Modified Wang-Brown counting of general load paths",
       "url": "https://github.com/andreachiocca/multiaxial-fatigue/issues/200",
@@ -2619,6 +2535,17 @@
       "body_excerpt": "## What and why\n\nOnly recent Plasma releases have been tried on a live session. The README should state the minimum version that is actually known to work.\n\n## Design\n\n- Try each on a live session (or a VM): create a monitor, capture, input. Record results.\n\n## Acceptance criteria\n\n- [ ] A table in "
     },
     {
+      "title": "[governor] 🐝 Hive Advisory Report",
+      "url": "https://github.com/kubestellar/console/issues/25468",
+      "repo": "kubestellar/console",
+      "labels": [
+        "help wanted",
+        "stage/005-excluded"
+      ],
+      "comments": 63,
+      "body_excerpt": "This issue collects advisory findings from Hive agents.\n\nAt lower ACMM levels, some agents work in advisory mode — they analyze code and post findings here but do not create issues or PRs. At higher levels, designated agents (e.g. quality) can open issues and PRs directly, while other agents remain "
+    },
+    {
       "title": "The survey of open analysers is out of date, misses five open checkers, and records none of the side-by-side runs with seizurecheck",
       "url": "https://github.com/martinfrancois/seizurecheck/issues/484",
       "repo": "martinfrancois/seizurecheck",
@@ -2630,34 +2557,6 @@
       ],
       "comments": 9,
       "body_excerpt": "### Problem\n\nThe sections of `docs/research/existing-tools.md` on the free and open tools (PEAT, EA IRIS, Apple VideoFlashingReduction, FFmpeg's photosensitivity filter, Luma, the small open-source projects and the Trace Center project) were written on 2026-11-13, mostly from reading code and web pa"
-    },
-    {
-      "title": "Ohm's Law Calculator",
-      "url": "https://github.com/adityapradhan10/squishkit/issues/200",
-      "repo": "adityapradhan10/squishkit",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "new tool",
-        "accepted",
-        "vouch:trusted",
-        "category:utilities",
-        "difficulty:S"
-      ],
-      "comments": 0,
-      "body_excerpt": "**Ohm's Law Calculator**, planned in [docs/tools.md](../blob/main/docs/tools.md).\n\n| | |\n|---|---|\n| Tool id | `ohms-law` (proposed; once built it becomes the URL `/en/ohms-law/` and never changes) |\n| Category | Utilities |\n| Approach · library (license) | own |\n| Difficulty | S: about a day or les"
-    },
-    {
-      "title": "Smaller duplication: Crates panel, key-binding lists, per-mode bests, daily randomness",
-      "url": "https://github.com/TMHSDigital/GH-Arcade/issues/200",
-      "repo": "TMHSDigital/GH-Arcade",
-      "labels": [
-        "help wanted",
-        "tech-debt",
-        "severity: low"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nFour smaller duplications, each with a safe, step-by-step plan. They share a theme: the same rule or UI written in two or more places that must be kept in step by hand.\n\n## Where\n- `shared/share-panel.ts:23-133` vs `games/crates/custom-panel.ts:31-164` (plus their CSS)\n- `shared/settings."
     },
     {
       "title": "Add a CITATION.cff so GitHub shows \"Cite this repository\"",
