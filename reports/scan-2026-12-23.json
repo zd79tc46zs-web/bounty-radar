@@ -1,52 +1,869 @@
 {
-  "generated_at": "2026-12-23T15:42:46+00:00",
-  "duration_sec": 66.1,
+  "generated_at": "2026-12-23T21:15:35+00:00",
+  "duration_sec": 68.3,
   "bounties": [
     {
-      "number": "1483",
-      "title": "[BOUNTY] Suggestion #1384",
+      "number": "81",
+      "title": "[BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula",
       "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
-      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "repo": "digitopia376-sketch/bounty-board",
       "repo_info": {
-        "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
-        "stars": 65,
-        "forks": 423,
-        "open_issues": 139,
-        "created_at": "2024-06-03T00:09:18Z",
-        "pushed_at": "2026-12-23T14:20:04Z",
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
         "archived": false,
-        "watchers": 4,
-        "size_kb": 3738063,
-        "license": "AGPL-3.0",
-        "closed_bounties": 46,
-        "merged_prs": 25,
-        "human_merged_prs": 25,
-        "external_merged_prs": 25,
-        "contributors": 100
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
       },
       "labels": [
-        "bounty"
+        "bounty",
+        "lang:python",
+        "open"
       ],
-      "created_at": "2026-12-22T22:41:23Z",
-      "updated_at": "2026-12-23T03:41:22Z",
-      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nadd an office for bouncers/service security officers on box station because its missing that, other stations like cardinal and ouro have dedicated offices for bouncers\n\n**Reason:**\n[BOUNTY] yea.,.,\n\n**Results:**\n10x <:In_help:1056296636348899408>\n10x <:In_harm:1056296637909192794>\n\n\n### Suggestion Reference\n\n**Suggested by:** willcario\nhttps://discord.com/channels/908082639704064051/1404686278351655055/1585064737111015425\n\n### Contact Information\n\nContact `mos_ley` in discord for payment information.\n\nContact `willcario` in discord",
+      "created_at": "2026-12-23T20:26:35Z",
+      "updated_at": "2026-12-23T20:26:35Z",
+      "body_excerpt": "Bounty: $875\nLanguage: Python\nScore: 320.9\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4536\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "analysis": {
-        "score": 59.0,
-        "amount": null,
-        "rail": "paypal",
-        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
-        "cn_payout_possible": true,
-        "auto_fit": "待判",
+        "score": 73.0,
+        "amount": 875.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
         "time_budget_min": null,
         "reasons": [
-          "未标注金额",
-          "仅 1 条评论",
-          "近期有 25 个真人合并PR，仓库真实运作",
-          "历史结清 46 笔赏金",
+          "金额 $875",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
           "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "98",
+      "title": "[BOUNTY $400] vivirony955/ShopVerse#42 — Bounty proposal: Indonesia region pack (`shopverse-id`) — PPN TaxStrategy, IDR f",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:typescript"
+      ],
+      "created_at": "2026-12-23T20:27:11Z",
+      "updated_at": "2026-12-23T20:27:11Z",
+      "body_excerpt": "Bounty: $400\nLanguage: TypeScript\nScore: 826.3\nLink: https://github.com/vivirony955/ShopVerse/issues/42\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 73.0,
+        "amount": 400.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $400",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "96",
+      "title": "[BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation guide: Guardian policies and VC issuance ",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:typescript"
+      ],
+      "created_at": "2026-12-23T20:27:06Z",
+      "updated_at": "2026-12-23T20:27:06Z",
+      "body_excerpt": "Bounty: $250\nLanguage: TypeScript\nScore: 569.0\nLink: https://github.com/hashgraph/guardian/issues/7696\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 73.0,
+        "amount": 250.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $250",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "95",
+      "title": "[BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper Trading & Risk Limits - US$150 proposal",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:go"
+      ],
+      "created_at": "2026-12-23T20:27:04Z",
+      "updated_at": "2026-12-23T20:27:04Z",
+      "body_excerpt": "Bounty: $150\nLanguage: Go\nScore: 341.6\nLink: https://github.com/NoFxAiOS/nofx/issues/1735\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 68.1,
+        "amount": 150.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $150",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "97",
+      "title": "[BOUNTY $100] firecrawl/firecrawl#6601 — [BOUNTY][Docs] Arabic README (README.ar.md) - US$100 proposal",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:typescript"
+      ],
+      "created_at": "2026-12-23T20:27:09Z",
+      "updated_at": "2026-12-23T20:27:09Z",
+      "body_excerpt": "Bounty: $100\nLanguage: TypeScript\nScore: 75.2\nLink: https://github.com/firecrawl/firecrawl/issues/6601\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 65.0,
+        "amount": 100.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $100",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "92",
+      "title": "[BOUNTY $100] urllib3/urllib3#5486 — [Bounty proposal] Simplified Chinese README (README.zh-CN.md) — $100",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-23T20:26:58Z",
+      "updated_at": "2026-12-23T20:26:58Z",
+      "body_excerpt": "Bounty: $100\nLanguage: Python\nScore: 232.3\nLink: https://github.com/urllib3/urllib3/issues/5486\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 65.0,
+        "amount": 100.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $100",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "94",
+      "title": "[BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) — $50 proposal",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-23T20:27:02Z",
+      "updated_at": "2026-12-23T20:27:02Z",
+      "body_excerpt": "Bounty: $75\nLanguage: Python\nScore: 144.6\nLink: https://github.com/liana-banyan/librarian-mcp/issues/61\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 63.1,
+        "amount": 75.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $75",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "84",
+      "title": "[BOUNTY $75] liana-banyan/librarian-mcp#62 — [BOUNTY][Docs] Arabic (ar) README (README.ar.md) - US$50 proposal",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-23T20:26:41Z",
+      "updated_at": "2026-12-23T20:26:41Z",
+      "body_excerpt": "Bounty: $75\nLanguage: Python\nScore: 74.2\nLink: https://github.com/liana-banyan/librarian-mcp/issues/62\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 63.1,
+        "amount": 75.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $75",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "82",
+      "title": "[BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment getting-started guide — US$75 proposal",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:typescript"
+      ],
+      "created_at": "2026-12-23T20:26:38Z",
+      "updated_at": "2026-12-23T20:26:38Z",
+      "body_excerpt": "Bounty: $75\nLanguage: TypeScript\nScore: 178.1\nLink: https://github.com/akash-network/website/issues/1498\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 63.1,
+        "amount": 75.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $75",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "93",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1737 — [BOUNTY][Docs] Simplified Chinese (zh-CN) Lighter Agent Wallet setup guide (docs",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:go"
+      ],
+      "created_at": "2026-12-23T20:27:00Z",
+      "updated_at": "2026-12-23T20:27:00Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Go\nScore: 116.0\nLink: https://github.com/NoFxAiOS/nofx/issues/1737\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "90",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1738 — [BOUNTY][Docs] Arabic (ar) FAQ + Getting Started guide - US$50 proposal",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:go"
+      ],
+      "created_at": "2026-12-23T20:26:53Z",
+      "updated_at": "2026-12-23T20:40:25Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Go\nScore: 116.6\nLink: https://github.com/NoFxAiOS/nofx/issues/1738\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "89",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1739 — [BOUNTY][Docs] Korean (ko) FAQ guide (docs/guides/faq.ko.md) — $50 proposal",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:go"
+      ],
+      "created_at": "2026-12-23T20:26:51Z",
+      "updated_at": "2026-12-23T20:39:18Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Go\nScore: 116.8\nLink: https://github.com/NoFxAiOS/nofx/issues/1739\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "88",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1741 — [BOUNTY][Docs] Indonesian (id) Custom AI API guide (docs/getting-started/custom-",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:go"
+      ],
+      "created_at": "2026-12-23T20:26:49Z",
+      "updated_at": "2026-12-23T20:38:11Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Go\nScore: 118.4\nLink: https://github.com/NoFxAiOS/nofx/issues/1741\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "87",
+      "title": "[BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-prototype#45 — [BOUNTY][Docs] 日本語 (ja) MCP連携ガイド — x402/Base USDC クイックスタート（$50提案）",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-23T20:26:48Z",
+      "updated_at": "2026-12-23T20:32:04Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Python\nScore: 108.6\nLink: https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/45\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "86",
+      "title": "[BOUNTY $50] AI-WorkDeck/aiworkdeck#2591 — [BOUNTY][Docs] 日本語翻訳 docs/mcp-server.ja.md — US$50提案",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:javascript"
+      ],
+      "created_at": "2026-12-23T20:26:45Z",
+      "updated_at": "2026-12-23T20:30:57Z",
+      "body_excerpt": "Bounty: $50\nLanguage: JavaScript\nScore: 118.4\nLink: https://github.com/AI-WorkDeck/aiworkdeck/issues/2591\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "85",
+      "title": "[BOUNTY $50] AI-WorkDeck/aiworkdeck#2593 — [BOUNTY][Docs] Arabic (ar) README (README.ar.md) - US$50 proposal",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:javascript"
+      ],
+      "created_at": "2026-12-23T20:26:44Z",
+      "updated_at": "2026-12-23T20:29:47Z",
+      "body_excerpt": "Bounty: $50\nLanguage: JavaScript\nScore: 118.4\nLink: https://github.com/AI-WorkDeck/aiworkdeck/issues/2593\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "83",
+      "title": "[BOUNTY $50] NoFxAiOS/nofx#1743 — [BOUNTY][Docs] Italian (it) Getting Started + FAQ guides — PR",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:go"
+      ],
+      "created_at": "2026-12-23T20:26:39Z",
+      "updated_at": "2026-12-23T20:26:39Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Go\nScore: 118.8\nLink: https://github.com/NoFxAiOS/nofx/issues/1743\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "91",
+      "title": "[BOUNTY $50] bondprobe/bondprobe#70 — [Bounty proposal] Simplified Chinese README (README.zh-CN.md) — 50 USDC",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 0,
+        "forks": 6,
+        "open_issues": 56,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-23T20:28:32Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 226,
+        "license": "MIT",
+        "closed_bounties": 26,
+        "merged_prs": 6,
+        "human_merged_prs": 6,
+        "external_merged_prs": 6,
+        "contributors": 6
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "claimed",
+        "lang:typescript"
+      ],
+      "created_at": "2026-12-23T20:26:56Z",
+      "updated_at": "2026-12-23T20:56:03Z",
+      "body_excerpt": "Bounty: $50\nLanguage: TypeScript\nScore: 106.9\nLink: https://github.com/bondprobe/bondprobe/issues/70\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 56.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "仅 1 条评论",
+          "有 6 个真人合并PR",
+          "历史结清 26 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
         ]
       }
     },
@@ -267,7 +1084,7 @@
         "pushed_at": "2026-12-23T15:12:11Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 78599,
+        "size_kb": 78600,
         "license": "GPL-3.0",
         "closed_bounties": 0,
         "merged_prs": 97,
@@ -2225,7 +3042,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 317 天无提交，项目停滞",
+          "已 318 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2249,8 +3066,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 51,
-        "open_issues": 21,
+        "forks": 50,
+        "open_issues": 22,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-23T13:00:31Z",
         "archived": false,
@@ -2280,8 +3097,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 51,
-        "open_issues": 21,
+        "forks": 50,
+        "open_issues": 22,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-23T13:00:31Z",
         "archived": false,
@@ -2338,8 +3155,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 51,
-        "open_issues": 21,
+        "forks": 50,
+        "open_issues": 22,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-23T13:00:31Z",
         "archived": false,
@@ -2367,15 +3184,15 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 77,
-        "open_issues": 60,
+        "forks": 78,
+        "open_issues": 61,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
         "archived": false,
         "watchers": 0,
         "size_kb": 2924,
         "license": "Apache-2.0",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2414,34 +3231,6 @@
     }
   ],
   "signals": [
-    {
-      "title": "✨ Settings control for the priority items rule (hub.priority_items), which can only be edited in hive.yaml today",
-      "url": "https://github.com/hivecommons/hive/issues/26449",
-      "repo": "hivecommons/hive",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/010-actionable",
-        "v6"
-      ],
-      "comments": 3,
-      "body_excerpt": "> **Test before you open a PR.** Opening the PR is the last step. Follow \"How to test\" below until the script prints `RESULT: PASS`, then open the PR. If your task instructions say not to wait for CI, that applies only after the PR is open. If your task instructions say not to pass `--draft`, this i"
-    },
-    {
-      "title": "✨ The hive's own issue order reads priority items",
-      "url": "https://github.com/hivecommons/hive/issues/26442",
-      "repo": "hivecommons/hive",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "kind/feature",
-        "stage/040-covered-by-pr",
-        "v6"
-      ],
-      "comments": 1,
-      "body_excerpt": "> **Test before you open a PR.** Opening the PR is the last step. Follow \"How to test\" below until the script prints `RESULT: PASS`, then open the PR. If your task instructions say not to wait for CI, that applies only after the PR is open. If your task instructions say not to pass `--draft`, this i"
-    },
     {
       "title": "Ten people outside the project finish something with Ponko",
       "url": "https://github.com/ponkoengine/ponko/issues/1218",
@@ -2655,14 +3444,29 @@
       "body_excerpt": "**Help wanted**, frontend infrastructure. Deliberately one of the harder issues on the board. This one unblocks a whole category of work rather than closing a single gap.\n\n### The situation\n\nThere are **47 component files** under `frontend/app` and `frontend/components`, and not one of them has a te"
     },
     {
-      "title": "test(build): cover unresolved dist alias detection",
-      "url": "https://github.com/necoz-oss/changelog-bot/issues/500",
-      "repo": "necoz-oss/changelog-bot",
+      "title": "Verify Plasma 5.27 and 6.0 to 6.4, and state the minimum version",
+      "url": "https://github.com/prostir-app/prostir/issues/200",
+      "repo": "prostir-app/prostir",
       "labels": [
-        "good first issue"
+        "help wanted",
+        "good first issue",
+        "linux",
+        "needs hardware",
+        "test"
       ],
       "comments": 1,
-      "body_excerpt": "## Background\n\n`scripts/check-dist-alias.mjs` prevents publishing compiled JavaScript containing unresolved TypeScript path aliases (`@/`). Add focused regression tests for the existing validation script so future build-tool changes can be checked safely.\n\n## Tasks\n\n- Add a Jest test suite for `scri"
+      "body_excerpt": "## What and why\n\nOnly recent Plasma releases have been tried on a live session. The README should state the minimum version that is actually known to work.\n\n## Design\n\n- Try each on a live session (or a VM): create a monitor, capture, input. Record results.\n\n## Acceptance criteria\n\n- [ ] A table in "
+    },
+    {
+      "title": "[governor] 🐝 Hive Advisory Report",
+      "url": "https://github.com/kubestellar/console/issues/25468",
+      "repo": "kubestellar/console",
+      "labels": [
+        "help wanted",
+        "stage/005-excluded"
+      ],
+      "comments": 72,
+      "body_excerpt": "This issue collects advisory findings from Hive agents.\n\nAt lower ACMM levels, some agents work in advisory mode — they analyze code and post findings here but do not create issues or PRs. At higher levels, designated agents (e.g. quality) can open issues and PRs directly, while other agents remain "
     },
     {
       "title": "Add a CITATION.cff so GitHub shows \"Cite this repository\"",
@@ -2776,6 +3580,16 @@
       ],
       "comments": 1,
       "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
+    },
+    {
+      "title": "Display project preview image",
+      "url": "https://github.com/osscameroon/website/issues/500",
+      "repo": "osscameroon/website",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
     }
   ]
 }

@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-23T15:42:46+00:00
-- 扫描耗时：66.1 秒
-- GitHub 赏金候选：**7** 条
+- 生成时间：2026-12-23T21:15:35+00:00
+- 扫描耗时：68.3 秒
+- GitHub 赏金候选：**24** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -11,65 +11,113 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [[BOUNTY] Suggestion #1384](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 1. [[BOUNTY $875] zhangjiayang6835-cyber/bounty-plaza#4536 — [Bounty] Bounty P1 (25 USDC): Public integration of sic-escrow-mcp with a popula](https://github.com/jiezishu000/empire-digital-shop/issues/1)
 
-- **可信度评分**：59.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
-- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
-- **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-23T14:20:04Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/jiezishu000/empire-digital-shop/issues/1)
-
-- **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
-- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
-- **大陆可收款**：✅ 是
-- 仓库信号：★969 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
-- 判断依据：未标注金额；零评论，竞品少；4 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/jiezishu000/empire-digital-shop/issues/1)
-
-- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
-- **金额**：$400
-- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
-- **大陆可收款**：⛔ 否
-- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
-- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；11 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
-
-### 4. [Multi Chain Arbitrage](https://github.com/jiezishu000/empire-digital-shop/issues/1)
-
-- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
-- **金额**：$400
-- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
-- **大陆可收款**：⛔ 否
-- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
-- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；11 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
-
-### 5. [Multi Chain Arbitrage](https://github.com/jiezishu000/empire-digital-shop/issues/1)
-
-- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
-- **金额**：$400
-- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
-- **大陆可收款**：⛔ 否
-- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
-- 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；11 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
-
-### 6. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/jiezishu000/empire-digital-shop/issues/1)
-
-- **可信度评分**：48.0/100 ｜ 仓库：`Chang-Yo/Dela`
+- **可信度评分**：73.0/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$875
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★177 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-23T15:12:11Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 91 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $875；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 7. [Multi Chain Arbitrage](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 2. [[BOUNTY $400] vivirony955/ShopVerse#42 — Bounty proposal: Indonesia region pack (`shopverse-id`) — PPN TaxStrategy, IDR f](https://github.com/jiezishu000/empire-digital-shop/issues/1)
 
-- **可信度评分**：46.0/100 ｜ 仓库：`ubiquity-os-storage/arbitrage-bot`
+- **可信度评分**：73.0/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
 - **金额**：$400
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★0 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-23T02:30:38Z
-- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $400；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 3. [[BOUNTY $250] hashgraph/guardian#7696 — [BOUNTY PROPOSAL] Arabic documentation guide: Guardian policies and VC issuance ](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：73.0/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$250
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $250；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 4. [[BOUNTY $150] NoFxAiOS/nofx#1735 — [BOUNTY][Docs] English guide: Paper Trading & Risk Limits - US$150 proposal](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：68.1/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$150
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $150；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 5. [[BOUNTY $100] firecrawl/firecrawl#6601 — [BOUNTY][Docs] Arabic README (README.ar.md) - US$100 proposal](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：65.0/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$100
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $100；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 6. [[BOUNTY $100] urllib3/urllib3#5486 — [Bounty proposal] Simplified Chinese README (README.zh-CN.md) — $100](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：65.0/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$100
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $100；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 7. [[BOUNTY $75] liana-banyan/librarian-mcp#61 — [BOUNTY][Docs] Simplified Chinese README (README.zh-CN.md) — $50 proposal](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：63.1/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$75
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $75；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 8. [[BOUNTY $75] liana-banyan/librarian-mcp#62 — [BOUNTY][Docs] Arabic (ar) README (README.ar.md) - US$50 proposal](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：63.1/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$75
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $75；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 9. [[BOUNTY $75] akash-network/website#1498 — [BOUNTY][Docs] Arabic (ar) deployment getting-started guide — US$75 proposal](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：63.1/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$75
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $75；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 10. [[BOUNTY $50] NoFxAiOS/nofx#1737 — [BOUNTY][Docs] Simplified Chinese (zh-CN) Lighter Agent Wallet setup guide (docs](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：60.9/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$50
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $50；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 11. [[BOUNTY $50] NoFxAiOS/nofx#1738 — [BOUNTY][Docs] Arabic (ar) FAQ + Getting Started guide - US$50 proposal](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：60.9/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$50
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $50；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 12. [[BOUNTY $50] NoFxAiOS/nofx#1739 — [BOUNTY][Docs] Korean (ko) FAQ guide (docs/guides/faq.ko.md) — $50 proposal](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：60.9/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
+- **金额**：$50
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 26 笔 ｜ 提交于 2026-12-23T20:28:32Z
+- 判断依据：金额 $50；零评论，竞品少；有 6 个真人合并PR；历史结清 26 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -215,10 +263,6 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- ✨ Settings control for the priority items rule (hub.priority_items), which can o — `hivecommons/hive` (3 评论)
-  - https://github.com/hivecommons/hive/issues/26449
-- ✨ The hive's own issue order reads priority items — `hivecommons/hive` (1 评论)
-  - https://github.com/hivecommons/hive/issues/26442
 - Ten people outside the project finish something with Ponko — `ponkoengine/ponko` (1 评论)
   - https://github.com/ponkoengine/ponko/issues/1218
 - Make emergency facility cache resilient to malformed stored values — `samyak1hub/UrbanTwinAI` (0 评论)
@@ -239,6 +283,10 @@
   - https://github.com/esploro-group/regulog/issues/86
 - [UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat — `hasan2733/panic-support-website` (0 评论)
   - https://github.com/hasan2733/panic-support-website/issues/200
+- fix: write three values per keypoint when 0 0 marks a missing point — `lehuuchinh/labelint-rust` (0 评论)
+  - https://github.com/lehuuchinh/labelint-rust/issues/200
+- Help test the Feishu channel in a mainland China tenant — `Crokily/pi-durable-bot` (6 评论)
+  - https://github.com/Crokily/pi-durable-bot/issues/200
 
 ---
 
