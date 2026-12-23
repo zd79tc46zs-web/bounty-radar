@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-22T19:11:38+00:00
-- 扫描耗时：67.0 秒
-- GitHub 赏金候选：**5** 条
+- 生成时间：2026-12-23T00:23:23+00:00
+- 扫描耗时：65.4 秒
+- GitHub 赏金候选：**6** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -11,24 +11,23 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 1. [[BOUNTY] Suggestion #1384](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：63.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
+- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
+- **大陆可收款**：✅ 是
+- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-22T05:17:18Z
+- 判断依据：未标注金额；零评论，竞品少；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+
+### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/jiezishu000/empire-digital-shop/issues/1)
 
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★969 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
+- 仓库信号：★969 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-19T14:53:19Z
 - 判断依据：未标注金额；零评论，竞品少；3 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 2. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/jiezishu000/empire-digital-shop/issues/1)
-
-- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
-- **金额**：$400
-- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
-- **大陆可收款**：⛔ 否
-- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
-- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；10 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
-
-### 3. [Multi Chain Arbitrage](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/jiezishu000/empire-digital-shop/issues/1)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
@@ -44,9 +43,18 @@
 - **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
 - **大陆可收款**：⛔ 否
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；10 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 5. [Multi Chain Arbitrage](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；10 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
-### 5. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 6. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/jiezishu000/empire-digital-shop/issues/1)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
@@ -206,8 +214,6 @@
   - https://github.com/kunalgoesbyken/pith/issues/200
 - Atom: allow complete source feed metadata — `betterlib/hono-feed` (0 评论)
   - https://github.com/betterlib/hono-feed/issues/200
-- FANG-026 · Serve concurrent HTTP/2 streams on one connection — `hvckfy/Rattle-Fang` (0 评论)
-  - https://github.com/hvckfy/Rattle-Fang/issues/200
 - Plan 104 — Named and External Credentials and HTTP callouts — `occupysaas/salescompel` (0 评论)
   - https://github.com/occupysaas/salescompel/issues/200
 - svg: apply six-component matrix transforms to painted geometry — `lucid-softworks/browser` (0 评论)
@@ -218,10 +224,12 @@
   - https://github.com/neul-labs/fast-langgraph/issues/52
 - Add regulog to vonzosten/awesome-LangGraph — `esploro-group/regulog` (0 评论)
   - https://github.com/esploro-group/regulog/issues/86
-- [Help Wanted] Cap. 115A Specified Talent & Capital Scheme Two-Tier Visa Fees (26 — `DUCKJAIII/hk-rules-mcp` (0 评论)
+- [Help Wanted] Cap. 115A Specified Talent & Capital Scheme Two-Tier Visa Fees (26 — `DUCKJAIII/hk-rules-mcp` (3 评论)
   - https://github.com/DUCKJAIII/hk-rules-mcp/issues/200
 - [UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat — `hasan2733/panic-support-website` (0 评论)
   - https://github.com/hasan2733/panic-support-website/issues/200
+- fix: write three values per keypoint when 0 0 marks a missing point — `lehuuchinh/labelint-rust` (0 评论)
+  - https://github.com/lehuuchinh/labelint-rust/issues/200
 
 ---
 

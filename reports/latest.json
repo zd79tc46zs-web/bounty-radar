@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-22T19:11:38+00:00",
-  "duration_sec": 67.0,
+  "generated_at": "2026-12-23T00:23:23+00:00",
+  "duration_sec": 65.4,
   "bounties": [
+    {
+      "number": "1483",
+      "title": "[BOUNTY] Suggestion #1384",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "repo_info": {
+        "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
+        "stars": 65,
+        "forks": 422,
+        "open_issues": 149,
+        "created_at": "2024-06-03T00:09:18Z",
+        "pushed_at": "2026-12-22T05:17:18Z",
+        "archived": false,
+        "watchers": 4,
+        "size_kb": 3742395,
+        "license": "AGPL-3.0",
+        "closed_bounties": 46,
+        "merged_prs": 25,
+        "human_merged_prs": 25,
+        "external_merged_prs": 25,
+        "contributors": 100
+      },
+      "labels": [
+        "bounty"
+      ],
+      "created_at": "2026-12-22T22:41:23Z",
+      "updated_at": "2026-12-22T22:41:23Z",
+      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nadd an office for bouncers/service security officers on box station because its missing that, other stations like cardinal and ouro have dedicated offices for bouncers\n\n**Reason:**\n[BOUNTY] yea.,.,\n\n**Results:**\n10x <:In_help:1056296636348899408>\n10x <:In_harm:1056296637909192794>\n\n\n### Suggestion Reference\n\n**Suggested by:** willcario\nhttps://discord.com/channels/908082639704064051/1404686278351655055/1585064737111015425\n\n### Contact Information\n\nContact `mos_ley` in discord for payment information.\n\nContact `willcario` in discord",
+      "analysis": {
+        "score": 63.0,
+        "amount": null,
+        "rail": "paypal",
+        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
+        "cn_payout_possible": true,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "零评论，竞品少",
+          "近期有 25 个真人合并PR，仓库真实运作",
+          "历史结清 46 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
     {
       "number": "39",
       "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
@@ -18,7 +66,7 @@
         "watchers": 8,
         "size_kb": 11640,
         "license": "Apache-2.0",
-        "closed_bounties": 4,
+        "closed_bounties": null,
         "merged_prs": null,
         "human_merged_prs": null,
         "external_merged_prs": null,
@@ -2129,7 +2177,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 316 天无提交，项目停滞",
+          "已 317 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2153,7 +2201,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 49,
+        "forks": 50,
         "open_issues": 18,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-22T15:06:48Z",
@@ -2184,7 +2232,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 49,
+        "forks": 50,
         "open_issues": 18,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-22T15:06:48Z",
@@ -2242,7 +2290,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 49,
+        "forks": 50,
         "open_issues": 18,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-22T15:06:48Z",
@@ -2366,17 +2414,6 @@
       "body_excerpt": "## Context\n\n`item.source` currently models only `title` and `url`. RSS output uses those fields, and Atom output emits a `<source>` containing a title and self link.\n\n## Gap\n\nRFC 4287 says aggregators copying an entry SHOULD include at least the source feed's `id`, `title`, and `updated` in `atom:so"
     },
     {
-      "title": "FANG-026 · Serve concurrent HTTP/2 streams on one connection",
-      "url": "https://github.com/hvckfy/Rattle-Fang/issues/200",
-      "repo": "hvckfy/Rattle-Fang",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Scope\n\nServe cleartext HTTP/2 with prior knowledge. One connection carries several requests at once, so the server must keep state for each stream, share the socket between responses and respect the flow-control windows of the client. Existing handlers should receive the same `Request` and return"
-    },
-    {
       "title": "Plan 104 — Named and External Credentials and HTTP callouts",
       "url": "https://github.com/occupysaas/salescompel/issues/200",
       "repo": "occupysaas/salescompel",
@@ -2443,7 +2480,7 @@
         "help wanted",
         "good first issue"
       ],
-      "comments": 0,
+      "comments": 3,
       "body_excerpt": "<!-- hk-rules-backlog: immd_specified_scheme_fees_2025:python -->\n## Voluntary Unpaid MIT Open-Source Contribution\n\nContributions to `hk-rules-mcp` compile on pure Python (zero floats, exact integer cents and basis points) and optional pure Lean 4.36.0 (zero Mathlib, zero Float, zero sorry, admit, a"
     },
     {
@@ -2476,7 +2513,7 @@
         "help wanted",
         "status: planned"
       ],
-      "comments": 2,
+      "comments": 3,
       "body_excerpt": "The Feishu/Lark channel was tested live in a Lark (international) tenant. It was not yet tested in a Feishu (mainland China) tenant, with many people in a group, or at the free plan's monthly API limit. A Feishu tenant needs an account that the maintainers could not get.\n\n**How to help.** If you use"
     },
     {
@@ -2553,13 +2590,27 @@
       "body_excerpt": "**Help wanted**, frontend infrastructure. Deliberately one of the harder issues on the board. This one unblocks a whole category of work rather than closing a single gap.\n\n### The situation\n\nThere are **47 component files** under `frontend/app` and `frontend/components`, and not one of them has a te"
     },
     {
+      "title": "Verify Plasma 5.27 and 6.0 to 6.4, and state the minimum version",
+      "url": "https://github.com/prostir-app/prostir/issues/200",
+      "repo": "prostir-app/prostir",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "linux",
+        "needs hardware",
+        "test"
+      ],
+      "comments": 1,
+      "body_excerpt": "## What and why\n\nOnly recent Plasma releases have been tried on a live session. The README should state the minimum version that is actually known to work.\n\n## Design\n\n- Try each on a live session (or a VM): create a monitor, capture, input. Record results.\n\n## Acceptance criteria\n\n- [ ] A table in "
+    },
+    {
       "title": "test(build): cover unresolved dist alias detection",
       "url": "https://github.com/necoz-oss/changelog-bot/issues/500",
       "repo": "necoz-oss/changelog-bot",
       "labels": [
         "good first issue"
       ],
-      "comments": 0,
+      "comments": 1,
       "body_excerpt": "## Background\n\n`scripts/check-dist-alias.mjs` prevents publishing compiled JavaScript containing unresolved TypeScript path aliases (`@/`). Add focused regression tests for the existing validation script so future build-tool changes can be checked safely.\n\n## Tasks\n\n- Add a Jest test suite for `scri"
     },
     {
