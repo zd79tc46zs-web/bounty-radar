@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-23T00:23:23+00:00
-- 扫描耗时：65.4 秒
-- GitHub 赏金候选：**6** 条
+- 生成时间：2026-12-23T06:29:10+00:00
+- 扫描耗时：65.1 秒
+- GitHub 赏金候选：**7** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -13,18 +13,18 @@
 
 ### 1. [[BOUNTY] Suggestion #1384](https://github.com/jiezishu000/empire-digital-shop/issues/1)
 
-- **可信度评分**：63.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
+- **可信度评分**：59.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-22T05:17:18Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；仅 1 条评论；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/jiezishu000/empire-digital-shop/issues/1)
 
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★969 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-19T14:53:19Z
+- 仓库信号：★968 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-19T14:53:19Z
 - 判断依据：未标注金额；零评论，竞品少；3 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/jiezishu000/empire-digital-shop/issues/1)
@@ -59,8 +59,17 @@
 - **可信度评分**：48.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★174 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-22T16:35:44Z
+- 仓库信号：★176 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-23T03:31:08Z
 - 判断依据：未标注金额；仅 1 条评论；近期有 91 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+
+### 7. [Multi Chain Arbitrage](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+
+- **可信度评分**：46.0/100 ｜ 仓库：`ubiquity-os-storage/arbitrage-bot`
+- **金额**：$400
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★0 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-23T02:30:38Z
+- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -206,30 +215,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Make emergency facility cache resilient to malformed stored values — `samyak1hub/UrbanTwinAI` (0 评论)
-  - https://github.com/samyak1hub/UrbanTwinAI/issues/200
-- Docs: describe the response panel while sending and after a failed send — `kunalgoesbyken/gostman` (1 评论)
-  - https://github.com/kunalgoesbyken/gostman/issues/200
-- Settings, General: let me set my typing speed for the "Time saved" number — `kunalgoesbyken/pith` (0 评论)
-  - https://github.com/kunalgoesbyken/pith/issues/200
-- Atom: allow complete source feed metadata — `betterlib/hono-feed` (0 评论)
-  - https://github.com/betterlib/hono-feed/issues/200
-- Plan 104 — Named and External Credentials and HTTP callouts — `occupysaas/salescompel` (0 评论)
-  - https://github.com/occupysaas/salescompel/issues/200
-- svg: apply six-component matrix transforms to painted geometry — `lucid-softworks/browser` (0 评论)
-  - https://github.com/lucid-softworks/browser/issues/200
-- Multiaxial cycle counting, phase 2: Modified Wang-Brown counting of general load — `andreachiocca/multiaxial-fatigue` (0 评论)
-  - https://github.com/andreachiocca/multiaxial-fatigue/issues/200
-- Add fast-langgraph to von-development/awesome-LangGraph (Packages) — `neul-labs/fast-langgraph` (0 评论)
-  - https://github.com/neul-labs/fast-langgraph/issues/52
-- Add regulog to vonzosten/awesome-LangGraph — `esploro-group/regulog` (0 评论)
-  - https://github.com/esploro-group/regulog/issues/86
-- [Help Wanted] Cap. 115A Specified Talent & Capital Scheme Two-Tier Visa Fees (26 — `DUCKJAIII/hk-rules-mcp` (3 评论)
-  - https://github.com/DUCKJAIII/hk-rules-mcp/issues/200
-- [UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat — `hasan2733/panic-support-website` (0 评论)
-  - https://github.com/hasan2733/panic-support-website/issues/200
-- fix: write three values per keypoint when 0 0 marks a missing point — `lehuuchinh/labelint-rust` (0 评论)
-  - https://github.com/lehuuchinh/labelint-rust/issues/200
+- A docs page can teach a stigmer command or flag that no longer exists, and every — `stigmer/stigmer` (0 评论)
+  - https://github.com/stigmer/stigmer/issues/4043
+- 🐛 3 test failure(s) in Coverage Suite run #5658 — `kubestellar/console` (1 评论)
+  - https://github.com/kubestellar/console/issues/26402
+- Add Playwright web-app smoke tests — `Maestro-Mason/agentopolis` (0 评论)
+  - https://github.com/Maestro-Mason/agentopolis/issues/5
+- Add experiment matrix execution and comparison — `Maestro-Mason/agentopolis` (0 评论)
+  - https://github.com/Maestro-Mason/agentopolis/issues/3
+- Native speakers wanted: check the README translations — `odnudev/odnu` (0 评论)
+  - https://github.com/odnudev/odnu/issues/85
+- Add PowerShell tab completion for the downy CLI — `konik-yt/downy` (0 评论)
+  - https://github.com/konik-yt/downy/issues/45
+- [sec-check] crane digest registry host unvalidated: containerImages entries with — `kubestellar/console-kb` (0 评论)
+  - https://github.com/kubestellar/console-kb/issues/4414
+- [Doc📝] Document the behavior of MappedFile::rename_to_delete on DefaultMappedFil — `mxsm/rocketmq-rust` (0 评论)
+  - https://github.com/mxsm/rocketmq-rust/issues/15678
+- [Doc📝] Explain when TransportClient reuses the selected NameServer — `mxsm/rocketmq-rust` (0 评论)
+  - https://github.com/mxsm/rocketmq-rust/issues/15677
+- Preserve a newer text request when push-to-talk permission fails late — `study8677/open-gpt-live` (0 评论)
+  - https://github.com/study8677/open-gpt-live/issues/52
+- False alarm: import alias defined in tsconfig.json paths — `manhnv-vnext/authwarden` (0 评论)
+  - https://github.com/manhnv-vnext/authwarden/issues/37
+- Try mining on arm64, for example a Raspberry Pi — `Rotograph/kickdropfarmer` (0 评论)
+  - https://github.com/Rotograph/kickdropfarmer/issues/8
 
 ---
 
