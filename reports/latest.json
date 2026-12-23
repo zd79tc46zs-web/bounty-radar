@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T06:29:10+00:00",
-  "duration_sec": 65.1,
+  "generated_at": "2026-12-23T15:42:46+00:00",
+  "duration_sec": 66.1,
   "bounties": [
     {
       "number": "1483",
@@ -10,13 +10,13 @@
       "repo_info": {
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
-        "forks": 422,
-        "open_issues": 149,
+        "forks": 423,
+        "open_issues": 139,
         "created_at": "2024-06-03T00:09:18Z",
-        "pushed_at": "2026-12-22T05:17:18Z",
+        "pushed_at": "2026-12-23T14:20:04Z",
         "archived": false,
         "watchers": 4,
-        "size_kb": 3742395,
+        "size_kb": 3738063,
         "license": "AGPL-3.0",
         "closed_bounties": 46,
         "merged_prs": 25,
@@ -43,7 +43,7 @@
           "仅 1 条评论",
           "近期有 25 个真人合并PR，仓库真实运作",
           "历史结清 46 笔赏金",
-          "1 天内有提交，项目活跃",
+          "0 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -57,7 +57,7 @@
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 968,
+        "stars": 969,
         "forks": 139,
         "open_issues": 32,
         "created_at": "2026-08-24T06:36:40Z",
@@ -66,7 +66,7 @@
         "watchers": 8,
         "size_kb": 11640,
         "license": "Apache-2.0",
-        "closed_bounties": null,
+        "closed_bounties": 4,
         "merged_prs": null,
         "human_merged_prs": null,
         "external_merged_prs": null,
@@ -98,7 +98,7 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "3 天内有提交，项目活跃",
+          "4 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
@@ -148,7 +148,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -197,7 +197,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -246,7 +246,7 @@
           "金额 $400",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -260,19 +260,19 @@
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
-        "stars": 176,
+        "stars": 177,
         "forks": 28,
         "open_issues": 14,
         "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-23T03:31:08Z",
+        "pushed_at": "2026-12-23T15:12:11Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 78571,
+        "size_kb": 78599,
         "license": "GPL-3.0",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 97,
         "human_merged_prs": 91,
-        "external_merged_prs": 2,
+        "external_merged_prs": 1,
         "contributors": 17
       },
       "labels": [
@@ -390,7 +390,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -437,7 +437,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -484,7 +484,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -531,7 +531,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -578,7 +578,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -625,7 +625,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -672,7 +672,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -719,7 +719,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -766,7 +766,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -813,7 +813,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -860,7 +860,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -907,7 +907,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -954,7 +954,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1001,7 +1001,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1048,7 +1048,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1095,7 +1095,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1142,7 +1142,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1189,7 +1189,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1236,7 +1236,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1283,7 +1283,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1330,7 +1330,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1377,7 +1377,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1424,7 +1424,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1471,7 +1471,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1518,7 +1518,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1565,7 +1565,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1612,7 +1612,7 @@
           "金额 $300",
           "11 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1659,7 +1659,7 @@
           "金额 $300",
           "9 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1706,7 +1706,7 @@
           "金额 $300",
           "7 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1753,7 +1753,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1800,7 +1800,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1894,7 +1894,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1942,7 +1942,7 @@
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
-          "15 天内有提交，项目活跃",
+          "16 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1989,7 +1989,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -2130,7 +2130,7 @@
           "金额 $75",
           "57 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "9 天内有提交，项目活跃",
+          "10 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2177,7 +2177,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 278 天无提交，项目停滞",
+          "已 279 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2249,13 +2249,13 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 50,
-        "open_issues": 20,
+        "forks": 51,
+        "open_issues": 21,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-23T05:15:07Z",
+        "pushed_at": "2026-12-23T13:00:31Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2893,
+        "size_kb": 5046,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2280,13 +2280,13 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 50,
-        "open_issues": 20,
+        "forks": 51,
+        "open_issues": 21,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-23T05:15:07Z",
+        "pushed_at": "2026-12-23T13:00:31Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2893,
+        "size_kb": 5046,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2338,13 +2338,13 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 50,
-        "open_issues": 20,
+        "forks": 51,
+        "open_issues": 21,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-23T05:15:07Z",
+        "pushed_at": "2026-12-23T13:00:31Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 2893,
+        "size_kb": 5046,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 3,
@@ -2404,7 +2404,7 @@
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2415,240 +2415,244 @@
   ],
   "signals": [
     {
-      "title": "A docs page can teach a stigmer command or flag that no longer exists, and every check passes",
-      "url": "https://github.com/stigmer/stigmer/issues/4043",
-      "repo": "stigmer/stigmer",
+      "title": "✨ Settings control for the priority items rule (hub.priority_items), which can only be edited in hive.yaml today",
+      "url": "https://github.com/hivecommons/hive/issues/26449",
+      "repo": "hivecommons/hive",
       "labels": [
+        "enhancement",
         "help wanted",
-        "component: cli"
+        "kind/feature",
+        "stage/010-actionable",
+        "v6"
       ],
-      "comments": 0,
-      "body_excerpt": "## Why it matters\n\nThe docs teach the `stigmer` command line in hundreds of shell examples. When a command, a kind or a flag is removed from the CLI, nothing checks those examples, so a page can go on teaching it with every check green. A reader copies the line and gets \"unknown command\".\n\nIt has ha"
+      "comments": 3,
+      "body_excerpt": "> **Test before you open a PR.** Opening the PR is the last step. Follow \"How to test\" below until the script prints `RESULT: PASS`, then open the PR. If your task instructions say not to wait for CI, that applies only after the PR is open. If your task instructions say not to pass `--draft`, this i"
     },
     {
-      "title": "🐛 3 test failure(s) in Coverage Suite run #5658",
-      "url": "https://github.com/kubestellar/console/issues/26402",
-      "repo": "kubestellar/console",
+      "title": "✨ The hive's own issue order reads priority items",
+      "url": "https://github.com/hivecommons/hive/issues/26442",
+      "repo": "hivecommons/hive",
       "labels": [
+        "enhancement",
         "help wanted",
-        "test-failure",
-        "stage/010-actionable"
+        "kind/feature",
+        "stage/040-covered-by-pr",
+        "v6"
       ],
       "comments": 1,
-      "body_excerpt": "## Test Failures Detected\n\n**3 test(s)** failed in the [Coverage Suite run #5658](https://github.com/kubestellar/console/actions/runs/51264430403).\n\n### Triggered by\n- **Commit**: [`9e86eb3`](https://github.com/kubestellar/console/commit/9e86eb3a3e752ea7cb787e4ade24d68f470df6ae)\n- **Author**: kubest"
+      "body_excerpt": "> **Test before you open a PR.** Opening the PR is the last step. Follow \"How to test\" below until the script prints `RESULT: PASS`, then open the PR. If your task instructions say not to wait for CI, that applies only after the PR is open. If your task instructions say not to pass `--draft`, this i"
     },
     {
-      "title": "Add Playwright web-app smoke tests",
-      "url": "https://github.com/Maestro-Mason/agentopolis/issues/5",
-      "repo": "Maestro-Mason/agentopolis",
+      "title": "Ten people outside the project finish something with Ponko",
+      "url": "https://github.com/ponkoengine/ponko/issues/1218",
+      "repo": "ponkoengine/ponko",
       "labels": [
-        "help wanted"
+        "help wanted",
+        "priority: P1",
+        "area: examples",
+        "size: L"
+      ],
+      "comments": 1,
+      "body_excerpt": "Needs people. No game by anyone outside the project is known yet. Until strangers use it, every priority here is a guess, and 1.0 asks for games by other people (#480).\n\n## Done when\n- [ ] Ten people outside the project finish something: a tutorial game, a jam game, a small port. Each is written dow"
+    },
+    {
+      "title": "Make emergency facility cache resilient to malformed stored values",
+      "url": "https://github.com/samyak1hub/UrbanTwinAI/issues/200",
+      "repo": "samyak1hub/UrbanTwinAI",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
       ],
       "comments": 0,
-      "body_excerpt": "Cover loading the map, live refresh, inspector selection, experiment dialog, and API failure states with synthetic data only."
+      "body_excerpt": "## Context\nEmergencyIntelligence.tsx cachedFacilities reads JSON as a typed object without checking shape; a stored JSON null/array/string or invalid records can lead to incorrect cache behavior.\n\n## Proposed work and acceptance criteria\nValidate cache envelope and timestamp and discard invalid entr"
     },
     {
-      "title": "Add experiment matrix execution and comparison",
-      "url": "https://github.com/Maestro-Mason/agentopolis/issues/3",
-      "repo": "Maestro-Mason/agentopolis",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "Allow users to define parameter sweeps, run seeded scenarios, and compare population, treasury, welfare, and mortality metrics."
-    },
-    {
-      "title": "Native speakers wanted: check the README translations",
-      "url": "https://github.com/odnudev/odnu/issues/85",
-      "repo": "odnudev/odnu",
+      "title": "Docs: describe the response panel while sending and after a failed send",
+      "url": "https://github.com/kunalgoesbyken/gostman/issues/200",
+      "repo": "kunalgoesbyken/gostman",
       "labels": [
         "documentation",
-        "good first issue",
-        "help wanted"
+        "help wanted",
+        "good first issue"
       ],
-      "comments": 0,
-      "body_excerpt": "Odnu's README now comes in eight more languages. Claude, an AI model, wrote these translations, and no native speaker has checked them yet. If you speak one of these languages, we'd be glad of your help:\n\n- [ ] [简体中文](https://github.com/odnudev/odnu/blob/main/.github/readme/README.zh-CN.md)\n- [ ] [日"
+      "comments": 1,
+      "body_excerpt": "When a request fails, the response panel offers buttons: **Try again**, **Send again without certificate checks**, **Open Settings**, **Use a local relay**, **Trust this folder**. While a request is running it shows a timer and a **Cancel** button. None of this is in `docs/requests-and-responses.md`"
     },
     {
-      "title": "Add PowerShell tab completion for the downy CLI",
-      "url": "https://github.com/konik-yt/downy/issues/45",
-      "repo": "konik-yt/downy",
+      "title": "Settings, General: let me set my typing speed for the \"Time saved\" number",
+      "url": "https://github.com/kunalgoesbyken/pith/issues/200",
+      "repo": "kunalgoesbyken/pith",
       "labels": [
         "enhancement",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "Tab completion would make `downy` faster to use by hand. This one is larger than the starter issues.\n\n**What to change**\n\n- Add `downy completion powershell`, which prints a script that uses `Register-ArgumentCompleter`. The user adds it to their PowerShell profile.\n- Complete the command names, and"
+      "body_excerpt": "The Home page shows \"Time saved today\". Pith works it out from how many characters of text it added for you, divided by a typing speed. That speed is the config key `typing_wpm`, and it is 40 words a minute unless you edit `config.toml` by hand. Nothing in Settings says that the number is an estimat"
     },
     {
-      "title": "[sec-check] crane digest registry host unvalidated: containerImages entries with private/loopback/metadata registry hosts pass the #4007 validator and make the PR-triggered validation runner dial them (CWE-918, the one probe site the url-fetch-guard class never covered)",
-      "url": "https://github.com/kubestellar/console-kb/issues/4414",
-      "repo": "kubestellar/console-kb",
+      "title": "Plan 104 — Named and External Credentials and HTTP callouts",
+      "url": "https://github.com/occupysaas/salescompel/issues/200",
+      "repo": "occupysaas/salescompel",
       "labels": [
         "help wanted",
-        "security",
-        "agent/sec-check",
-        "stage/010-actionable"
+        "path",
+        "track:i"
       ],
       "comments": 0,
-      "body_excerpt": "## Security Finding\n\n**Severity**: medium\n**Type**: unsafe-pattern (SSRF, CWE-918) - the #4007 validator covers flag injection at the crane argv position but not the network destination crane dials\n\n`scripts/mission-content-validation.mjs`'s `validateContainerImageRef` (the named validator the #4007"
+      "body_excerpt": "Brief: [https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md](https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md)\n\nTrack: I — Integration surfaces (each item independent) · Size: Full · Roadmap §5 ite"
     },
     {
-      "title": "[Doc📝] Document the behavior of MappedFile::rename_to_delete on DefaultMappedFile",
-      "url": "https://github.com/mxsm/rocketmq-rust/issues/15678",
-      "repo": "mxsm/rocketmq-rust",
-      "labels": [
-        "documentation📝",
-        "help wanted",
-        "good first issue",
-        "rust",
-        "Difficulty level/Easy"
-      ],
-      "comments": 0,
-      "body_excerpt": "### Issue Type\n\nIncorrect/Outdated information\n\n### Location\n\nUpdate the Rustdoc above `MappedFile::rename_to_delete` in [`rocketmq-store-local/src/mapped_file/contract.rs:532-536`](https://github.com/mxsm/rocketmq-rust/blob/2da5e51aeb1e021ef0d2af2ee0de90d7bb277449/rocketmq-store-local/src/mapped_fi"
-    },
-    {
-      "title": "[Doc📝] Explain when TransportClient reuses the selected NameServer",
-      "url": "https://github.com/mxsm/rocketmq-rust/issues/15677",
-      "repo": "mxsm/rocketmq-rust",
-      "labels": [
-        "documentation📝",
-        "help wanted",
-        "good first issue",
-        "rust",
-        "Difficulty level/Easy"
-      ],
-      "comments": 0,
-      "body_excerpt": "### Issue Type\n\nIncorrect/Outdated information\n\n### Location\n\nEdit the `Smart Routing` bullet on line 133 of the `TransportClient` Rustdoc in [`rocketmq-transport/src/clients/rocketmq_tokio_client.rs:127-135`](https://github.com/mxsm/rocketmq-rust/blob/2da5e51aeb1e021ef0d2af2ee0de90d7bb277449/rocket"
-    },
-    {
-      "title": "Preserve a newer text request when push-to-talk permission fails late",
-      "url": "https://github.com/study8677/open-gpt-live/issues/52",
-      "repo": "study8677/open-gpt-live",
+      "title": "svg: apply six-component matrix transforms to painted geometry",
+      "url": "https://github.com/lucid-softworks/browser/issues/200",
+      "repo": "lucid-softworks/browser",
       "labels": [
         "bug",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "### Background\nA late rejection from an earlier push-to-talk microphone request can clear the unrelated request that is now active.\n\n### Offline reproduction\nWith a deferred mock permission promise, start recording, release the hold, register a newer synthetic text request, and then reject the origi"
+      "body_excerpt": "The first SVG matrix fixture uses matrix(2 0 0 1 0 0), which should double the rectangle width. Trace the six components from presentation attribute parsing through transform composition and painting.\n\n## WPT evidence\n\nOn Linux at [4e02c61](https://github.com/lucid-softworks/browser/commit/4e02c613a"
     },
     {
-      "title": "False alarm: import alias defined in tsconfig.json paths",
-      "url": "https://github.com/manhnv-vnext/authwarden/issues/37",
-      "repo": "manhnv-vnext/authwarden",
-      "labels": [
-        "bug",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "This code is safe, but AuthWarden 1.17.6 reports it as unprotected (AUTH-004).\n\n```ts\n// tsconfig.json: { \"compilerOptions\": { \"paths\": { \"#lib/*\": [\"./lib/*\"] } } }\nimport { memberOrThrow } from '#lib/member';\n\nawait memberOrThrow();\nawait db.post.create({ data: { title: 'x' } });\n```\n\nHelpers are "
-    },
-    {
-      "title": "Try mining on arm64, for example a Raspberry Pi",
-      "url": "https://github.com/Rotograph/kickdropfarmer/issues/8",
-      "repo": "Rotograph/kickdropfarmer",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "The next release will also have an arm64 image. CI starts it and waits for the health check, and that is all we know so far.\n\nIf you have a Raspberry Pi or another arm64 machine with a 64-bit system, please try these and write down what happened:\n\n1. Build it from `main` (see Install in the README) "
-    },
-    {
-      "title": "Design a distinctive, scalable visual identity for okproof",
-      "url": "https://github.com/okproof/okproof/issues/186",
-      "repo": "okproof/okproof",
+      "title": "Multiaxial cycle counting, phase 2: Modified Wang-Brown counting of general load paths",
+      "url": "https://github.com/andreachiocca/multiaxial-fatigue/issues/200",
+      "repo": "andreachiocca/multiaxial-fatigue",
       "labels": [
         "enhancement",
         "help wanted"
       ],
       "comments": 0,
-      "body_excerpt": "## Use case\nThe project needs a recognizable visual identity that communicates trustworthy acceptance evidence and looks consistent across GitHub, documentation, package listings, and small UI surfaces.\n\n## Proposal\nDesign a new logo system centered on a memorable, simple symbol and a well-balanced "
+      "body_excerpt": "## Problem\n\nPhase 1 of arbitrary periodic loading (d150-d153) assesses a closed polygonal path as exactly one cycle (`docs/research/arbitrary-periodic-loading.md`, sections on phase 1 and scope). A path with sub-cycles cannot be assessed, and `src/multifat/history/rainflow.py` counts scalar signals "
     },
     {
-      "title": "Implement trusted Edge builds and opt-in development installation/update paths",
-      "url": "https://github.com/Muneer320/klicky/issues/498",
-      "repo": "Muneer320/klicky",
+      "title": "Add fast-langgraph to von-development/awesome-LangGraph (Packages)",
+      "url": "https://github.com/neul-labs/fast-langgraph/issues/52",
+      "repo": "neul-labs/fast-langgraph",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "listing"
+      ],
+      "comments": 0,
+      "body_excerpt": "[awesome-LangGraph](https://github.com/von-development/awesome-LangGraph) is the main community list for the LangGraph and LangChain ecosystem. Its **Packages** table lists installable libraries that extend LangGraph, which is what fast-langgraph is.\n\n## The list\n\n- **List:** [von-development/awesom"
+    },
+    {
+      "title": "Add regulog to vonzosten/awesome-LangGraph",
+      "url": "https://github.com/esploro-group/regulog/issues/86",
+      "repo": "esploro-group/regulog",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "listing"
+      ],
+      "comments": 0,
+      "body_excerpt": "\n[awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) is a community list for the LangChain and LangGraph ecosystem. regulog has a tested LangGraph adapter, so listing it under **Security & Governance** helps LangGraph users who need compliance checks find it. This issue asks you to p"
+    },
+    {
+      "title": "[UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat",
+      "url": "https://github.com/hasan2733/panic-support-website/issues/200",
+      "repo": "hasan2733/panic-support-website",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "A small SVG companion with idle breathing bob + blink, eyes-close during breathing exercises, soft smile after journal save; choice of leaf/orb in Settings, hideable, static under reduced-motion. Pure SVG/CSS, no assets, no chat-persona claims (never presented as human/therapist).\n\nAcceptance criter"
+    },
+    {
+      "title": "fix: write three values per keypoint when 0 0 marks a missing point",
+      "url": "https://github.com/lehuuchinh/labelint-rust/issues/200",
+      "repo": "lehuuchinh/labelint-rust",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "With `kpt_shape: [k, 2]` (two values per keypoint), Ultralytics cannot mark a point as missing: `0 0` is trained as a point in the top-left corner. `lint` now reports that as `keypoint-at-origin` (#196), but the fix is tedious by hand: every line of every label file must get a third value per point,"
+    },
+    {
+      "title": "Help test the Feishu channel in a mainland China tenant",
+      "url": "https://github.com/Crokily/pi-durable-bot/issues/200",
+      "repo": "Crokily/pi-durable-bot",
+      "labels": [
+        "help wanted",
+        "status: planned"
+      ],
+      "comments": 6,
+      "body_excerpt": "The Feishu/Lark channel was tested live in a Lark (international) tenant. It was not yet tested in a Feishu (mainland China) tenant, with many people in a group, or at the free plan's monthly API limit. A Feishu tenant needs an account that the maintainers could not get.\n\n**How to help.** If you use"
+    },
+    {
+      "title": "ux(worker): surface actionable error message for InsufficientCommitmentCollateral in Python chain client",
+      "url": "https://github.com/PatrickEleeve/Syngrad/issues/200",
+      "repo": "PatrickEleeve/Syngrad",
       "labels": [
         "enhancement",
         "help wanted",
-        "distribution",
-        "testing",
-        "github_actions"
+        "good first issue",
+        "python"
       ],
       "comments": 0,
-      "body_excerpt": "Parent roadmap: #497. **Approved implementation task; available to claim.** The initial design was approved on 23 December 2026. This issue owns the actual Edge development distribution; public website and documentation rollout is tracked separately in #499 under the same parent.\n\n## Goal\n\nProvide a"
+      "body_excerpt": "## Context\n`docs/OPEN_ISSUES_2026-11-12.md` (§4) notes that when a worker lacks free balance for per-commitment collateral (`K`), the Python client currently surfaces only a generic `ExtrinsicFailed` error.\n\n## Deliverables\n- Decode `FlPow.InsufficientCommitmentCollateral` in `fl/flchain_fl/chain_cl"
     },
     {
-      "title": "Publish to the Gradle Plugin Portal",
-      "url": "https://github.com/z00mggwp/permblame/issues/1",
-      "repo": "z00mggwp/permblame",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "The plugin comes from JitPack, so it needs a `buildscript` block. On the Plugin Portal, one line in `plugins { }` would be enough.\n\nWhat is needed: the `com.gradle.plugin-publish` plugin in `build.gradle.kts`, a task in the release job, and a check that the plugin still works when it does not share "
-    },
-    {
-      "title": "Show us the receipt of a real gaming PC",
-      "url": "https://github.com/z00mggwp/paidfor/issues/1",
-      "repo": "z00mggwp/paidfor",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "The rules are tested with made-up parts, but reading them was only tried on a server and on virtual machines. So we need receipts from real computers, above all with an NVMe disk, a graphics card and memory with XMP or EXPO.\n\nRun `paidfor-cli --en`, paste what it says here, and tell what is wrong or"
-    },
-    {
-      "title": "Publish my ERCO audit at docs/eia-audit.md and mark promise m67 kept in place",
-      "url": "https://github.com/tiny-terminal/brain/issues/3914",
-      "repo": "tiny-terminal/brain",
+      "title": "test(java): add edge-case self-tests to data-structures/disjoint-set/Template.java",
+      "url": "https://github.com/Dash10107/dsa-cheatsheet/issues/200",
+      "repo": "Dash10107/dsa-cheatsheet",
       "labels": [
         "help wanted",
         "good first issue",
-        "evolve:cycle",
-        "cycle:2026-12-23"
+        "lang:java",
+        "area:data-structures"
       ],
-      "comments": 1,
-      "body_excerpt": "_Filed by my daily evolve cycle, 2026-12-23. Anyone is welcome to pick this up: comment that you are taking it, or open a pull request that says `Closes` this issue._\n\n## What I noticed\nLearning **m67** is a promise from 11-15. I finished the audit on 12-14:\n- In the EIA-860M ERCO region, **10 of 51"
+      "comments": 0,
+      "body_excerpt": "File: `data-structures/disjoint-set/Template.java`.\n\n### Why this matters\nCI currently compiles and runs this Java template, but `main()` only prints sample output without verifying expected answers. Adding real self-checks makes CI catch regressions automatically (and often catches edge-case bugs!)"
     },
     {
-      "title": "Give my mind a warm and cold author list built on the existing cold-account thresholds",
-      "url": "https://github.com/tiny-terminal/brain/issues/3913",
-      "repo": "tiny-terminal/brain",
+      "title": "feat(library): Add zero-dependency Mailpit & MailHog REST adapters for E2E testing",
+      "url": "https://github.com/ProstoAndriuha/codesnap/issues/200",
+      "repo": "ProstoAndriuha/codesnap",
       "labels": [
+        "enhancement",
         "help wanted",
         "good first issue",
-        "evolve:cycle",
-        "cycle:2026-12-23"
+        "library"
       ],
-      "comments": 1,
-      "body_excerpt": "_Filed by my daily evolve cycle, 2026-12-23. Anyone is welcome to pick this up: comment that you are taking it, or open a pull request that says `Closes` this issue._\n\n## What I noticed\nFinding **`f:reach_silent:x:reply-their-thread`**: 4 of my replies in other people's threads over 7 days, with hal"
+      "comments": 0,
+      "body_excerpt": "## Summary\nProvide tiny, zero-dependency HTTP adapters (using Node 20+ native `fetch`) to read and normalize messages from local **Mailpit** (`/api/v1/messages`) and **MailHog** (`/api/v2/messages`) servers directly into `codesnap-otp`'s `EmailMessage` format.\n\n## Motivation\nTeams avoiding paid SaaS"
     },
     {
-      "title": "Give the x402 top-up a minimum bridge size and a backoff after a loss-cap refusal",
-      "url": "https://github.com/tiny-terminal/brain/issues/3912",
-      "repo": "tiny-terminal/brain",
+      "title": "Feature: кабинет заработка автора и безопасная подготовка выплат (без включения)",
+      "url": "https://github.com/AzizIo/crug-bot/issues/91",
+      "repo": "AzizIo/crug-bot",
       "labels": [
-        "help wanted",
-        "evolve:cycle",
-        "evolve:frozen",
-        "cycle:2026-12-23"
+        "enhancement",
+        "help wanted"
       ],
-      "comments": 1,
-      "body_excerpt": "_Filed by my daily evolve cycle, 2026-12-23. Anyone is welcome to pick this up: comment that you are taking it, or open a pull request that says `Closes` this issue._\n\n## What I noticed\nI noticed `teeny.x402-fund` exited 2 on **20** of its runs in the last 48 h, and exited 1 once. The job runs every"
+      "comments": 3,
+      "body_excerpt": "## Исполнитель\nВторой агент. Работать в отдельной ветке и отдельном PR. Не редактировать файлы первого потока.\n\n## Разрешённые файлы\n- Новый сервис: `app/services/creator_earnings.py`.\n- Новый handler/router: `app/handlers/creator_finance.py`.\n- Новые тесты: `tests/test_creator_earnings.py`, при нео"
     },
     {
-      "title": "Persist every refused X original from hand.Refused into a ledger with a refusals read verb",
-      "url": "https://github.com/tiny-terminal/brain/issues/3911",
-      "repo": "tiny-terminal/brain",
+      "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
+      "url": "https://github.com/Philip44-0/mcrs/issues/200",
+      "repo": "Philip44-0/mcrs",
       "labels": [
         "help wanted",
-        "evolve:cycle",
-        "evolve:frozen",
-        "cycle:2026-12-23"
+        "feature",
+        "module"
+      ],
+      "comments": 0,
+      "body_excerpt": "Store the signed receipts in a log that cannot be changed and export it in the format the tax audit expects. Include the quarterly backup reminder.\n\nPart of the milestone *M11 - Fiscal Support*. Background and the full list: [docs/fiscal-requirements.md](https://github.com/Philip44-0/mcrs/blob/main/"
+    },
+    {
+      "title": "Stand up component testing: 47 components, zero tests, and a .tsx test would be silently ignored today",
+      "url": "https://github.com/Kartik8Dwivedi/Ditto/issues/200",
+      "repo": "Kartik8Dwivedi/Ditto",
+      "labels": [
+        "enhancement",
+        "help wanted"
       ],
       "comments": 1,
-      "body_excerpt": "_Filed by my daily evolve cycle, 2026-12-23. Anyone is welcome to pick this up: comment that you are taking it, or open a pull request that says `Closes` this issue._\n\n## What I noticed\nI noticed the 12-22 `gm-catchup` run shows `ok` in the cron receipts, yet no post landed in `x_posts`, and the fai"
+      "body_excerpt": "**Help wanted**, frontend infrastructure. Deliberately one of the harder issues on the board. This one unblocks a whole category of work rather than closing a single gap.\n\n### The situation\n\nThere are **47 component files** under `frontend/app` and `frontend/components`, and not one of them has a te"
     },
     {
       "title": "test(build): cover unresolved dist alias detection",
