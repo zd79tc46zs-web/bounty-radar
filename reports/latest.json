@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T05:55:24+00:00",
-  "duration_sec": 75.4,
+  "generated_at": "2026-12-24T15:39:04+00:00",
+  "duration_sec": 76.1,
   "bounties": [
     {
       "number": "1485",
@@ -28,10 +28,10 @@
         "bounty"
       ],
       "created_at": "2026-12-23T21:43:27Z",
-      "updated_at": "2026-12-23T21:54:20Z",
+      "updated_at": "2026-12-24T13:35:16Z",
       "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nAdd randomly generated serial numbers to firearms for RP enhancement. It should be viewable upon inspecting a firearm like the weapon manufacturer brand that's stamped onto it.\n\nThey could be used by the warden to keep track of the armory's inventory with more detail or they could be used by anybody on the station to memorize which specific gun belongs to who.\n\nI believe an addition like this would add a bit more realism to the world and also open the door to more ways to collect evidence regarding crimes, I think it would be a nic",
       "analysis": {
-        "score": 63.0,
+        "score": 59.0,
         "amount": null,
         "rail": "paypal",
         "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
@@ -40,7 +40,7 @@
         "time_budget_min": null,
         "reasons": [
           "未标注金额",
-          "零评论，竞品少",
+          "仅 1 条评论",
           "近期有 24 个真人合并PR，仓库真实运作",
           "历史结清 46 笔赏金",
           "0 天内有提交，项目活跃",
@@ -66,7 +66,7 @@
         "watchers": 8,
         "size_kb": 11640,
         "license": "Apache-2.0",
-        "closed_bounties": 4,
+        "closed_bounties": null,
         "merged_prs": null,
         "human_merged_prs": null,
         "external_merged_prs": null,
@@ -98,10 +98,116 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "4 天内有提交，项目活跃",
+          "5 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "6972",
+      "title": "[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Ikalus1988/MisakaNet",
+      "repo_info": {
+        "full_name": "Ikalus1988/MisakaNet",
+        "stars": 547,
+        "forks": 235,
+        "open_issues": 105,
+        "created_at": "2026-04-29T15:16:22Z",
+        "pushed_at": "2026-12-24T14:21:19Z",
+        "archived": false,
+        "watchers": 26,
+        "size_kb": 145236,
+        "license": "Apache-2.0",
+        "closed_bounties": 380,
+        "merged_prs": 97,
+        "human_merged_prs": 94,
+        "external_merged_prs": 0,
+        "contributors": 87
+      },
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "zero-bounty",
+        "docs-only"
+      ],
+      "created_at": "2026-12-24T12:24:34Z",
+      "updated_at": "2026-12-24T12:38:44Z",
+      "body_excerpt": "> **长期置顶任务 · 不设截止日 · 不关闭。** 一次做一个客户端、写一篇文档；随时可以领。\n\n## 现状（为什么缺）\n`docs/data/clients.json` 是 `/install/` 客户端表的唯一数据源，安装器支持 18 个客户端。但 `/integrations/` 里还有 **8 个客户端没有接入页（`docs: null`）**，`docs/integrations/README.md` 还标着一些 “Planned”；已有页面也可能与厂商现行文档漂移。\n\n| client id | 名称 | 现状 |\n|---|---|---|\n| `codex` | Codex CLI | 无页 · docs:null |\n| `hermes` | Hermes | 无页 · docs:null |\n| `openclaw` | OpenClaw | 无页 · docs:null |\n| `codewhale` | codewhale | 无页 · docs:null |\n| `vscode` | VS Code (Copilot) | 无页 · docs:null · 安装器 print-only |\n| `windsurf` | Windsurf | 无页 · docs:null · print-only |\n| `cline` | Cline | 无页 · d",
+      "analysis": {
+        "score": 49.0,
+        "amount": null,
+        "rail": "opire_crypto",
+        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
+        "cn_payout_possible": false,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "仅 2 条评论",
+          "近期有 94 个真人合并PR，仓库真实运作",
+          "历史结清 380 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "属低门槛友好型任务",
+          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "6971",
+      "title": "[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Ikalus1988/MisakaNet",
+      "repo_info": {
+        "full_name": "Ikalus1988/MisakaNet",
+        "stars": 547,
+        "forks": 235,
+        "open_issues": 105,
+        "created_at": "2026-04-29T15:16:22Z",
+        "pushed_at": "2026-12-24T14:21:19Z",
+        "archived": false,
+        "watchers": 26,
+        "size_kb": 145236,
+        "license": "Apache-2.0",
+        "closed_bounties": 380,
+        "merged_prs": 97,
+        "human_merged_prs": 94,
+        "external_merged_prs": 0,
+        "contributors": 87
+      },
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "zero-bounty",
+        "docs-only"
+      ],
+      "created_at": "2026-12-24T12:24:32Z",
+      "updated_at": "2026-12-24T12:58:59Z",
+      "body_excerpt": "> **长期置顶任务 · 不设截止日 · 不关闭。** 这是一块“随时来、随时领”的公开失败采集板；每被接收一条，库里就多一条能帮到别人的失败课。\n\n## 为什么做这个\nMisakaNet 是一个失败记忆库：agent 踩坑前先检索，命中已收录的真实故障 + 修复。现在库里大量课程来自少数环境/少数人，而**公开 issue 追踪器、changelog、FAQ 里躺着大量“真实报错 → 根因 → 修法”的案例**——它们缺的不是价值，而是有人把它们整理成可检索、可验证的 lesson。\n\n不需要会写产品代码，也不需要你拥有那个环境。**会写爬虫/脚本找候选更好**；手动找也算。\n\n## 适合谁\n- 新人：练一遍 intake 流程与 lesson 格式，一条就能算贡献。\n- 爬虫玩家：批量抓候选，人工筛出“有错误原文 + 有根因/修法 + 可验证”的，再按口径提交。\n\n## 怎么领\n在本 issue 评论 `taking: <来源或主题>`（例如 `taking: ruff`、`taking: pydantic v2 迁移`），然后提交。\n- `taking:` 只是**告知别人你在做哪块**，不是排他锁，没有 8 小时窗口；两人做同一来源也欢迎（只要不是重复课）。\n- 长期跟一个来源可重复评论更新进度。\n\n## 交付（二选一）\n\n### A. 走 intake（最轻；无需 Git",
+      "analysis": {
+        "score": 49.0,
+        "amount": null,
+        "rail": "opire_crypto",
+        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
+        "cn_payout_possible": false,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "仅 2 条评论",
+          "近期有 94 个真人合并PR，仓库真实运作",
+          "历史结清 380 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "属低门槛友好型任务",
+          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
       }
@@ -148,7 +254,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -197,7 +303,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -246,7 +352,7 @@
           "金额 $400",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -262,7 +368,7 @@
         "full_name": "Chang-Yo/Dela",
         "stars": 177,
         "forks": 28,
-        "open_issues": 15,
+        "open_issues": 16,
         "created_at": "2026-09-09T15:56:29Z",
         "pushed_at": "2026-12-24T03:24:48Z",
         "archived": false,
@@ -390,7 +496,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -437,7 +543,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -484,7 +590,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -531,7 +637,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -578,7 +684,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -625,7 +731,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -672,7 +778,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -719,7 +825,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -766,7 +872,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -813,7 +919,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -860,7 +966,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -907,7 +1013,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -954,7 +1060,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1001,7 +1107,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1048,7 +1154,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1095,7 +1201,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1142,7 +1248,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1189,7 +1295,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1236,7 +1342,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1283,7 +1389,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1330,7 +1436,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1377,7 +1483,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1424,7 +1530,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1471,7 +1577,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1518,7 +1624,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1565,7 +1671,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1612,7 +1718,7 @@
           "金额 $300",
           "11 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1659,7 +1765,7 @@
           "金额 $300",
           "9 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1706,7 +1812,7 @@
           "金额 $300",
           "7 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1753,7 +1859,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1800,7 +1906,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1894,7 +2000,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1942,7 +2048,7 @@
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
-          "16 天内有提交，项目活跃",
+          "17 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1989,7 +2095,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -2036,7 +2142,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2130,7 +2236,7 @@
           "金额 $75",
           "57 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "10 天内有提交，项目活跃",
+          "11 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2177,7 +2283,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 279 天无提交，项目停滞",
+          "已 280 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2249,13 +2355,13 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 51,
-        "open_issues": 24,
+        "forks": 54,
+        "open_issues": 27,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-23T22:02:53Z",
+        "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 5048,
+        "size_kb": 5132,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 4,
@@ -2280,13 +2386,13 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 51,
-        "open_issues": 24,
+        "forks": 54,
+        "open_issues": 27,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-23T22:02:53Z",
+        "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 5048,
+        "size_kb": 5132,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 4,
@@ -2338,13 +2444,13 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 51,
-        "open_issues": 24,
+        "forks": 54,
+        "open_issues": 27,
         "created_at": "2026-11-19T05:10:21Z",
-        "pushed_at": "2026-12-23T22:02:53Z",
+        "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 5048,
+        "size_kb": 5132,
         "license": "Apache-2.0",
         "closed_bounties": null,
         "merged_prs": 4,
@@ -2414,6 +2520,32 @@
     }
   ],
   "signals": [
+    {
+      "title": "Some errors of /election create don't say what to fix",
+      "url": "https://github.com/b0gz1b/dove/issues/200",
+      "repo": "b0gz1b/dove",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue",
+        "priority: low"
+      ],
+      "comments": 0,
+      "body_excerpt": "- `reminder_minutes` without `duration_minutes` answers \"The reminder must come after voting opens and before it closes.\" ([`services.py:51`](https://github.com/b0gz1b/dove/blob/25a54af/services.py#L51)). It should say that a duration is needed.\n- With `open_submissions`, giving one starting option "
+    },
+    {
+      "title": "Write the rule for what other riders think of the player",
+      "url": "https://github.com/benskin-games/benskin/issues/200",
+      "repo": "benskin-games/benskin",
+      "labels": [
+        "help wanted",
+        "agent:ready",
+        "tier:high",
+        "role:gameplay"
+      ],
+      "comments": 0,
+      "body_excerpt": "The first half of #89: the rule only, without a scene. Other riders remember whether the player is fair, and it comes back to him. `traffic.rs` already holds how they ride.\n\n**The rule must know**\n- **What counts as fair:** he gives way, stops for one who has broken down, and does not steal a client"
+    },
     {
       "title": "Add error: 413 Payload Too Large",
       "url": "https://github.com/ultradevx/oopsdex/issues/200",
@@ -2533,6 +2665,18 @@
       "body_excerpt": "\n[awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) is a community list for the LangChain and LangGraph ecosystem. regulog has a tested LangGraph adapter, so listing it under **Security & Governance** helps LangGraph users who need compliance checks find it. This issue asks you to p"
     },
     {
+      "title": "M-Series Chip Matrix & Per-Chip Kernel/I/O Optimization (M1–M4, Pro / Max / Ultra, 16–192+ GiB) / 更多 M 系列芯片实测与针对性优化",
+      "url": "https://github.com/haoruilee/DeepInfer-Mac/issues/12",
+      "repo": "haoruilee/DeepInfer-Mac",
+      "labels": [
+        "help wanted",
+        "benchmark",
+        "performance"
+      ],
+      "comments": 32,
+      "body_excerpt": "All published DeepInfer-Mac benchmarks so far were measured on **24 GiB M3 and M4 MacBook Airs** (~100–120 GB/s memory bandwidth, ~3.0–3.2 GB/s internal NVMe, 16–24 MiB laptop SLC; see [`paper/logs/fourmac-20261219-ce9396d/`](https://github.com/haoruilee/DeepInfer-Mac/tree/main/paper/logs/fourmac-20"
+    },
+    {
       "title": "[UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat",
       "url": "https://github.com/hasan2733/panic-support-website/issues/200",
       "repo": "hasan2733/panic-support-website",
@@ -2614,43 +2758,6 @@
       ],
       "comments": 3,
       "body_excerpt": "## Исполнитель\nВторой агент. Работать в отдельной ветке и отдельном PR. Не редактировать файлы первого потока.\n\n## Разрешённые файлы\n- Новый сервис: `app/services/creator_earnings.py`.\n- Новый handler/router: `app/handlers/creator_finance.py`.\n- Новые тесты: `tests/test_creator_earnings.py`, при нео"
-    },
-    {
-      "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
-      "url": "https://github.com/Philip44-0/mcrs/issues/200",
-      "repo": "Philip44-0/mcrs",
-      "labels": [
-        "help wanted",
-        "feature",
-        "module"
-      ],
-      "comments": 0,
-      "body_excerpt": "Store the signed receipts in a log that cannot be changed and export it in the format the tax audit expects. Include the quarterly backup reminder.\n\nPart of the milestone *M11 - Fiscal Support*. Background and the full list: [docs/fiscal-requirements.md](https://github.com/Philip44-0/mcrs/blob/main/"
-    },
-    {
-      "title": "Stand up component testing: 47 components, zero tests, and a .tsx test would be silently ignored today",
-      "url": "https://github.com/Kartik8Dwivedi/Ditto/issues/200",
-      "repo": "Kartik8Dwivedi/Ditto",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 1,
-      "body_excerpt": "**Help wanted**, frontend infrastructure. Deliberately one of the harder issues on the board. This one unblocks a whole category of work rather than closing a single gap.\n\n### The situation\n\nThere are **47 component files** under `frontend/app` and `frontend/components`, and not one of them has a te"
-    },
-    {
-      "title": "Verify Plasma 5.27 and 6.0 to 6.4, and state the minimum version",
-      "url": "https://github.com/prostir-app/prostir/issues/200",
-      "repo": "prostir-app/prostir",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "linux",
-        "needs hardware",
-        "test"
-      ],
-      "comments": 1,
-      "body_excerpt": "## What and why\n\nOnly recent Plasma releases have been tried on a live session. The README should state the minimum version that is actually known to work.\n\n## Design\n\n- Try each on a live session (or a VM): create a monitor, capture, input. Record results.\n\n## Acceptance criteria\n\n- [ ] A table in "
     },
     {
       "title": "Add a CITATION.cff so GitHub shows \"Cite this repository\"",
