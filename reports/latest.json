@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-24T15:39:04+00:00",
-  "duration_sec": 76.1,
+  "generated_at": "2026-12-24T21:15:49+00:00",
+  "duration_sec": 69.4,
   "bounties": [
     {
       "number": "1485",
       "title": "[BOUNTY] Suggestion #1406",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
       "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
       "repo_info": {
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
@@ -43,7 +43,7 @@
           "仅 1 条评论",
           "近期有 24 个真人合并PR，仓库真实运作",
           "历史结清 46 笔赏金",
-          "0 天内有提交，项目活跃",
+          "1 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -51,13 +51,61 @@
       }
     },
     {
+      "number": "115",
+      "title": "[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with \"invali",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "digitopia376-sketch/bounty-board",
+      "repo_info": {
+        "full_name": "digitopia376-sketch/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 12,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-24T21:00:07Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 434,
+        "license": "MIT",
+        "closed_bounties": 69,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:typescript"
+      ],
+      "created_at": "2026-12-24T19:01:26Z",
+      "updated_at": "2026-12-24T19:08:03Z",
+      "body_excerpt": "Bounty: $7.47274e+51\nLanguage: TypeScript\nScore: 1.6268771784489584e+52\nLink: https://github.com/paraspell/xcm-tools/issues/2915\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 54.8,
+        "amount": 7.47274,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $7",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 69 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
       "number": "39",
       "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 970,
+        "stars": 971,
         "forks": 139,
         "open_issues": 32,
         "created_at": "2026-08-24T06:36:40Z",
@@ -109,18 +157,18 @@
     {
       "number": "6972",
       "title": "[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
       "repo": "Ikalus1988/MisakaNet",
       "repo_info": {
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 547,
         "forks": 235,
-        "open_issues": 105,
+        "open_issues": 103,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-24T14:21:19Z",
+        "pushed_at": "2026-12-24T20:17:44Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 145236,
+        "size_kb": 147383,
         "license": "Apache-2.0",
         "closed_bounties": 380,
         "merged_prs": 97,
@@ -162,18 +210,18 @@
     {
       "number": "6971",
       "title": "[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
       "repo": "Ikalus1988/MisakaNet",
       "repo_info": {
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 547,
         "forks": 235,
-        "open_issues": 105,
+        "open_issues": 103,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-24T14:21:19Z",
+        "pushed_at": "2026-12-24T20:17:44Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 145236,
+        "size_kb": 147383,
         "license": "Apache-2.0",
         "closed_bounties": 380,
         "merged_prs": 97,
@@ -215,7 +263,7 @@
     {
       "number": "6229",
       "title": "Automating Call To Action Delivery (Repo XP Report)",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -264,7 +312,7 @@
     {
       "number": "6227",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -313,7 +361,7 @@
     {
       "number": "4998",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -362,7 +410,7 @@
     {
       "number": "185",
       "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
@@ -409,7 +457,7 @@
     {
       "number": "7",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
       "repo": "ubiquity-os-storage/arbitrage-bot",
       "repo_info": {
         "full_name": "ubiquity-os-storage/arbitrage-bot",
@@ -2331,7 +2379,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 318 天无提交，项目停滞",
+          "已 319 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2355,7 +2403,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 54,
+        "forks": 55,
         "open_issues": 27,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
@@ -2386,7 +2434,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 54,
+        "forks": 55,
         "open_issues": 27,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
@@ -2421,7 +2469,7 @@
         "watchers": 0,
         "size_kb": 11,
         "license": null,
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2444,7 +2492,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 54,
+        "forks": 55,
         "open_issues": 27,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
@@ -2481,7 +2529,7 @@
         "watchers": 0,
         "size_kb": 2924,
         "license": "Apache-2.0",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2510,7 +2558,7 @@
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2520,6 +2568,29 @@
     }
   ],
   "signals": [
+    {
+      "title": "Juego nuevo: Salto de papel (plataformas)",
+      "url": "https://github.com/Bitcoindefi/stellar-game-hub/issues/20",
+      "repo": "Bitcoindefi/stellar-game-hub",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "> Plan completo para **una sola cuenta**, de punta a punta con Claude Code y el modelo Fable. Índice y reglas para trabajar en paralelo: #4.\n\n\n## Qué queremos lograr\n\nPlataformas 2D de precisión en un mundo de papel recortado. El personaje se pliega en tres formas: hoja (planea), bolita (rueda) y av"
+    },
+    {
+      "title": "[Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and too late at 96 and 192 kHz",
+      "url": "https://github.com/rawdawg-audio/rawDAWg/issues/200",
+      "repo": "rawdawg-audio/rawDAWg",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### What happened?\n\nFor very short or very high sounds, the Gate's threshold depends on the sample rate. A single-sample click opens it 4 to 5 dB below the threshold at 44.1 and 48 kHz, but needs to be 2 to 8 dB above it at 96 and 192 kHz. At 44.1 kHz a steady 8 kHz tone also opens it 4 dB too early"
+    },
     {
       "title": "Some errors of /election create don't say what to fix",
       "url": "https://github.com/b0gz1b/dove/issues/200",
@@ -2556,7 +2627,7 @@
         "new error"
       ],
       "comments": 0,
-      "body_excerpt": "These errors are missing in the handbook:\n\n```\nFailed to load resource: the server responded with a status of 413 (Payload Too Large)\nAxiosError: Request failed with status code 413\nclient intended to send too large body: 5242881 bytes\n```\n\n**What to do:** add one small text file, `handbook/errors/h"
+      "body_excerpt": "These errors are missing in the handbook:\n\n```\nFailed to load resource: the server responded with a status of 413 (Payload Too Large)\nAxiosError: Request failed with status code 413\nPOST http://localhost:8000/api/photos 413 (Payload Too Large)\nclient intended to send too large body: 5242881 bytes\n``"
     },
     {
       "title": "Ten people outside the project finish something with Ponko",
@@ -2613,9 +2684,10 @@
       "labels": [
         "help wanted",
         "path",
+        "claimed",
         "track:i"
       ],
-      "comments": 0,
+      "comments": 2,
       "body_excerpt": "Brief: [https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md](https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md)\n\nTrack: I — Integration surfaces (each item independent) · Size: Full · Roadmap §5 ite"
     },
     {
@@ -2736,41 +2808,6 @@
       "body_excerpt": "File: `data-structures/disjoint-set/Template.java`.\n\n### Why this matters\nCI currently compiles and runs this Java template, but `main()` only prints sample output without verifying expected answers. Adding real self-checks makes CI catch regressions automatically (and often catches edge-case bugs!)"
     },
     {
-      "title": "feat(library): Add zero-dependency Mailpit & MailHog REST adapters for E2E testing",
-      "url": "https://github.com/ProstoAndriuha/codesnap/issues/200",
-      "repo": "ProstoAndriuha/codesnap",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue",
-        "library"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nProvide tiny, zero-dependency HTTP adapters (using Node 20+ native `fetch`) to read and normalize messages from local **Mailpit** (`/api/v1/messages`) and **MailHog** (`/api/v2/messages`) servers directly into `codesnap-otp`'s `EmailMessage` format.\n\n## Motivation\nTeams avoiding paid SaaS"
-    },
-    {
-      "title": "Feature: кабинет заработка автора и безопасная подготовка выплат (без включения)",
-      "url": "https://github.com/AzizIo/crug-bot/issues/91",
-      "repo": "AzizIo/crug-bot",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 3,
-      "body_excerpt": "## Исполнитель\nВторой агент. Работать в отдельной ветке и отдельном PR. Не редактировать файлы первого потока.\n\n## Разрешённые файлы\n- Новый сервис: `app/services/creator_earnings.py`.\n- Новый handler/router: `app/handlers/creator_finance.py`.\n- Новые тесты: `tests/test_creator_earnings.py`, при нео"
-    },
-    {
-      "title": "Add a CITATION.cff so GitHub shows \"Cite this repository\"",
-      "url": "https://github.com/ch-bas/cctv-camera-database/issues/500",
-      "repo": "ch-bas/cctv-camera-database",
-      "labels": [
-        "documentation",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Summary\nThe README has a *Citation* section with a plain-text citation, but there's no `CITATION.cff`. With one, GitHub shows a **Cite this repository** button (APA and BibTeX), and tools such as Zenodo and Zotero pick up the metadata automatically. That matters for researchers who use the datase"
-    },
-    {
       "title": "Add MPL to punkpeye/awesome-mcp-devtools",
       "url": "https://github.com/tokenshore/mpl/issues/28",
       "repo": "tokenshore/mpl",
@@ -2881,6 +2918,18 @@
       ],
       "comments": 0,
       "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
+    },
+    {
+      "title": "corpus-repair: testdir:typeparam/issue47272.go — command exceeded time limit",
+      "url": "https://github.com/bashsharp/bashsharp-tests/issues/500",
+      "repo": "bashsharp/bashsharp-tests",
+      "labels": [
+        "good first issue",
+        "corpus-repair",
+        "group:G2-interpreter-speed"
+      ],
+      "comments": 0,
+      "body_excerpt": "**Root:** `testdir:typeparam/issue47272.go` (runner `testdir`, failing mode(s): interpreted)\n**Group:** `G2-interpreter-speed` — see [go-corpus-state-2026-09-24](https://github.com/bashsharp/bashsharp/blob/main/docs/go-corpus-state-2026-09-24.md). **Newly failing since 2026-09-17.**\n**First line of "
     }
   ]
 }
