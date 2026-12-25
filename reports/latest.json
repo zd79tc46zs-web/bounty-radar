@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T21:15:49+00:00",
-  "duration_sec": 69.4,
+  "generated_at": "2026-12-25T05:47:00+00:00",
+  "duration_sec": 73.9,
   "bounties": [
     {
       "number": "1485",
@@ -11,17 +11,17 @@
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
         "forks": 423,
-        "open_issues": 139,
+        "open_issues": 136,
         "created_at": "2024-06-03T00:09:18Z",
-        "pushed_at": "2026-12-23T20:46:14Z",
+        "pushed_at": "2026-12-25T05:35:22Z",
         "archived": false,
         "watchers": 4,
-        "size_kb": 3738198,
+        "size_kb": 3737855,
         "license": "AGPL-3.0",
         "closed_bounties": 46,
-        "merged_prs": 24,
-        "human_merged_prs": 24,
-        "external_merged_prs": 24,
+        "merged_prs": 25,
+        "human_merged_prs": 25,
+        "external_merged_prs": 25,
         "contributors": 100
       },
       "labels": [
@@ -41,60 +41,12 @@
         "reasons": [
           "未标注金额",
           "仅 1 条评论",
-          "近期有 24 个真人合并PR，仓库真实运作",
+          "近期有 25 个真人合并PR，仓库真实运作",
           "历史结清 46 笔赏金",
-          "1 天内有提交，项目活跃",
+          "0 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
-    {
-      "number": "115",
-      "title": "[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with \"invali",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
-      "repo": "digitopia376-sketch/bounty-board",
-      "repo_info": {
-        "full_name": "digitopia376-sketch/bounty-board",
-        "stars": 1,
-        "forks": 6,
-        "open_issues": 12,
-        "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-24T21:00:07Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 434,
-        "license": "MIT",
-        "closed_bounties": 69,
-        "merged_prs": 7,
-        "human_merged_prs": 7,
-        "external_merged_prs": 7,
-        "contributors": 7
-      },
-      "labels": [
-        "bounty",
-        "open",
-        "lang:typescript"
-      ],
-      "created_at": "2026-12-24T19:01:26Z",
-      "updated_at": "2026-12-24T19:08:03Z",
-      "body_excerpt": "Bounty: $7.47274e+51\nLanguage: TypeScript\nScore: 1.6268771784489584e+52\nLink: https://github.com/paraspell/xcm-tools/issues/2915\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
-      "analysis": {
-        "score": 54.8,
-        "amount": 7.47274,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "中",
-        "time_budget_min": null,
-        "reasons": [
-          "金额 $7",
-          "零评论，竞品少",
-          "有 7 个真人合并PR",
-          "历史结清 69 笔赏金",
-          "0 天内有提交，项目活跃",
-          "🤖 需求体量小，可能适合自动化"
         ]
       }
     },
@@ -105,7 +57,7 @@
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
-        "stars": 971,
+        "stars": 972,
         "forks": 139,
         "open_issues": 32,
         "created_at": "2026-08-24T06:36:40Z",
@@ -161,14 +113,14 @@
       "repo": "Ikalus1988/MisakaNet",
       "repo_info": {
         "full_name": "Ikalus1988/MisakaNet",
-        "stars": 547,
+        "stars": 548,
         "forks": 235,
-        "open_issues": 103,
+        "open_issues": 111,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-24T20:17:44Z",
+        "pushed_at": "2026-12-25T05:31:22Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 147383,
+        "size_kb": 144345,
         "license": "Apache-2.0",
         "closed_bounties": 380,
         "merged_prs": 97,
@@ -214,14 +166,14 @@
       "repo": "Ikalus1988/MisakaNet",
       "repo_info": {
         "full_name": "Ikalus1988/MisakaNet",
-        "stars": 547,
+        "stars": 548,
         "forks": 235,
-        "open_issues": 103,
+        "open_issues": 111,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-24T20:17:44Z",
+        "pushed_at": "2026-12-25T05:31:22Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 147383,
+        "size_kb": 144345,
         "license": "Apache-2.0",
         "closed_bounties": 380,
         "merged_prs": 97,
@@ -448,7 +400,7 @@
           "未标注金额",
           "仅 1 条评论",
           "近期有 91 个真人合并PR，仓库真实运作",
-          "0 天内有提交，项目活跃",
+          "1 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -496,7 +448,7 @@
           "金额 $400",
           "16 条评论，竞争激烈",
           "有 5 个真人合并PR",
-          "1 天内有提交，项目活跃",
+          "2 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -2002,7 +1954,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "15 天内有提交，项目活跃",
+          "16 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -2237,7 +2189,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "15 天内有提交，项目活跃",
+          "16 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2404,7 +2356,7 @@
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
         "forks": 55,
-        "open_issues": 27,
+        "open_issues": 28,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2435,7 +2387,7 @@
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
         "forks": 55,
-        "open_issues": 27,
+        "open_issues": 28,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2469,7 +2421,7 @@
         "watchers": 0,
         "size_kb": 11,
         "license": null,
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2493,7 +2445,7 @@
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
         "forks": 55,
-        "open_issues": 27,
+        "open_issues": 28,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2521,7 +2473,7 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 79,
+        "forks": 80,
         "open_issues": 62,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
@@ -2529,7 +2481,7 @@
         "watchers": 0,
         "size_kb": 2924,
         "license": "Apache-2.0",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2558,7 +2510,7 @@
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2568,6 +2520,19 @@
     }
   ],
   "signals": [
+    {
+      "title": "Tests: Cover icon limits, caching and the result cap in src/agent/mcp-registry.js",
+      "url": "https://github.com/hubforge-labs/Knitz/issues/200",
+      "repo": "hubforge-labs/Knitz",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "javascript"
+      ],
+      "comments": 1,
+      "body_excerpt": "### Summary\n`test/mcp-registry.test.js` covers entry parsing, HTTP errors, text filtering and one icon redirect. Several safety limits in `src/agent/mcp-registry.js` have no test.\n\n### What to do\nExtend `test/mcp-registry.test.js`, using a fake `fetchImpl` (no real network):\n- `fetchIcon` rejects a "
+    },
     {
       "title": "Juego nuevo: Salto de papel (plataformas)",
       "url": "https://github.com/Bitcoindefi/stellar-game-hub/issues/20",
@@ -2603,19 +2568,6 @@
       ],
       "comments": 0,
       "body_excerpt": "- `reminder_minutes` without `duration_minutes` answers \"The reminder must come after voting opens and before it closes.\" ([`services.py:51`](https://github.com/b0gz1b/dove/blob/25a54af/services.py#L51)). It should say that a duration is needed.\n- With `open_submissions`, giving one starting option "
-    },
-    {
-      "title": "Write the rule for what other riders think of the player",
-      "url": "https://github.com/benskin-games/benskin/issues/200",
-      "repo": "benskin-games/benskin",
-      "labels": [
-        "help wanted",
-        "agent:ready",
-        "tier:high",
-        "role:gameplay"
-      ],
-      "comments": 0,
-      "body_excerpt": "The first half of #89: the rule only, without a scene. Other riders remember whether the player is fair, and it comes back to him. `traffic.rs` already holds how they ride.\n\n**The rule must know**\n- **What counts as fair:** he gives way, stops for one who has broken down, and does not steal a client"
     },
     {
       "title": "Add error: 413 Payload Too Large",
@@ -2745,7 +2697,7 @@
         "benchmark",
         "performance"
       ],
-      "comments": 32,
+      "comments": 35,
       "body_excerpt": "All published DeepInfer-Mac benchmarks so far were measured on **24 GiB M3 and M4 MacBook Airs** (~100–120 GB/s memory bandwidth, ~3.0–3.2 GB/s internal NVMe, 16–24 MiB laptop SLC; see [`paper/logs/fourmac-20261219-ce9396d/`](https://github.com/haoruilee/DeepInfer-Mac/tree/main/paper/logs/fourmac-20"
     },
     {
@@ -2808,6 +2760,18 @@
       "body_excerpt": "File: `data-structures/disjoint-set/Template.java`.\n\n### Why this matters\nCI currently compiles and runs this Java template, but `main()` only prints sample output without verifying expected answers. Adding real self-checks makes CI catch regressions automatically (and often catches edge-case bugs!)"
     },
     {
+      "title": "Correct the resume row in the JSON errors table of the command reference",
+      "url": "https://github.com/Fallrod2/Jalonne/issues/500",
+      "repo": "Fallrod2/Jalonne",
+      "labels": [
+        "documentation",
+        "good first issue",
+        "P3"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Problem\n\nThe table of failures in docs/commands.md says that `resume` answers exit 1 or 2 with an object holding error and error_code. For ordinary resume this is true only when no session is selected, history is unreadable or Git variables are refused. If the saved worktree is missing, it exits "
+    },
+    {
       "title": "Add MPL to punkpeye/awesome-mcp-devtools",
       "url": "https://github.com/tokenshore/mpl/issues/28",
       "repo": "tokenshore/mpl",
@@ -2852,6 +2816,23 @@
       ],
       "comments": 0,
       "body_excerpt": "## What to build\nDeliver **runbook guide** for **Load test suite (100 req/s)** in `quasarpq-backend`.\n\n## Acceptance criteria\n- [ ] Zero unauthenticated state mutations on sensitive endpoints\n- [ ] Clean error responses and TypeScript types\n- [ ] Verified with `npm run typecheck && npm test`"
+    },
+    {
+      "title": "Style the \"What can be listed\" page",
+      "url": "https://github.com/hannahro15/open-source-discovery-platform/issues/81",
+      "repo": "hannahro15/open-source-discovery-platform",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "ui",
+        "design",
+        "Should Have",
+        "MVP 2",
+        "css"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Description\n\nThe guidelines page (#74) is only partly styled. #174 added base `h1` and `h2` styles and the shared `.page` container, but Tailwind's reset still removes list bullets and paragraph spacing, and the text runs the full page width. Finish the styling in a way the privacy policy (#42) a"
     },
     {
       "title": "Research: free or cheap code signing for an open-source Windows installer",
@@ -2908,28 +2889,6 @@
       ],
       "comments": 1,
       "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
-    },
-    {
-      "title": "Display project preview image",
-      "url": "https://github.com/osscameroon/website/issues/500",
-      "repo": "osscameroon/website",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
-    },
-    {
-      "title": "corpus-repair: testdir:typeparam/issue47272.go — command exceeded time limit",
-      "url": "https://github.com/bashsharp/bashsharp-tests/issues/500",
-      "repo": "bashsharp/bashsharp-tests",
-      "labels": [
-        "good first issue",
-        "corpus-repair",
-        "group:G2-interpreter-speed"
-      ],
-      "comments": 0,
-      "body_excerpt": "**Root:** `testdir:typeparam/issue47272.go` (runner `testdir`, failing mode(s): interpreted)\n**Group:** `G2-interpreter-speed` — see [go-corpus-state-2026-09-24](https://github.com/bashsharp/bashsharp/blob/main/docs/go-corpus-state-2026-09-24.md). **Newly failing since 2026-09-17.**\n**First line of "
     }
   ]
 }

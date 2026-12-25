@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-24T21:15:49+00:00
-- 扫描耗时：69.4 秒
-- GitHub 赏金候选：**10** 条
+- 生成时间：2026-12-25T05:47:00+00:00
+- 扫描耗时：73.9 秒
+- GitHub 赏金候选：**9** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -16,43 +16,43 @@
 - **可信度评分**：59.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-23T20:46:14Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 24 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-25T05:35:22Z
+- 判断依据：未标注金额；仅 1 条评论；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 2. [[BOUNTY $7.47274e+51] paraspell/xcm-tools#2915 — [Bug bounty] SDK (Dedot): Pendulum XCM assets (USDC, HDX, ...) fail with "invali](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
-
-- **可信度评分**：54.8/100 ｜ 仓库：`digitopia376-sketch/bounty-board`
-- **金额**：$7
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 69 笔 ｜ 提交于 2026-12-24T21:00:07Z
-- 判断依据：金额 $7；零评论，竞品少；有 7 个真人合并PR；历史结清 69 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 3. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★971 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-19T14:53:19Z
+- 仓库信号：★972 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-19T14:53:19Z
 - 判断依据：未标注金额；零评论，竞品少；5 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 4. [[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 3. [[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：49.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
 - **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
 - **大陆可收款**：⛔ 否
-- 仓库信号：★547 ｜ 历史结清赏金 380 笔 ｜ 提交于 2026-12-24T20:17:44Z
+- 仓库信号：★548 ｜ 历史结清赏金 380 笔 ｜ 提交于 2026-12-25T05:31:22Z
 - 判断依据：未标注金额；仅 2 条评论；近期有 94 个真人合并PR，仓库真实运作；历史结清 380 笔赏金；0 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 5. [[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 4. [[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：49.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
 - **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
 - **大陆可收款**：⛔ 否
-- 仓库信号：★547 ｜ 历史结清赏金 380 笔 ｜ 提交于 2026-12-24T20:17:44Z
+- 仓库信号：★548 ｜ 历史结清赏金 380 笔 ｜ 提交于 2026-12-25T05:31:22Z
 - 判断依据：未标注金额；仅 2 条评论；近期有 94 个真人合并PR，仓库真实运作；历史结清 380 笔赏金；0 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 6. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 5. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 6. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
@@ -68,33 +68,24 @@
 - **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
 - **大陆可收款**：⛔ 否
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
-- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
-
-### 8. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
-
-- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
-- **金额**：$400
-- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
-- **大陆可收款**：⛔ 否
-- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
 - 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
-### 9. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 8. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
 - 仓库信号：★177 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-24T03:24:48Z
-- 判断依据：未标注金额；仅 1 条评论；近期有 91 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；仅 1 条评论；近期有 91 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
-### 10. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 9. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：46.0/100 ｜ 仓库：`ubiquity-os-storage/arbitrage-bot`
 - **金额**：$400
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
 - 仓库信号：★0 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-23T02:30:38Z
-- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；1 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；2 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -240,14 +231,14 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
+- Tests: Cover icon limits, caching and the result cap in src/agent/mcp-registry.j — `hubforge-labs/Knitz` (1 评论)
+  - https://github.com/hubforge-labs/Knitz/issues/200
 - Juego nuevo: Salto de papel (plataformas) — `Bitcoindefi/stellar-game-hub` (0 评论)
   - https://github.com/Bitcoindefi/stellar-game-hub/issues/20
 - [Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and to — `rawdawg-audio/rawDAWg` (0 评论)
   - https://github.com/rawdawg-audio/rawDAWg/issues/200
 - Some errors of /election create don't say what to fix — `b0gz1b/dove` (0 评论)
   - https://github.com/b0gz1b/dove/issues/200
-- Write the rule for what other riders think of the player — `benskin-games/benskin` (0 评论)
-  - https://github.com/benskin-games/benskin/issues/200
 - Add error: 413 Payload Too Large — `ultradevx/oopsdex` (0 评论)
   - https://github.com/ultradevx/oopsdex/issues/200
 - Ten people outside the project finish something with Ponko — `ponkoengine/ponko` (1 评论)
