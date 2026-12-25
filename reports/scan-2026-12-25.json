@@ -1,7 +1,103 @@
 {
-  "generated_at": "2026-12-25T05:47:00+00:00",
-  "duration_sec": 73.9,
+  "generated_at": "2026-12-25T15:39:21+00:00",
+  "duration_sec": 65.5,
   "bounties": [
+    {
+      "number": "118",
+      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 16,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-25T13:18:05Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 532,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-25T07:03:19Z",
+      "updated_at": "2026-12-25T07:10:31Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Python\nScore: 25.2\nLink: https://github.com/alfrexo95/bounty-bot/issues/142\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "117",
+      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 16,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-25T13:18:05Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 532,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-25T07:03:17Z",
+      "updated_at": "2026-12-25T07:09:18Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Python\nScore: 82.8\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
     {
       "number": "1485",
       "title": "[BOUNTY] Suggestion #1406",
@@ -13,10 +109,10 @@
         "forks": 423,
         "open_issues": 136,
         "created_at": "2024-06-03T00:09:18Z",
-        "pushed_at": "2026-12-25T05:35:22Z",
+        "pushed_at": "2026-12-25T14:18:57Z",
         "archived": false,
         "watchers": 4,
-        "size_kb": 3737855,
+        "size_kb": 3738063,
         "license": "AGPL-3.0",
         "closed_bounties": 46,
         "merged_prs": 25,
@@ -98,7 +194,7 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "5 天内有提交，项目活跃",
+          "6 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
@@ -115,16 +211,16 @@
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 548,
         "forks": 235,
-        "open_issues": 111,
+        "open_issues": 99,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-25T05:31:22Z",
+        "pushed_at": "2026-12-25T15:38:06Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 144345,
+        "size_kb": 147845,
         "license": "Apache-2.0",
         "closed_bounties": 380,
-        "merged_prs": 97,
-        "human_merged_prs": 94,
+        "merged_prs": 94,
+        "human_merged_prs": 91,
         "external_merged_prs": 0,
         "contributors": 87
       },
@@ -133,11 +229,12 @@
         "good first issue",
         "bounty",
         "zero-bounty",
-        "docs-only"
+        "docs-only",
+        "keep"
       ],
       "created_at": "2026-12-24T12:24:34Z",
-      "updated_at": "2026-12-24T12:38:44Z",
-      "body_excerpt": "> **长期置顶任务 · 不设截止日 · 不关闭。** 一次做一个客户端、写一篇文档；随时可以领。\n\n## 现状（为什么缺）\n`docs/data/clients.json` 是 `/install/` 客户端表的唯一数据源，安装器支持 18 个客户端。但 `/integrations/` 里还有 **8 个客户端没有接入页（`docs: null`）**，`docs/integrations/README.md` 还标着一些 “Planned”；已有页面也可能与厂商现行文档漂移。\n\n| client id | 名称 | 现状 |\n|---|---|---|\n| `codex` | Codex CLI | 无页 · docs:null |\n| `hermes` | Hermes | 无页 · docs:null |\n| `openclaw` | OpenClaw | 无页 · docs:null |\n| `codewhale` | codewhale | 无页 · docs:null |\n| `vscode` | VS Code (Copilot) | 无页 · docs:null · 安装器 print-only |\n| `windsurf` | Windsurf | 无页 · docs:null · print-only |\n| `cline` | Cline | 无页 · d",
+      "updated_at": "2026-12-25T12:29:30Z",
+      "body_excerpt": "> **长期置顶任务 · 不设截止日 · 不关闭。** 一次做一个客户端、写一篇文档；随时可以领。（更新于 2026-12-25）\n\n## 现状（为什么缺）\n`docs/data/clients.json` 是 `/install/` 客户端表的唯一数据源，安装器支持 18 个客户端。**13 个已有接入页**；`docs/integrations/` 里还剩 **4 个客户端无接入页**，另有 1 个已有页但尚未挂链。\n\n**2026-12-25 新合并**（#7000 / #7002）：`codex`（Codex CLI）、`hermes`（Hermes）、`openclaw`（OpenClaw）、`codewhale`（codewhale）——这 4 个已从下表移出。剩下的是：\n\n| client id | 名称 | 现状 |\n|---|---|---|\n| `vscode` | VS Code (Copilot) | 无页 · docs:null · 安装器 print-only |\n| `windsurf` | Windsurf | 无页 · docs:null · print-only |\n| `cline` | Cline | 无页 · docs:null · 唯一自动写入（`~/.cline/data/settings/cline_mcp_settings.json",
       "analysis": {
         "score": 49.0,
         "amount": null,
@@ -149,60 +246,7 @@
         "reasons": [
           "未标注金额",
           "仅 2 条评论",
-          "近期有 94 个真人合并PR，仓库真实运作",
-          "历史结清 380 笔赏金",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "属低门槛友好型任务",
-          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
-    {
-      "number": "6971",
-      "title": "[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
-      "repo": "Ikalus1988/MisakaNet",
-      "repo_info": {
-        "full_name": "Ikalus1988/MisakaNet",
-        "stars": 548,
-        "forks": 235,
-        "open_issues": 111,
-        "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-25T05:31:22Z",
-        "archived": false,
-        "watchers": 26,
-        "size_kb": 144345,
-        "license": "Apache-2.0",
-        "closed_bounties": 380,
-        "merged_prs": 97,
-        "human_merged_prs": 94,
-        "external_merged_prs": 0,
-        "contributors": 87
-      },
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "zero-bounty",
-        "docs-only"
-      ],
-      "created_at": "2026-12-24T12:24:32Z",
-      "updated_at": "2026-12-24T12:58:59Z",
-      "body_excerpt": "> **长期置顶任务 · 不设截止日 · 不关闭。** 这是一块“随时来、随时领”的公开失败采集板；每被接收一条，库里就多一条能帮到别人的失败课。\n\n## 为什么做这个\nMisakaNet 是一个失败记忆库：agent 踩坑前先检索，命中已收录的真实故障 + 修复。现在库里大量课程来自少数环境/少数人，而**公开 issue 追踪器、changelog、FAQ 里躺着大量“真实报错 → 根因 → 修法”的案例**——它们缺的不是价值，而是有人把它们整理成可检索、可验证的 lesson。\n\n不需要会写产品代码，也不需要你拥有那个环境。**会写爬虫/脚本找候选更好**；手动找也算。\n\n## 适合谁\n- 新人：练一遍 intake 流程与 lesson 格式，一条就能算贡献。\n- 爬虫玩家：批量抓候选，人工筛出“有错误原文 + 有根因/修法 + 可验证”的，再按口径提交。\n\n## 怎么领\n在本 issue 评论 `taking: <来源或主题>`（例如 `taking: ruff`、`taking: pydantic v2 迁移`），然后提交。\n- `taking:` 只是**告知别人你在做哪块**，不是排他锁，没有 8 小时窗口；两人做同一来源也欢迎（只要不是重复课）。\n- 长期跟一个来源可重复评论更新进度。\n\n## 交付（二选一）\n\n### A. 走 intake（最轻；无需 Git",
-      "analysis": {
-        "score": 49.0,
-        "amount": null,
-        "rail": "opire_crypto",
-        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
-        "cn_payout_possible": false,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "仅 2 条评论",
-          "近期有 94 个真人合并PR，仓库真实运作",
+          "近期有 91 个真人合并PR，仓库真实运作",
           "历史结清 380 笔赏金",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -220,7 +264,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -254,7 +298,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -269,7 +313,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -303,7 +347,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -318,7 +362,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -352,7 +396,7 @@
           "金额 $400",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -368,7 +412,7 @@
         "full_name": "Chang-Yo/Dela",
         "stars": 177,
         "forks": 28,
-        "open_issues": 16,
+        "open_issues": 17,
         "created_at": "2026-09-09T15:56:29Z",
         "pushed_at": "2026-12-24T03:24:48Z",
         "archived": false,
@@ -464,7 +508,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -496,7 +540,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -511,7 +555,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -543,7 +587,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -558,7 +602,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -590,7 +634,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -605,7 +649,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -637,7 +681,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -652,7 +696,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -684,7 +728,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -699,7 +743,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -731,7 +775,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -746,7 +790,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -778,7 +822,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -793,7 +837,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -825,7 +869,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -840,7 +884,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -872,7 +916,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -887,7 +931,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -919,7 +963,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -934,7 +978,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -966,7 +1010,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -981,7 +1025,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1013,7 +1057,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1028,7 +1072,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1060,7 +1104,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1075,7 +1119,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1107,7 +1151,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1122,7 +1166,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1154,7 +1198,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1169,7 +1213,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1201,7 +1245,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1216,7 +1260,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1248,7 +1292,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1263,7 +1307,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1295,7 +1339,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1310,7 +1354,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1342,7 +1386,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1389,7 +1433,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1404,7 +1448,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1436,7 +1480,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1451,7 +1495,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1483,7 +1527,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1498,7 +1542,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1530,7 +1574,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1545,7 +1589,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1577,7 +1621,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1592,7 +1636,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1624,7 +1668,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1639,7 +1683,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1671,7 +1715,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1686,7 +1730,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1718,7 +1762,7 @@
           "金额 $300",
           "11 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1733,7 +1777,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1765,7 +1809,7 @@
           "金额 $300",
           "9 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1780,7 +1824,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1812,7 +1856,7 @@
           "金额 $300",
           "7 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1827,7 +1871,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1859,7 +1903,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1874,7 +1918,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -1906,7 +1950,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1968,7 +2012,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -2000,7 +2044,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2048,7 +2092,7 @@
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
-          "17 天内有提交，项目活跃",
+          "18 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -2063,7 +2107,7 @@
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
         "stars": 20,
-        "forks": 46,
+        "forks": 45,
         "open_issues": 130,
         "created_at": "2023-04-14T11:31:23Z",
         "pushed_at": "2026-12-12T13:39:08Z",
@@ -2095,7 +2139,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -2142,7 +2186,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2204,8 +2248,8 @@
       "repo_info": {
         "full_name": "ubiquity/uusd.ubq.fi",
         "stars": 0,
-        "forks": 39,
-        "open_issues": 9,
+        "forks": 40,
+        "open_issues": 11,
         "created_at": "2024-08-08T15:25:42Z",
         "pushed_at": "2026-12-13T11:50:58Z",
         "archived": false,
@@ -2236,7 +2280,7 @@
           "金额 $75",
           "57 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "11 天内有提交，项目活跃",
+          "12 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2283,7 +2327,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 280 天无提交，项目停滞",
+          "已 281 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2473,8 +2517,8 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 80,
-        "open_issues": 62,
+        "forks": 81,
+        "open_issues": 63,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
         "archived": false,
@@ -2521,57 +2565,249 @@
   ],
   "signals": [
     {
-      "title": "Tests: Cover icon limits, caching and the result cap in src/agent/mcp-registry.js",
-      "url": "https://github.com/hubforge-labs/Knitz/issues/200",
-      "repo": "hubforge-labs/Knitz",
+      "title": "Проверить передачу управления сезоном после выхода ведущего",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/25",
+      "repo": "ivan88899916/everlastingsummer-3d",
       "labels": [
-        "enhancement",
         "help wanted",
-        "good first issue",
-        "javascript"
-      ],
-      "comments": 1,
-      "body_excerpt": "### Summary\n`test/mcp-registry.test.js` covers entry parsing, HTTP errors, text filtering and one icon redirect. Several safety limits in `src/agent/mcp-registry.js` have no test.\n\n### What to do\nExtend `test/mcp-registry.test.js`, using a fake `fetchImpl` (no real network):\n- `fetchIcon` rejects a "
-    },
-    {
-      "title": "Juego nuevo: Salto de papel (plataformas)",
-      "url": "https://github.com/Bitcoindefi/stellar-game-hub/issues/20",
-      "repo": "Bitcoindefi/stellar-game-hub",
-      "labels": [
-        "enhancement",
-        "help wanted"
+        "testing",
+        "multiplayer"
       ],
       "comments": 0,
-      "body_excerpt": "> Plan completo para **una sola cuenta**, de punta a punta con Claude Code y el modelo Fable. Índice y reglas para trabajar en paralelo: #4.\n\n\n## Qué queremos lograr\n\nPlataformas 2D de precisión en un mundo de papel recortado. El personaje se pliega en tres formas: hoja (planea), bolita (rueda) y av"
+      "body_excerpt": "В локальном эмуляторе online подключите две независимые сессии. Смените сезон, отключите ведущего и попробуйте поменять сезон из второй сессии. Затем закройте обе и войдите снова.\n\n### Как проверить результат\n\nОпишите смену ведущего, синхронизацию времени и сезон новой пустой комнаты. Не используйте"
     },
     {
-      "title": "[Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and too late at 96 and 192 kHz",
-      "url": "https://github.com/rawdawg-audio/rawDAWg/issues/200",
-      "repo": "rawdawg-audio/rawDAWg",
+      "title": "Проверить повторный вход в комнату для двоих",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/24",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "testing",
+        "multiplayer"
+      ],
+      "comments": 0,
+      "body_excerpt": "Запустите локальный режим duo, подключите второго игрока, закройте его вкладку и повторно откройте приглашение. Проверьте движение в обе стороны.\n\n### Как проверить результат\n\nУкажите браузеры и результат до и после переподключения. Проверьте, остался ли старый аватар. Скройте адрес комнаты, QR-код "
+    },
+    {
+      "title": "Добавить тест на доступность точек появления в лагере",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/23",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "engine"
+      ],
+      "comments": 0,
+      "body_excerpt": "На базе существующего теста зимней геометрии проверьте стартовые точки у ворот, на площади и у библиотеки. Учитывайте высоту пола.\n\n### Как проверить результат\n\nОшибка указывает название и координаты проблемного места. Проверка работает без браузера и не зависит от порядка перечисления точек.\n\n### С"
+    },
+    {
+      "title": "Заменить одну текстовую правку сцены явным параметром",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/22",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "engine"
+      ],
+      "comments": 0,
+      "body_excerpt": "Выберите одну небольшую замену в слое окружения и опишите её назначение в комментарии. После согласования вынесите её в функцию или параметр.\n\n### Как проверить результат\n\nСборка не зависит от прежней строки, есть тест и пара кадров с одинакового ракурса. Все пять сборок проходят npm run check.\n\n###"
+    },
+    {
+      "title": "Измерить время запуска игры до первого кадра",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/21",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "engine"
+      ],
+      "comments": 0,
+      "body_excerpt": "Подготовьте повторяемый локальный замер отдельно для полной и облегчённой версий. Разделите загрузку ресурсов и подготовку сцены, насколько это позволяет браузер.\n\n### Как проверить результат\n\nУкажите методику, устройство, качество, браузер и медиану трёх запусков каждого режима. Не добавляйте удалё"
+    },
+    {
+      "title": "Проверять внутренние ссылки документации в тестах",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/20",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "engine"
+      ],
+      "comments": 0,
+      "body_excerpt": "Добавьте проверку относительных ссылок из README, CONTRIBUTING и docs. Игнорируйте внешние адреса и якоря, учитывайте регистр имён.\n\n### Как проверить результат\n\nПроверка проходит без сети. Тестовый пример с опечаткой выдаёт имя документа и несуществующий путь.\n\n### С чего начать\n\n[tests/project.tes"
+    },
+    {
+      "title": "Подготовить собственный вариант звука шагов по дереву",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/19",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "assets"
+      ],
+      "comments": 0,
+      "body_excerpt": "Предложите самостоятельно записанные три коротких шага без музыки и голосов. Сначала согласуйте исходник и лицензию, не заменяя звук в игре.\n\n### Как проверить результат\n\nОпишите способ записи, обработку, автора и лицензию. Покажите, как проверить длину трёх фрагментов и отсутствие щелчков при воспр"
+    },
+    {
+      "title": "Уточнить условия использования фоновых записей лагеря",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/18",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "assets"
+      ],
+      "comments": 0,
+      "body_excerpt": "Начните с трёх файлов camp_center_day, camp_center_evening и camp_center_night. Ищите прямое указание правообладателя на источник и условия распространения.\n\n### Как проверить результат\n\nПриложите подтверждающие ссылки и укажите, к каким записям относится каждая. Не присылайте сами звуки. Если данны"
+    },
+    {
+      "title": "Сравнить освещение пристани на закате и ночью",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/17",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "testing",
+        "world"
+      ],
+      "comments": 0,
+      "body_excerpt": "Снимите с одного ракурса настил причала, край воды и лодки. Сравните «Эко» и HD. Отметьте, различим ли край настила при переходе к ночи.\n\n### Как проверить результат\n\nЧетыре подписанных кадра, браузер и устройство, краткий вывод. Если проблем нет, зафиксируйте это. Изменения шейдеров в задачу не вхо"
+    },
+    {
+      "title": "Проверить, не пересекают ли ветки стены и окна домиков",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/16",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "testing",
+        "world"
+      ],
+      "comments": 0,
+      "body_excerpt": "Обойдите домики № 12, 13, 17 и 23 в обоих сезонах. Осмотрите окна снаружи и из комнат.\n\n### Как проверить результат\n\nПеречислите проверенные места. Для каждого пересечения приложите кадр и опишите, откуда его видно. Отчёта в комментарии достаточно.\n\n### С чего начать\n\n[summer/src/world/world.js](htt"
+    },
+    {
+      "title": "Сделать эскиз уличного стенда у столовой",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/15",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "assets",
+        "world"
+      ],
+      "comments": 0,
+      "body_excerpt": "Предложите внешний вид небольшого стенда у крыльца. Сохраните свободный проход к двери и обзор с дорожки.\n\n### Как проверить результат\n\nПриложите эскиз в масштабе сцены, размеры и подпись автора с лицензией. Сначала обсуждаем внешний вид, без загрузки тяжёлых моделей.\n\n### С чего начать\n\n[summer/src"
+    },
+    {
+      "title": "Нарисовать эскиз указателя к лесному озеру",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/14",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "assets",
+        "world"
+      ],
+      "comments": 0,
+      "body_excerpt": "Предложите небольшой деревянный указатель у развилки, который читается со стороны подхода. Для первой итерации достаточно собственного рисунка поверх снимка места.\n\n### Как проверить результат\n\nПокажите место установки, направление стрелки и примерную высоту в метрах. Укажите автора и условия исполь"
+    },
+    {
+      "title": "Написать короткую памятку для первого запуска на Linux",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/13",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "good first issue",
+        "testing"
+      ],
+      "comments": 0,
+      "body_excerpt": "Пройдите инструкцию в чистой копии проекта. Зафиксируйте версию Node.js, npm, браузер, способ запуска и результат открытия карты.\n\n### Как проверить результат\n\nПриложите результат и предложите минимальные правки документации, если они нужны. Не публикуйте полные логи с домашними путями.\n\n### С чего "
+    },
+    {
+      "title": "Проверить карту с русской раскладкой и вводом в поиск",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/12",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "testing"
+      ],
+      "comments": 0,
+      "body_excerpt": "Сравните открытие карты и настроек в русской и латинской раскладках. Затем введите в поиск название «Медпункт» и нажмите Enter.\n\n### Как проверить результат\n\nОтчёт указывает ОС и браузер, какие команды сработали и не включались ли игровые действия во время набора текста.\n\n### С чего начать\n\n[summer/"
+    },
+    {
+      "title": "TreeStore#filter and updateSiblingStats fire duplicate recordChange",
+      "url": "https://github.com/neomjs/neo/issues/24828",
+      "repo": "neomjs/neo",
       "labels": [
         "bug",
         "help wanted",
-        "good first issue"
+        "good first issue",
+        "ai",
+        "core"
       ],
       "comments": 0,
-      "body_excerpt": "### What happened?\n\nFor very short or very high sounds, the Gate's threshold depends on the sample rate. A single-sample click opens it 4 to 5 dB below the threshold at 44.1 and 48 kHz, but needs to be 2 to 8 dB above it at 96 and 192 kHz. At 44.1 kHz a steady 8 kHz tone also opens it 4 dB too early"
+      "body_excerpt": "Please comment to claim before starting; check current assignees and linked PRs.\n\n## Context\n\nIn `Neo.data.TreeStore` (`src/data/TreeStore.mjs`), both `#filter()` (ancestor auto-expansion) and `#updateSiblingStats()` (recalculating `childCount`, `siblingCount`, and `siblingIndex` for ARIA rendering)"
     },
     {
-      "title": "Some errors of /election create don't say what to fix",
-      "url": "https://github.com/b0gz1b/dove/issues/200",
-      "repo": "b0gz1b/dove",
+      "title": "Сравнить звук шагов на дорожке, траве, дереве и снегу",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/11",
+      "repo": "ivan88899916/everlastingsummer-3d",
       "labels": [
-        "bug",
         "help wanted",
         "good first issue",
-        "priority: low"
+        "testing"
       ],
       "comments": 0,
-      "body_excerpt": "- `reminder_minutes` without `duration_minutes` answers \"The reminder must come after voting opens and before it closes.\" ([`services.py:51`](https://github.com/b0gz1b/dove/blob/25a54af/services.py#L51)). It should say that a duration is needed.\n- With `open_submissions`, giving one starting option "
+      "body_excerpt": "В полной одиночной версии начните движение после клика. Сравните поверхности, выключите и верните звук через V. Проверьте возврат во вкладку.\n\n### Как проверить результат\n\nВ комментарии перечислите локации и слышимые различия. Укажите браузер, устройство и результат повторного включения. Аудиозаписи"
     },
     {
-      "title": "Add error: 413 Payload Too Large",
-      "url": "https://github.com/ultradevx/oopsdex/issues/200",
+      "title": "Сверить переход между старым корпусом и подземельем",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/10",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "testing"
+      ],
+      "comments": 0,
+      "body_excerpt": "Найдите люк в старом корпусе, спуститесь через действие, откройте карту и вернитесь обратно. Проверьте, какая схема выбрана на каждом этапе.\n\n### Как проверить результат\n\nПриложите краткий отчёт с платформой, порядком действий и состоянием маркера до и после перехода. Снимки нужны при расхождении.\n\n"
+    },
+    {
+      "title": "Пройти от ворот до домика № 17 в двух сезонах",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/9",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "testing"
+      ],
+      "comments": 0,
+      "body_excerpt": "Включите пеший маршрут от ворот к домику Ольги Дмитриевны. Пройдите к крыльцу летом и зимой, зайдите внутрь и выйдите.\n\n### Как проверить результат\n\nОтметьте сезон, место возможной остановки и поведение указателя. Если маршрут пройден, укажите это для обоих сезонов. Код не требуется.\n\n### С чего нач"
+    },
+    {
+      "title": "Проверить поворот экрана с открытой картой на телефоне",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/8",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "testing"
+      ],
+      "comments": 0,
+      "body_excerpt": "Откройте карту, найдите библиотеку, поверните телефон, выберите место и вернитесь к исходной ориентации. Проверьте движение и обзор.\n\n### Как проверить результат\n\nДостаточно комментария с устройством, ОС, браузером и результатом каждого шага. Если интерфейс обрезался, приложите снимок.\n\n### С чего н"
+    },
+    {
+      "title": "Показать количество найденных локаций при поиске",
+      "url": "https://github.com/ivan88899916/everlastingsummer-3d/issues/7",
+      "repo": "ivan88899916/everlastingsummer-3d",
+      "labels": [
+        "help wanted",
+        "ui"
+      ],
+      "comments": 0,
+      "body_excerpt": "При непустом запросе покажите число совпадений по всем схемам. Оставьте одно понятное сообщение при нулевом результате.\n\n### Как проверить результат\n\nПроверьте один результат, несколько и пустой список. После очистки счётчик скрыт. На узком экране он не перекрывает карту.\n\n### С чего начать\n\n[summer"
+    },
+    {
+      "title": "Add error: syntax error at or near (PostgreSQL)",
+      "url": "https://github.com/ultradevx/oopsdex/issues/500",
       "repo": "ultradevx/oopsdex",
       "labels": [
         "help wanted",
@@ -2579,197 +2815,7 @@
         "new error"
       ],
       "comments": 0,
-      "body_excerpt": "These errors are missing in the handbook:\n\n```\nFailed to load resource: the server responded with a status of 413 (Payload Too Large)\nAxiosError: Request failed with status code 413\nPOST http://localhost:8000/api/photos 413 (Payload Too Large)\nclient intended to send too large body: 5242881 bytes\n``"
-    },
-    {
-      "title": "Ten people outside the project finish something with Ponko",
-      "url": "https://github.com/ponkoengine/ponko/issues/1218",
-      "repo": "ponkoengine/ponko",
-      "labels": [
-        "help wanted",
-        "priority: P1",
-        "area: examples",
-        "size: L"
-      ],
-      "comments": 1,
-      "body_excerpt": "Needs people. No game by anyone outside the project is known yet. Until strangers use it, every priority here is a guess, and 1.0 asks for games by other people (#480).\n\n## Done when\n- [ ] Ten people outside the project finish something: a tutorial game, a jam game, a small port. Each is written dow"
-    },
-    {
-      "title": "Make emergency facility cache resilient to malformed stored values",
-      "url": "https://github.com/samyak1hub/UrbanTwinAI/issues/200",
-      "repo": "samyak1hub/UrbanTwinAI",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Context\nEmergencyIntelligence.tsx cachedFacilities reads JSON as a typed object without checking shape; a stored JSON null/array/string or invalid records can lead to incorrect cache behavior.\n\n## Proposed work and acceptance criteria\nValidate cache envelope and timestamp and discard invalid entr"
-    },
-    {
-      "title": "Docs: describe the response panel while sending and after a failed send",
-      "url": "https://github.com/kunalgoesbyken/gostman/issues/200",
-      "repo": "kunalgoesbyken/gostman",
-      "labels": [
-        "documentation",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 1,
-      "body_excerpt": "When a request fails, the response panel offers buttons: **Try again**, **Send again without certificate checks**, **Open Settings**, **Use a local relay**, **Trust this folder**. While a request is running it shows a timer and a **Cancel** button. None of this is in `docs/requests-and-responses.md`"
-    },
-    {
-      "title": "Settings, General: let me set my typing speed for the \"Time saved\" number",
-      "url": "https://github.com/kunalgoesbyken/pith/issues/200",
-      "repo": "kunalgoesbyken/pith",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "The Home page shows \"Time saved today\". Pith works it out from how many characters of text it added for you, divided by a typing speed. That speed is the config key `typing_wpm`, and it is 40 words a minute unless you edit `config.toml` by hand. Nothing in Settings says that the number is an estimat"
-    },
-    {
-      "title": "Plan 104 — Named and External Credentials and HTTP callouts",
-      "url": "https://github.com/occupysaas/salescompel/issues/200",
-      "repo": "occupysaas/salescompel",
-      "labels": [
-        "help wanted",
-        "path",
-        "claimed",
-        "track:i"
-      ],
-      "comments": 2,
-      "body_excerpt": "Brief: [https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md](https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md)\n\nTrack: I — Integration surfaces (each item independent) · Size: Full · Roadmap §5 ite"
-    },
-    {
-      "title": "svg: apply six-component matrix transforms to painted geometry",
-      "url": "https://github.com/lucid-softworks/browser/issues/200",
-      "repo": "lucid-softworks/browser",
-      "labels": [
-        "bug",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "The first SVG matrix fixture uses matrix(2 0 0 1 0 0), which should double the rectangle width. Trace the six components from presentation attribute parsing through transform composition and painting.\n\n## WPT evidence\n\nOn Linux at [4e02c61](https://github.com/lucid-softworks/browser/commit/4e02c613a"
-    },
-    {
-      "title": "Multiaxial cycle counting, phase 2: Modified Wang-Brown counting of general load paths",
-      "url": "https://github.com/andreachiocca/multiaxial-fatigue/issues/200",
-      "repo": "andreachiocca/multiaxial-fatigue",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Problem\n\nPhase 1 of arbitrary periodic loading (d150-d153) assesses a closed polygonal path as exactly one cycle (`docs/research/arbitrary-periodic-loading.md`, sections on phase 1 and scope). A path with sub-cycles cannot be assessed, and `src/multifat/history/rainflow.py` counts scalar signals "
-    },
-    {
-      "title": "Add fast-langgraph to von-development/awesome-LangGraph (Packages)",
-      "url": "https://github.com/neul-labs/fast-langgraph/issues/52",
-      "repo": "neul-labs/fast-langgraph",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "listing"
-      ],
-      "comments": 0,
-      "body_excerpt": "[awesome-LangGraph](https://github.com/von-development/awesome-LangGraph) is the main community list for the LangGraph and LangChain ecosystem. Its **Packages** table lists installable libraries that extend LangGraph, which is what fast-langgraph is.\n\n## The list\n\n- **List:** [von-development/awesom"
-    },
-    {
-      "title": "Add regulog to vonzosten/awesome-LangGraph",
-      "url": "https://github.com/esploro-group/regulog/issues/86",
-      "repo": "esploro-group/regulog",
-      "labels": [
-        "good first issue",
-        "help wanted",
-        "listing"
-      ],
-      "comments": 0,
-      "body_excerpt": "\n[awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) is a community list for the LangChain and LangGraph ecosystem. regulog has a tested LangGraph adapter, so listing it under **Security & Governance** helps LangGraph users who need compliance checks find it. This issue asks you to p"
-    },
-    {
-      "title": "M-Series Chip Matrix & Per-Chip Kernel/I/O Optimization (M1–M4, Pro / Max / Ultra, 16–192+ GiB) / 更多 M 系列芯片实测与针对性优化",
-      "url": "https://github.com/haoruilee/DeepInfer-Mac/issues/12",
-      "repo": "haoruilee/DeepInfer-Mac",
-      "labels": [
-        "help wanted",
-        "benchmark",
-        "performance"
-      ],
-      "comments": 35,
-      "body_excerpt": "All published DeepInfer-Mac benchmarks so far were measured on **24 GiB M3 and M4 MacBook Airs** (~100–120 GB/s memory bandwidth, ~3.0–3.2 GB/s internal NVMe, 16–24 MiB laptop SLC; see [`paper/logs/fourmac-20261219-ce9396d/`](https://github.com/haoruilee/DeepInfer-Mac/tree/main/paper/logs/fourmac-20"
-    },
-    {
-      "title": "[UI/UX] Add a gentle 2D companion (leaf/orb) to Dashboard and Chat",
-      "url": "https://github.com/hasan2733/panic-support-website/issues/200",
-      "repo": "hasan2733/panic-support-website",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "A small SVG companion with idle breathing bob + blink, eyes-close during breathing exercises, soft smile after journal save; choice of leaf/orb in Settings, hideable, static under reduced-motion. Pure SVG/CSS, no assets, no chat-persona claims (never presented as human/therapist).\n\nAcceptance criter"
-    },
-    {
-      "title": "fix: write three values per keypoint when 0 0 marks a missing point",
-      "url": "https://github.com/lehuuchinh/labelint-rust/issues/200",
-      "repo": "lehuuchinh/labelint-rust",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "With `kpt_shape: [k, 2]` (two values per keypoint), Ultralytics cannot mark a point as missing: `0 0` is trained as a point in the top-left corner. `lint` now reports that as `keypoint-at-origin` (#196), but the fix is tedious by hand: every line of every label file must get a third value per point,"
-    },
-    {
-      "title": "Help test the Feishu channel in a mainland China tenant",
-      "url": "https://github.com/Crokily/pi-durable-bot/issues/200",
-      "repo": "Crokily/pi-durable-bot",
-      "labels": [
-        "help wanted",
-        "status: planned"
-      ],
-      "comments": 6,
-      "body_excerpt": "The Feishu/Lark channel was tested live in a Lark (international) tenant. It was not yet tested in a Feishu (mainland China) tenant, with many people in a group, or at the free plan's monthly API limit. A Feishu tenant needs an account that the maintainers could not get.\n\n**How to help.** If you use"
-    },
-    {
-      "title": "ux(worker): surface actionable error message for InsufficientCommitmentCollateral in Python chain client",
-      "url": "https://github.com/PatrickEleeve/Syngrad/issues/200",
-      "repo": "PatrickEleeve/Syngrad",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue",
-        "python"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Context\n`docs/OPEN_ISSUES_2026-11-12.md` (§4) notes that when a worker lacks free balance for per-commitment collateral (`K`), the Python client currently surfaces only a generic `ExtrinsicFailed` error.\n\n## Deliverables\n- Decode `FlPow.InsufficientCommitmentCollateral` in `fl/flchain_fl/chain_cl"
-    },
-    {
-      "title": "test(java): add edge-case self-tests to data-structures/disjoint-set/Template.java",
-      "url": "https://github.com/Dash10107/dsa-cheatsheet/issues/200",
-      "repo": "Dash10107/dsa-cheatsheet",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "lang:java",
-        "area:data-structures"
-      ],
-      "comments": 0,
-      "body_excerpt": "File: `data-structures/disjoint-set/Template.java`.\n\n### Why this matters\nCI currently compiles and runs this Java template, but `main()` only prints sample output without verifying expected answers. Adding real self-checks makes CI catch regressions automatically (and often catches edge-case bugs!)"
-    },
-    {
-      "title": "Correct the resume row in the JSON errors table of the command reference",
-      "url": "https://github.com/Fallrod2/Jalonne/issues/500",
-      "repo": "Fallrod2/Jalonne",
-      "labels": [
-        "documentation",
-        "good first issue",
-        "P3"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Problem\n\nThe table of failures in docs/commands.md says that `resume` answers exit 1 or 2 with an object holding error and error_code. For ordinary resume this is true only when no session is selected, history is unreadable or Git variables are refused. If the saved worktree is missing, it exits "
+      "body_excerpt": "This error is missing in the handbook:\n\n```\nERROR:  syntax error at or near \"user\"\n```\n\n**How common is it?** We found it in the public log files of about 24 projects on GitHub.\n\n**What to do:** add one small text file, `handbook/errors/postgres/syntax-error.md`, that says why it happens and how to "
     },
     {
       "title": "Add MPL to punkpeye/awesome-mcp-devtools",

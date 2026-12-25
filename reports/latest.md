@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-25T05:47:00+00:00
-- 扫描耗时：73.9 秒
-- GitHub 赏金候选：**9** 条
+- 生成时间：2026-12-25T15:39:21+00:00
+- 扫描耗时：65.5 秒
+- GitHub 赏金候选：**10** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -11,55 +11,56 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [[BOUNTY] Suggestion #1406](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 1. [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+
+- **可信度评分**：60.9/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$50
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 68 笔 ｜ 提交于 2026-12-25T13:18:05Z
+- 判断依据：金额 $50；零评论，竞品少；有 7 个真人合并PR；历史结清 68 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 2. [[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+
+- **可信度评分**：60.9/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$50
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 68 笔 ｜ 提交于 2026-12-25T13:18:05Z
+- 判断依据：金额 $50；零评论，竞品少；有 7 个真人合并PR；历史结清 68 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 3. [[BOUNTY] Suggestion #1406](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：59.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-25T05:35:22Z
+- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-25T14:18:57Z
 - 判断依据：未标注金额；仅 1 条评论；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 4. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★972 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-19T14:53:19Z
-- 判断依据：未标注金额；零评论，竞品少；5 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；零评论，竞品少；6 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 3. [[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
-
-- **可信度评分**：49.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
-- **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
-- **大陆可收款**：⛔ 否
-- 仓库信号：★548 ｜ 历史结清赏金 380 笔 ｜ 提交于 2026-12-25T05:31:22Z
-- 判断依据：未标注金额；仅 2 条评论；近期有 94 个真人合并PR，仓库真实运作；历史结清 380 笔赏金；0 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 4. [[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 5. [[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：49.0/100 ｜ 仓库：`Ikalus1988/MisakaNet`
 - **结算通道**：`opire_crypto` — 加密货币结算在大陆存在合规风险，不建议
 - **大陆可收款**：⛔ 否
-- 仓库信号：★548 ｜ 历史结清赏金 380 笔 ｜ 提交于 2026-12-25T05:31:22Z
-- 判断依据：未标注金额；仅 2 条评论；近期有 94 个真人合并PR，仓库真实运作；历史结清 380 笔赏金；0 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
+- 仓库信号：★548 ｜ 历史结清赏金 380 笔 ｜ 提交于 2026-12-25T15:38:06Z
+- 判断依据：未标注金额；仅 2 条评论；近期有 91 个真人合并PR，仓库真实运作；历史结清 380 笔赏金；0 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 5. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 6. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
 - **金额**：$400
 - **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
 - **大陆可收款**：⛔ 否
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
-- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
-
-### 6. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
-
-- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
-- **金额**：$400
-- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
-- **大陆可收款**：⛔ 否
-- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
-- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
 ### 7. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
@@ -68,9 +69,18 @@
 - **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
 - **大陆可收款**：⛔ 否
 - 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
-- 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
 
-### 8. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 8. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 9. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：48.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
@@ -78,7 +88,7 @@
 - 仓库信号：★177 ｜ 历史结清赏金 None 笔 ｜ 提交于 2026-12-24T03:24:48Z
 - 判断依据：未标注金额；仅 1 条评论；近期有 91 个真人合并PR，仓库真实运作；1 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
-### 9. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
+### 10. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/24)
 
 - **可信度评分**：46.0/100 ｜ 仓库：`ubiquity-os-storage/arbitrage-bot`
 - **金额**：$400
@@ -98,7 +108,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P2. [Multiple Matchmaking Comments](https://github.com/devpool-directory/devpool-directory/issues/6230)
 
@@ -106,7 +116,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P3. [Resolve the selected RPC when each request is made](https://github.com/devpool-directory/devpool-directory/issues/6141)
 
@@ -114,7 +124,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P4. [Apply the health-check deadline to response decoding](https://github.com/devpool-directory/devpool-directory/issues/6140)
 
@@ -122,7 +132,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P5. [Dismiss reverted-receipt toasts when the status clears](https://github.com/devpool-directory/devpool-directory/issues/6139)
 
@@ -130,7 +140,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P6. [Honor no-transform and strip modern digest headers when rewriting HTML](https://github.com/devpool-directory/devpool-directory/issues/6021)
 
@@ -138,7 +148,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P7. [Preserve explicit repository choice and title edits in the proposal router](https://github.com/devpool-directory/devpool-directory/issues/6019)
 
@@ -146,7 +156,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P8. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
@@ -154,7 +164,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P9. [Generalized "GitHub Webhook + Contributor Role -> Rewards" With Config v3](https://github.com/devpool-directory/devpool-directory/issues/6246)
 
@@ -162,7 +172,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P10. [Check dev experience on starting an issue](https://github.com/devpool-directory/devpool-directory/issues/6244)
 
@@ -170,7 +180,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P11. [CI: fix `check_storage_layout` for new contracts](https://github.com/devpool-directory/devpool-directory/issues/6221)
 
@@ -178,7 +188,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P12. [Integrate Wallet Connect via Reown AppKit](https://github.com/devpool-directory/devpool-directory/issues/5874)
 
@@ -186,7 +196,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P13. [Formal verification](https://github.com/devpool-directory/devpool-directory/issues/5845)
 
@@ -194,7 +204,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P14. [premade configs that are hands-off for partners](https://github.com/devpool-directory/devpool-directory/issues/5837)
 
@@ -202,7 +212,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Price: 300 USD, Time: <4 Hours, Priority: 2 (Medium)
-- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P15. [E2E Smoke (Playwright) – Handoff](https://github.com/devpool-directory/devpool-directory/issues/5081)
 
@@ -210,7 +220,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Price: 300 USD, Time: <4 Hours, Priority: 2 (Medium)
-- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；12 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；13 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ## 三、Opire 平台赏金
 
@@ -231,30 +241,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Tests: Cover icon limits, caching and the result cap in src/agent/mcp-registry.j — `hubforge-labs/Knitz` (1 评论)
-  - https://github.com/hubforge-labs/Knitz/issues/200
-- Juego nuevo: Salto de papel (plataformas) — `Bitcoindefi/stellar-game-hub` (0 评论)
-  - https://github.com/Bitcoindefi/stellar-game-hub/issues/20
-- [Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and to — `rawdawg-audio/rawDAWg` (0 评论)
-  - https://github.com/rawdawg-audio/rawDAWg/issues/200
-- Some errors of /election create don't say what to fix — `b0gz1b/dove` (0 评论)
-  - https://github.com/b0gz1b/dove/issues/200
-- Add error: 413 Payload Too Large — `ultradevx/oopsdex` (0 评论)
-  - https://github.com/ultradevx/oopsdex/issues/200
-- Ten people outside the project finish something with Ponko — `ponkoengine/ponko` (1 评论)
-  - https://github.com/ponkoengine/ponko/issues/1218
-- Make emergency facility cache resilient to malformed stored values — `samyak1hub/UrbanTwinAI` (0 评论)
-  - https://github.com/samyak1hub/UrbanTwinAI/issues/200
-- Docs: describe the response panel while sending and after a failed send — `kunalgoesbyken/gostman` (1 评论)
-  - https://github.com/kunalgoesbyken/gostman/issues/200
-- Settings, General: let me set my typing speed for the "Time saved" number — `kunalgoesbyken/pith` (0 评论)
-  - https://github.com/kunalgoesbyken/pith/issues/200
-- Plan 104 — Named and External Credentials and HTTP callouts — `occupysaas/salescompel` (2 评论)
-  - https://github.com/occupysaas/salescompel/issues/200
-- svg: apply six-component matrix transforms to painted geometry — `lucid-softworks/browser` (0 评论)
-  - https://github.com/lucid-softworks/browser/issues/200
-- Multiaxial cycle counting, phase 2: Modified Wang-Brown counting of general load — `andreachiocca/multiaxial-fatigue` (0 评论)
-  - https://github.com/andreachiocca/multiaxial-fatigue/issues/200
+- Проверить передачу управления сезоном после выхода ведущего — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/25
+- Проверить повторный вход в комнату для двоих — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/24
+- Добавить тест на доступность точек появления в лагере — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/23
+- Заменить одну текстовую правку сцены явным параметром — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/22
+- Измерить время запуска игры до первого кадра — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/21
+- Проверять внутренние ссылки документации в тестах — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/20
+- Подготовить собственный вариант звука шагов по дереву — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/19
+- Уточнить условия использования фоновых записей лагеря — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/18
+- Сравнить освещение пристани на закате и ночью — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/17
+- Проверить, не пересекают ли ветки стены и окна домиков — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/16
+- Сделать эскиз уличного стенда у столовой — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/15
+- Нарисовать эскиз указателя к лесному озеру — `ivan88899916/everlastingsummer-3d` (0 评论)
+  - https://github.com/ivan88899916/everlastingsummer-3d/issues/14
 
 ---
 
