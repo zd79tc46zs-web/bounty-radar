@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-25T21:17:25+00:00",
-  "duration_sec": 72.5,
+  "generated_at": "2026-12-26T05:41:20+00:00",
+  "duration_sec": 72.6,
   "bounties": [
+    {
+      "number": "133",
+      "title": "[BOUNTY $10000] turfin-logic/bounty-finder-bot#10 — 🛡️ [BOUNTY PATROL]: Etsy (1 HIGH/CRIT candidates | $10,000)",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T05:20:47Z",
+      "updated_at": "2026-12-26T05:30:13Z",
+      "body_excerpt": "Bounty: $10000\nLanguage: Python\nScore: 10885.4\nLink: https://github.com/turfin-logic/bounty-finder-bot/issues/10\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 73.0,
+        "amount": 10000.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $10000",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
     {
       "number": "118",
       "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
@@ -11,12 +59,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 18,
+        "open_issues": 26,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-25T20:43:59Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 532,
+        "size_kb": 426,
         "license": "MIT",
         "closed_bounties": 68,
         "merged_prs": 7,
@@ -59,12 +107,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 18,
+        "open_issues": 26,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-25T20:43:59Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 532,
+        "size_kb": 426,
         "license": "MIT",
         "closed_bounties": 68,
         "merged_prs": 7,
@@ -107,12 +155,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 18,
+        "open_issues": 26,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-25T20:43:59Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 532,
+        "size_kb": 426,
         "license": "MIT",
         "closed_bounties": 68,
         "merged_prs": 7,
@@ -123,11 +171,10 @@
       "labels": [
         "bounty",
         "lang:python",
-        "open",
-        "claimed"
+        "open"
       ],
       "created_at": "2026-12-25T20:32:36Z",
-      "updated_at": "2026-12-25T20:41:17Z",
+      "updated_at": "2026-12-26T02:09:56Z",
       "body_excerpt": "Bounty: $75\nLanguage: Python\nScore: 81.6\nLink: https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/52\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "analysis": {
         "score": 59.1,
@@ -139,7 +186,7 @@
         "time_budget_min": null,
         "reasons": [
           "金额 $75",
-          "仅 1 条评论",
+          "仅 2 条评论",
           "有 7 个真人合并PR",
           "历史结清 68 笔赏金",
           "0 天内有提交，项目活跃",
@@ -148,50 +195,290 @@
       }
     },
     {
-      "number": "1485",
-      "title": "[BOUNTY] Suggestion #1406",
+      "number": "132",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2897 — [bounty] Eligibility check for a two-lane ferry loading Python port",
       "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
-      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "repo": "Bx1-dev/bounty-board",
       "repo_info": {
-        "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
-        "stars": 65,
-        "forks": 423,
-        "open_issues": 138,
-        "created_at": "2024-06-03T00:09:18Z",
-        "pushed_at": "2026-12-25T14:18:57Z",
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
         "archived": false,
-        "watchers": 4,
-        "size_kb": 3738063,
-        "license": "AGPL-3.0",
-        "closed_bounties": 46,
-        "merged_prs": 25,
-        "human_merged_prs": 25,
-        "external_merged_prs": 25,
-        "contributors": 100
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
       },
       "labels": [
-        "bounty"
+        "bounty",
+        "lang:python",
+        "open"
       ],
-      "created_at": "2026-12-23T21:43:27Z",
-      "updated_at": "2026-12-24T13:35:16Z",
-      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nAdd randomly generated serial numbers to firearms for RP enhancement. It should be viewable upon inspecting a firearm like the weapon manufacturer brand that's stamped onto it.\n\nThey could be used by the warden to keep track of the armory's inventory with more detail or they could be used by anybody on the station to memorize which specific gun belongs to who.\n\nI believe an addition like this would add a bit more realism to the world and also open the door to more ways to collect evidence regarding crimes, I think it would be a nic",
+      "created_at": "2026-12-26T04:42:32Z",
+      "updated_at": "2026-12-26T04:54:06Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2897\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "analysis": {
-        "score": 59.0,
-        "amount": null,
-        "rail": "paypal",
-        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
-        "cn_payout_possible": true,
-        "auto_fit": "待判",
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
         "time_budget_min": null,
         "reasons": [
-          "未标注金额",
-          "仅 1 条评论",
-          "近期有 25 个真人合并PR，仓库真实运作",
-          "历史结清 46 笔赏金",
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
           "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "131",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2896 — [bounty] Python port — cold-chain temperature excursion summary",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T04:36:43Z",
+      "updated_at": "2026-12-26T04:45:25Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2896\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "129",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2884 — [bounty] Buishand range test — eligibility question before claiming",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T02:08:28Z",
+      "updated_at": "2026-12-26T02:27:26Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2884\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "123",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2863 — [bounty] Python port of a thermal printer row cooldown simulator",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-25T22:39:09Z",
+      "updated_at": "2026-12-25T22:52:15Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2863\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "126",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — detect long floats across a weaving repeat",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T01:24:42Z",
+      "updated_at": "2026-12-26T02:09:46Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2882\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 54.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "仅 2 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "124",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.ltl tutorial — why Berlin sees 02:30 twice",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T00:56:49Z",
+      "updated_at": "2026-12-26T02:09:50Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2880\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 54.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "仅 2 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
         ]
       }
     },
@@ -260,16 +547,16 @@
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 548,
         "forks": 234,
-        "open_issues": 96,
+        "open_issues": 99,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-25T19:16:11Z",
+        "pushed_at": "2026-12-26T05:32:48Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 145819,
+        "size_kb": 147164,
         "license": "Apache-2.0",
         "closed_bounties": 380,
-        "merged_prs": 94,
-        "human_merged_prs": 92,
+        "merged_prs": 95,
+        "human_merged_prs": 95,
         "external_merged_prs": 0,
         "contributors": 87
       },
@@ -295,7 +582,7 @@
         "reasons": [
           "未标注金额",
           "仅 2 条评论",
-          "近期有 92 个真人合并PR，仓库真实运作",
+          "近期有 95 个真人合并PR，仓库真实运作",
           "历史结清 380 笔赏金",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -479,7 +766,7 @@
         "reward"
       ],
       "created_at": "2026-11-02T10:36:30Z",
-      "updated_at": "2026-12-22T06:00:30Z",
+      "updated_at": "2026-12-26T04:15:31Z",
       "body_excerpt": "## 背景\n\n由于交大的院系和网络信息发布平台众多，并且尚不明确是否遵循相同的模板，如何让每个学生能够自由订阅并接收到自己官网的消息，是一个亟待解决的问题。\n\n## 要求\n\n需要建立一个框架，允许用户自己选择订阅那些消息源，比如教务处，自己的学院，创新创业官网等等。\n\n禁止将所有的院校公告发布网页直接硬编码穷举，每一个都做定制化适配。\n\n考虑到后续学校可能有新学院的成立，这套框架应该能够尽可能兼容用户自己输入的URL。\n\n附件，下载验证码等问题不在此不详述。\n\n## PR\n\n如果您有解决此issue的方法，欢迎发起PR。请在PR中描述清楚：\n- 该框架的原理\n- 使用的测试\n- 解析成功率 等等\n\n务必附上截图实例。\n\n可以在PR中直接 @ 作者，我们会尽快处理。\n\n## 其他\n\n如果PR能够解决此issue，我们会诚挚邀请你加入Dela的初始团队，并且你会在Dela后续的维护中承担更大的责任，并获得更大的决定权，并为您提供一些资金资助。\n\n我们也会考虑帮助您将此方案转化可以推荐给学校导师的成果。\n\n此issue向所有人公开，我们会根据PR顺序来审阅。",
       "analysis": {
         "score": 48.0,
@@ -491,7 +778,7 @@
         "time_budget_min": null,
         "reasons": [
           "未标注金额",
-          "仅 1 条评论",
+          "仅 2 条评论",
           "近期有 90 个真人合并PR，仓库真实运作",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -541,7 +828,7 @@
           "金额 $400",
           "16 条评论，竞争激烈",
           "有 5 个真人合并PR",
-          "2 天内有提交，项目活跃",
+          "3 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -2047,7 +2334,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "16 天内有提交，项目活跃",
+          "17 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -2282,7 +2569,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "16 天内有提交，项目活跃",
+          "17 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2449,7 +2736,7 @@
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
         "forks": 56,
-        "open_issues": 30,
+        "open_issues": 31,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2480,7 +2767,7 @@
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
         "forks": 56,
-        "open_issues": 30,
+        "open_issues": 31,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2514,7 +2801,7 @@
         "watchers": 0,
         "size_kb": 11,
         "license": null,
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2538,7 +2825,7 @@
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
         "forks": 56,
-        "open_issues": 30,
+        "open_issues": 31,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2574,7 +2861,7 @@
         "watchers": 0,
         "size_kb": 2924,
         "license": "Apache-2.0",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2603,7 +2890,7 @@
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2614,6 +2901,43 @@
   ],
   "signals": [
     {
+      "title": "【开发任务】E30 插件审计日志与权限变更记录",
+      "url": "https://github.com/mxl2498/fangcun-draw/issues/200",
+      "repo": "mxl2498/fangcun-draw",
+      "labels": [
+        "help wanted",
+        "开发任务"
+      ],
+      "comments": 0,
+      "body_excerpt": "## 目标与范围\n记录插件安装/启用/停用/权限授予/执行结果（成功/失败/被拒）到本地审计日志，字段脱敏不含密钥与客户文本，提供查看与清理；失败不丢日志。\n\n## 验收\n- [ ] 关键事件均有记录且不含敏感数据；查看/清理可用\n- [ ] 日志损坏或写失败时功能保持可用并提示\n- [ ] 离线测试覆盖\n- [ ] 提交实现说明与离线测试结果；涉及界面附截图，新增/修改键在 24 个语言包中同步。\n\n## 认领与交付\n先查看本帖评论和开放 PR，回复「认领 + 预计时间 + 涉及模块」。共用入口请先协调，一项一个 PR，避免重复开发。\n\n从最新 `main` 建独立分支，英文提交并附 DCO"
+    },
+    {
+      "title": "Core tests fail on Julia pre in `test/DeepSplitting.jl:180`",
+      "url": "https://github.com/SciML/HighDimPDE.jl/issues/200",
+      "repo": "SciML/HighDimPDE.jl",
+      "labels": [
+        "bug",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "> 🚧 **UNREVIEWED — awaiting review by @ChrisRackauckas.** Filed by an AI agent running as @ChrisRackauckas; Chris has not seen this.\n> Harness: Antigravity · Model: Gemini Helium (High)\n> Conversation: local session f7789916-ffa6-477d-be72-dd4b89b6731c (no session URL)\n\nDefault-branch `Tests` workfl"
+    },
+    {
+      "title": "TypeScript pack: ast-grep rules",
+      "url": "https://github.com/danpamine/plinth/issues/200",
+      "repo": "danpamine/plinth",
+      "labels": [
+        "help wanted",
+        "sdd: ready",
+        "size: m",
+        "type: task",
+        "priority: low",
+        "area: packs"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Goal\nAdd the TypeScript ast-grep rules that keep tests and the pipeline honest, each with rule tests. Rules about architecture or about a framework are not shipped.\n\n## Audience\nOpen to contributors. Comment on the issue to claim it.\n\n## Project rules\n- ER-002 English only: all repository content"
+    },
+    {
       "title": "[Launch] Delete hooks and other layers the app no longer needs",
       "url": "https://github.com/TelegramMessenger/telegram-macos/issues/3885",
       "repo": "TelegramMessenger/telegram-macos",
@@ -2623,21 +2947,8 @@
         "code-removal",
         "launch"
       ],
-      "comments": 352,
+      "comments": 424,
       "body_excerpt": "**Goal:** less code between the app and its packages. The best request here deletes more than it adds, and the app does the same as before.\n\nMany `*Hooks` structs exist only because the Mac app target used to fill them in. Now `packages/AppWiring` does it once for the Mac, Linux and Windows, so a pa"
-    },
-    {
-      "title": "Group call ends for everyone when one person hangs up",
-      "url": "https://github.com/blinkerbit/aird/issues/200",
-      "repo": "blinkerbit/aird",
-      "labels": [
-        "bug",
-        "help wanted",
-        "frontend",
-        "backend"
-      ],
-      "comments": 1,
-      "body_excerpt": "**Good for:** backend or full-stack developers\n\n## The problem\nIn a call with three people, when one presses **End**, the others see \"Call ended\" too.\n\n1. Turn on calls (see `docs/calls.md`) and make a group with three people.\n2. Start a video call and have both others accept.\n3. One of the two pres"
     },
     {
       "title": "Normalize.entriesToJObj reads caller-owned collections twice and has no documented mutation contract",
@@ -2789,19 +3100,6 @@
       "body_excerpt": "The Home page shows \"Time saved today\". Pith works it out from how many characters of text it added for you, divided by a typing speed. That speed is the config key `typing_wpm`, and it is 40 words a minute unless you edit `config.toml` by hand. Nothing in Settings says that the number is an estimat"
     },
     {
-      "title": "Plan 104 — Named and External Credentials and HTTP callouts",
-      "url": "https://github.com/occupysaas/salescompel/issues/200",
-      "repo": "occupysaas/salescompel",
-      "labels": [
-        "help wanted",
-        "path",
-        "claimed",
-        "track:i"
-      ],
-      "comments": 2,
-      "body_excerpt": "Brief: [https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md](https://github.com/occupysaas/salescompel/blob/main/docs/paths/plan-104-named-credentials-callouts.md)\n\nTrack: I — Integration surfaces (each item independent) · Size: Full · Roadmap §5 ite"
-    },
-    {
       "title": "svg: apply six-component matrix transforms to painted geometry",
       "url": "https://github.com/lucid-softworks/browser/issues/200",
       "repo": "lucid-softworks/browser",
@@ -2848,18 +3146,6 @@
       "body_excerpt": "\n[awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) is a community list for the LangChain and LangGraph ecosystem. regulog has a tested LangGraph adapter, so listing it under **Security & Governance** helps LangGraph users who need compliance checks find it. This issue asks you to p"
     },
     {
-      "title": "M-Series Chip Matrix & Per-Chip Kernel/I/O Optimization (M1–M4, Pro / Max / Ultra, 16–192+ GiB) / 更多 M 系列芯片实测与针对性优化",
-      "url": "https://github.com/haoruilee/DeepInfer-Mac/issues/12",
-      "repo": "haoruilee/DeepInfer-Mac",
-      "labels": [
-        "help wanted",
-        "benchmark",
-        "performance"
-      ],
-      "comments": 36,
-      "body_excerpt": "All published DeepInfer-Mac benchmarks so far were measured on **24 GiB M3 and M4 MacBook Airs** (~100–120 GB/s memory bandwidth, ~3.0–3.2 GB/s internal NVMe, 16–24 MiB laptop SLC; see [`paper/logs/fourmac-20261219-ce9396d/`](https://github.com/haoruilee/DeepInfer-Mac/tree/main/paper/logs/fourmac-20"
-    },
-    {
       "title": "Add error: syntax error at or near (PostgreSQL)",
       "url": "https://github.com/ultradevx/oopsdex/issues/500",
       "repo": "ultradevx/oopsdex",
@@ -2882,16 +3168,6 @@
       ],
       "comments": 0,
       "body_excerpt": "[awesome-mcp-devtools](https://github.com/punkpeye/awesome-mcp-devtools) lists developer tools for the Model Context Protocol, with a **Proxies and Gateways** subsection. MPL is a proxy for MCP traffic that adds schema contracts, quality scores and an audit log.\n\n## The list\n\n- **List:** [punkpeye/a"
-    },
-    {
-      "title": "Add a README for dvara-pii-detection",
-      "url": "https://github.com/dvarahq/dvara-ai-gateway/issues/500",
-      "repo": "dvarahq/dvara-ai-gateway",
-      "labels": [
-        "good first issue"
-      ],
-      "comments": 2,
-      "body_excerpt": "`dvara-pii-detection` is a library on its own: the pattern registry, the regex detector, the checksum validators and the PII settings. It has no README, so a reader has to open the code to learn what it finds.\n\n**What to do**\n- Add `dvara-pii-detection/README.md`, a short page that says:\n  - what it"
     },
     {
       "title": "[Frontend DX] Contributor UI architecture guide: Storybook / doc example",
@@ -2989,6 +3265,16 @@
       ],
       "comments": 1,
       "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
+    },
+    {
+      "title": "Display project preview image",
+      "url": "https://github.com/osscameroon/website/issues/500",
+      "repo": "osscameroon/website",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
     }
   ]
 }

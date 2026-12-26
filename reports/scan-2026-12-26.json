@@ -1,0 +1,3280 @@
+{
+  "generated_at": "2026-12-26T05:41:20+00:00",
+  "duration_sec": 72.6,
+  "bounties": [
+    {
+      "number": "133",
+      "title": "[BOUNTY $10000] turfin-logic/bounty-finder-bot#10 — 🛡️ [BOUNTY PATROL]: Etsy (1 HIGH/CRIT candidates | $10,000)",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T05:20:47Z",
+      "updated_at": "2026-12-26T05:30:13Z",
+      "body_excerpt": "Bounty: $10000\nLanguage: Python\nScore: 10885.4\nLink: https://github.com/turfin-logic/bounty-finder-bot/issues/10\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 73.0,
+        "amount": 10000.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $10000",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "118",
+      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-25T07:03:19Z",
+      "updated_at": "2026-12-25T07:10:31Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Python\nScore: 25.2\nLink: https://github.com/alfrexo95/bounty-bot/issues/142\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "117",
+      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-25T07:03:17Z",
+      "updated_at": "2026-12-25T07:09:18Z",
+      "body_excerpt": "Bounty: $50\nLanguage: Python\nScore: 82.8\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 60.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "119",
+      "title": "[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] Python LangGraph buyer-agent quickstart with offline mock 402 ",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-25T20:32:36Z",
+      "updated_at": "2026-12-26T02:09:56Z",
+      "body_excerpt": "Bounty: $75\nLanguage: Python\nScore: 81.6\nLink: https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/52\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 59.1,
+        "amount": 75.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $75",
+          "仅 2 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "132",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2897 — [bounty] Eligibility check for a two-lane ferry loading Python port",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T04:42:32Z",
+      "updated_at": "2026-12-26T04:54:06Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2897\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "131",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2896 — [bounty] Python port — cold-chain temperature excursion summary",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T04:36:43Z",
+      "updated_at": "2026-12-26T04:45:25Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2896\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "129",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2884 — [bounty] Buishand range test — eligibility question before claiming",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T02:08:28Z",
+      "updated_at": "2026-12-26T02:27:26Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2884\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "123",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2863 — [bounty] Python port of a thermal printer row cooldown simulator",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-25T22:39:09Z",
+      "updated_at": "2026-12-25T22:52:15Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2863\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "126",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — detect long floats across a weaving repeat",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T01:24:42Z",
+      "updated_at": "2026-12-26T02:09:46Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2882\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 54.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "仅 2 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "124",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.ltl tutorial — why Berlin sees 02:30 twice",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 26,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T05:37:54Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 426,
+        "license": "MIT",
+        "closed_bounties": 68,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T00:56:49Z",
+      "updated_at": "2026-12-26T02:09:50Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2880\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 54.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "仅 2 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 68 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "39",
+      "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "XHToken/Spark-X2.6",
+      "repo_info": {
+        "full_name": "XHToken/Spark-X2.6",
+        "stars": 972,
+        "forks": 139,
+        "open_issues": 32,
+        "created_at": "2026-08-24T06:36:40Z",
+        "pushed_at": "2026-12-19T14:53:19Z",
+        "archived": false,
+        "watchers": 8,
+        "size_kb": 11640,
+        "license": "Apache-2.0",
+        "closed_bounties": null,
+        "merged_prs": null,
+        "human_merged_prs": null,
+        "external_merged_prs": null,
+        "contributors": 2
+      },
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "HER Hack-Astron",
+        "reward",
+        "bounty",
+        "area/community",
+        "priority/p2",
+        "effort/unknown",
+        "risk/unknown",
+        "triage/core"
+      ],
+      "created_at": "2026-12-15T09:54:13Z",
+      "updated_at": "2026-12-16T02:38:18Z",
+      "body_excerpt": "## HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge\n\nA sensor goes quiet for ten minutes. When readings return, a student looking at the display asks, “Did the room cool down, or did the sensor stop reporting?” Build something that helps a person answer a question like this on hardware you can test.\n\nChoose a physical device, a user and one result they can check. Use a skill from [SkillHub][market] to guide the task and locally run an official Spark-X2.6 model or a derivative of one for one identifiable step. Spark can run on the device itself or on a local computer connected to it. Sh",
+      "analysis": {
+        "score": 50.0,
+        "amount": null,
+        "rail": "paypal",
+        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
+        "cn_payout_possible": true,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "零评论，竞品少",
+          "6 天内有提交，项目活跃",
+          "需求描述详实",
+          "属低门槛友好型任务",
+          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "6972",
+      "title": "[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Ikalus1988/MisakaNet",
+      "repo_info": {
+        "full_name": "Ikalus1988/MisakaNet",
+        "stars": 548,
+        "forks": 234,
+        "open_issues": 99,
+        "created_at": "2026-04-29T15:16:22Z",
+        "pushed_at": "2026-12-26T05:32:48Z",
+        "archived": false,
+        "watchers": 26,
+        "size_kb": 147164,
+        "license": "Apache-2.0",
+        "closed_bounties": 380,
+        "merged_prs": 95,
+        "human_merged_prs": 95,
+        "external_merged_prs": 0,
+        "contributors": 87
+      },
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "bounty",
+        "zero-bounty",
+        "docs-only",
+        "keep"
+      ],
+      "created_at": "2026-12-24T12:24:34Z",
+      "updated_at": "2026-12-25T12:29:30Z",
+      "body_excerpt": "> **长期置顶任务 · 不设截止日 · 不关闭。** 一次做一个客户端、写一篇文档；随时可以领。（更新于 2026-12-25）\n\n## 现状（为什么缺）\n`docs/data/clients.json` 是 `/install/` 客户端表的唯一数据源，安装器支持 18 个客户端。**13 个已有接入页**；`docs/integrations/` 里还剩 **4 个客户端无接入页**，另有 1 个已有页但尚未挂链。\n\n**2026-12-25 新合并**（#7000 / #7002）：`codex`（Codex CLI）、`hermes`（Hermes）、`openclaw`（OpenClaw）、`codewhale`（codewhale）——这 4 个已从下表移出。剩下的是：\n\n| client id | 名称 | 现状 |\n|---|---|---|\n| `vscode` | VS Code (Copilot) | 无页 · docs:null · 安装器 print-only |\n| `windsurf` | Windsurf | 无页 · docs:null · print-only |\n| `cline` | Cline | 无页 · docs:null · 唯一自动写入（`~/.cline/data/settings/cline_mcp_settings.json",
+      "analysis": {
+        "score": 49.0,
+        "amount": null,
+        "rail": "opire_crypto",
+        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
+        "cn_payout_possible": false,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "仅 2 条评论",
+          "近期有 95 个真人合并PR，仓库真实运作",
+          "历史结清 380 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "属低门槛友好型任务",
+          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "6229",
+      "title": "Automating Call To Action Delivery (Repo XP Report)",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": 0,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <1 Week",
+        "Price: 400 USD"
+      ],
+      "created_at": "2026-10-22T15:07:17Z",
+      "updated_at": "2026-10-29T20:17:58Z",
+      "body_excerpt": "https://github.com/ubiquity/business-development/issues/196",
+      "analysis": {
+        "score": 48.0,
+        "amount": 400.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $400",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "6227",
+      "title": "Multi Chain Arbitrage",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": 0,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <1 Week",
+        "Price: 400 USD"
+      ],
+      "created_at": "2026-10-22T15:06:58Z",
+      "updated_at": "2026-10-29T20:18:12Z",
+      "body_excerpt": "https://github.com/ubiquity/arbitrage-bot/issues/7",
+      "analysis": {
+        "score": 48.0,
+        "amount": 400.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $400",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "4998",
+      "title": "Multi Chain Arbitrage",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": 0,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <1 Week",
+        "Price: 400 USD"
+      ],
+      "created_at": "2025-10-12T10:40:52Z",
+      "updated_at": "2026-12-07T07:28:59Z",
+      "body_excerpt": "https://github.com/ubiquity/arbitrage-bot/issues/7",
+      "analysis": {
+        "score": 48.0,
+        "amount": 400.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $400",
+          "仅 2 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "185",
+      "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "Chang-Yo/Dela",
+      "repo_info": {
+        "full_name": "Chang-Yo/Dela",
+        "stars": 177,
+        "forks": 28,
+        "open_issues": 16,
+        "created_at": "2026-09-09T15:56:29Z",
+        "pushed_at": "2026-12-25T17:14:50Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 81958,
+        "license": "GPL-3.0",
+        "closed_bounties": null,
+        "merged_prs": 96,
+        "human_merged_prs": 90,
+        "external_merged_prs": 1,
+        "contributors": 17
+      },
+      "labels": [
+        "enhancement",
+        "reward"
+      ],
+      "created_at": "2026-11-02T10:36:30Z",
+      "updated_at": "2026-12-26T04:15:31Z",
+      "body_excerpt": "## 背景\n\n由于交大的院系和网络信息发布平台众多，并且尚不明确是否遵循相同的模板，如何让每个学生能够自由订阅并接收到自己官网的消息，是一个亟待解决的问题。\n\n## 要求\n\n需要建立一个框架，允许用户自己选择订阅那些消息源，比如教务处，自己的学院，创新创业官网等等。\n\n禁止将所有的院校公告发布网页直接硬编码穷举，每一个都做定制化适配。\n\n考虑到后续学校可能有新学院的成立，这套框架应该能够尽可能兼容用户自己输入的URL。\n\n附件，下载验证码等问题不在此不详述。\n\n## PR\n\n如果您有解决此issue的方法，欢迎发起PR。请在PR中描述清楚：\n- 该框架的原理\n- 使用的测试\n- 解析成功率 等等\n\n务必附上截图实例。\n\n可以在PR中直接 @ 作者，我们会尽快处理。\n\n## 其他\n\n如果PR能够解决此issue，我们会诚挚邀请你加入Dela的初始团队，并且你会在Dela后续的维护中承担更大的责任，并获得更大的决定权，并为您提供一些资金资助。\n\n我们也会考虑帮助您将此方案转化可以推荐给学校导师的成果。\n\n此issue向所有人公开，我们会根据PR顺序来审阅。",
+      "analysis": {
+        "score": 48.0,
+        "amount": null,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "仅 2 条评论",
+          "近期有 90 个真人合并PR，仓库真实运作",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "7",
+      "title": "Multi Chain Arbitrage",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "repo": "ubiquity-os-storage/arbitrage-bot",
+      "repo_info": {
+        "full_name": "ubiquity-os-storage/arbitrage-bot",
+        "stars": 0,
+        "forks": 7,
+        "open_issues": 5,
+        "created_at": "2024-10-04T10:44:04Z",
+        "pushed_at": "2026-12-23T02:30:38Z",
+        "archived": false,
+        "watchers": 1,
+        "size_kb": 403,
+        "license": null,
+        "closed_bounties": 0,
+        "merged_prs": 5,
+        "human_merged_prs": 5,
+        "external_merged_prs": 5,
+        "contributors": 6
+      },
+      "labels": [
+        "Price: 400 USD",
+        "Time: <1 Week",
+        "Priority: 1 (Normal)"
+      ],
+      "created_at": "2025-07-23T15:27:43Z",
+      "updated_at": "2026-12-23T02:42:21Z",
+      "body_excerpt": "This bot must target the following markets for now:\n1. Mainnet https://www.curve.finance/dex/ethereum/pools/factory-stable-ng-164/swap/\n2. Gnosis https://www.curve.finance/dex/xdai/pools/factory-stable-ng-29/swap/\n\nThe cross chain mechanism arbitrage is more complex because it would move liquidity back to Mainnet. For example, because now we have UUSD trading at $0.97 on Gnosis:\n\n1. DAI -> bridge -> xDAI -> WXDAI\n2. buy UUSD at a 3% discount \n3. bridge UUSD to Mainnet\n4. Sell UUSD for LUSD\n5. Profit 3% in LUSD\n\nThe system would have to estimate all the gas fees involved in the bridging and do ",
+      "analysis": {
+        "score": 46.0,
+        "amount": 400.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $400",
+          "16 条评论，竞争激烈",
+          "有 5 个真人合并PR",
+          "3 天内有提交，项目活跃",
+          "需求描述详实",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    }
+  ],
+  "pool": [
+    {
+      "number": "6239",
+      "title": "Honor no-transform and strip modern digest headers when rewriting HTML",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6239",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 2 (Medium)",
+        "Price: 75 USD",
+        "Time: <1 Hour"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/ubq.fi-router/issues/37",
+      "analysis": {
+        "score": 50.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "6230",
+      "title": "Multiple Matchmaking Comments",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6230",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 2 (Medium)",
+        "Price: 75 USD",
+        "Time: <1 Hour"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/94",
+      "analysis": {
+        "score": 50.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "6141",
+      "title": "Resolve the selected RPC when each request is made",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6141",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 2 (Medium)",
+        "Price: 75 USD",
+        "Time: <1 Hour"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/stake.ubq.fi/issues/43",
+      "analysis": {
+        "score": 50.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "6140",
+      "title": "Apply the health-check deadline to response decoding",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6140",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 2 (Medium)",
+        "Price: 75 USD",
+        "Time: <1 Hour"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/stake.ubq.fi/issues/45",
+      "analysis": {
+        "score": 50.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "仅 2 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "6139",
+      "title": "Dismiss reverted-receipt toasts when the status clears",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6139",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 2 (Medium)",
+        "Price: 75 USD",
+        "Time: <1 Hour"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/stake.ubq.fi/issues/44",
+      "analysis": {
+        "score": 50.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "6021",
+      "title": "Honor no-transform and strip modern digest headers when rewriting HTML",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6021",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 2 (Medium)",
+        "Price: 75 USD",
+        "Time: <1 Hour"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/ubq.fi-router/issues/37",
+      "analysis": {
+        "score": 50.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "6019",
+      "title": "Preserve explicit repository choice and title edits in the proposal router",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6019",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 2 (Medium)",
+        "Price: 75 USD",
+        "Time: <1 Hour"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/.github/issues/137",
+      "analysis": {
+        "score": 50.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "6251",
+      "title": "New Proposal Router",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6251",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/.github/issues/123",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "仅 3 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "6246",
+      "title": "Generalized \"GitHub Webhook + Contributor Role -> Rewards\" With Config v3",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6246",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os/plugins-wishlist/issues/47",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "仅 2 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "6244",
+      "title": "Check dev experience on starting an issue",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6244",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os/plugins-wishlist/issues/26",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "仅 2 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "6221",
+      "title": "CI: fix `check_storage_layout` for new contracts",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6221",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/ubiquity-dollar/issues/972",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5874",
+      "title": "Integrate Wallet Connect via Reown AppKit",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5874",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/uusd.ubq.fi/issues/24",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "仅 3 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5845",
+      "title": "Formal verification",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5845",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/ubiquity-dollar/issues/926",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "仅 2 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5837",
+      "title": "premade configs that are hands-off for partners",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5837",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Price: 300 USD",
+        "Time: <4 Hours",
+        "Priority: 2 (Medium)"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os/ubiquity-os-plugin-installer/issues/43",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 240,
+        "reasons": [
+          "金额 $300",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 4 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5081",
+      "title": "E2E Smoke (Playwright) – Handoff",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5081",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Price: 300 USD",
+        "Time: <4 Hours",
+        "Priority: 2 (Medium)"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/stake.ubq.fi/issues/4",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 240,
+        "reasons": [
+          "金额 $300",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 4 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5079",
+      "title": "Error Handling & Status Toasts – Handoff",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5079",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Price: 300 USD",
+        "Time: <4 Hours",
+        "Priority: 2 (Medium)"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/stake.ubq.fi/issues/8",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 240,
+        "reasons": [
+          "金额 $300",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 4 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5039",
+      "title": "Generalized \"GitHub Webhook + Contributor Role -> Rewards\" No Config v1",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5039",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os/plugins-wishlist/issues/46",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "仅 3 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5027",
+      "title": "Check dev experience on starting an issue",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5027",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os/plugins-wishlist/issues/26",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "仅 3 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5018",
+      "title": "Improving Recommendations",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5018",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Price: 300 USD",
+        "Time: <4 Hours",
+        "Priority: 2 (Medium)"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/55",
+      "analysis": {
+        "score": 50.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 240,
+        "reasons": [
+          "金额 $300",
+          "仅 2 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 4 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "137",
+      "title": "Preserve explicit repository choice and title edits in the proposal router",
+      "url": "https://github.com/ubiquity/.github/issues/137",
+      "repo": "ubiquity/.github",
+      "repo_info": {
+        "full_name": "ubiquity/.github",
+        "stars": 3,
+        "forks": 22,
+        "open_issues": 4,
+        "created_at": "2022-11-10T09:27:18Z",
+        "pushed_at": "2026-12-12T13:43:33Z",
+        "archived": false,
+        "watchers": 2,
+        "size_kb": 890,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 17,
+        "human_merged_prs": 17,
+        "external_merged_prs": 17,
+        "contributors": 7
+      },
+      "labels": [
+        "Time: <1 Hour",
+        "Priority: 2 (Medium)",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "The proposal router forgets an explicit repository confirmation when the user re-picks the already auto-selected value, and it can overwrite a custom title typed while the catalog request is still in flight.\n\nPriority: P2 (Codex review severity, both findings).\nNative review evidence: review `org` (ubiquity/.github proposal composer) on vps, cwd `/home/codex/repos/ubiquity/.github`, reviewed base `12609d2488f2`, reviewed head `b314c3ba466faa19c4caf791a463e58192f065ec`, exit 0, session `01a0c9b4-",
+      "analysis": {
+        "score": 42.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "14 条评论，竞争激烈",
+          "有 17 个真人合并PR",
+          "13 天内有提交，项目活跃",
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "6247",
+      "title": "Config Protection",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6247",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <2 Hours",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os/plugins-wishlist/issues/30",
+      "analysis": {
+        "score": 40.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "仅 2 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "6243",
+      "title": "Self Invalidations",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6243",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <2 Hours",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/pay.ubq.fi/issues/455",
+      "analysis": {
+        "score": 40.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "仅 2 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "6240",
+      "title": "Health Dashboard",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6240",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <2 Hours",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/ubq.fi-router/issues/3",
+      "analysis": {
+        "score": 40.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "6231",
+      "title": "Formal Deduplication",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6231",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <2 Hours",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os-marketplace/text-vector-embeddings/issues/74",
+      "analysis": {
+        "score": 40.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "6220",
+      "title": "CI: fix failing `Diamond Storage Check`",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6220",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <2 Hours",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/ubiquity-dollar/issues/992",
+      "analysis": {
+        "score": 40.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "6142",
+      "title": "Pass transport factories to viem's fallback",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/6142",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <2 Hours",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/stake.ubq.fi/issues/42",
+      "analysis": {
+        "score": 40.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5927",
+      "title": "Generalized \"GitHub Webhook + Contributor Role -> Rewards\" With Config v3",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5927",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os/plugins-wishlist/issues/47",
+      "analysis": {
+        "score": 40.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "11 条评论，竞争中等",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5848",
+      "title": "CI: fix `check_storage_layout` for new contracts",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5848",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/ubiquity-dollar/issues/972",
+      "analysis": {
+        "score": 40.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "9 条评论，竞争中等",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5840",
+      "title": "New Proposal Router",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5840",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/.github/issues/123",
+      "analysis": {
+        "score": 40.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "7 条评论，竞争中等",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5045",
+      "title": "Generalized \"GitHub Webhook + Contributor Role -> Rewards\" Contributor Class v2",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5045",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os/plugins-wishlist/issues/48",
+      "analysis": {
+        "score": 40.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "4 条评论，竞争中等",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "5043",
+      "title": "Callbacks - event handlers and hybrid plugins",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5043",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Time: <1 Day",
+        "Priority: 1 (Normal)",
+        "Price: 300 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os/ubiquity-os-kernel/issues/261",
+      "analysis": {
+        "score": 40.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 1440,
+        "reasons": [
+          "金额 $300",
+          "4 条评论，竞争中等",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 24 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "44",
+      "title": "Dismiss reverted-receipt toasts when the status clears",
+      "url": "https://github.com/ubiquity/stake.ubq.fi/issues/44",
+      "repo": "ubiquity/stake.ubq.fi",
+      "repo_info": {
+        "full_name": "ubiquity/stake.ubq.fi",
+        "stars": 1,
+        "forks": 39,
+        "open_issues": 7,
+        "created_at": "2025-09-03T16:52:42Z",
+        "pushed_at": "2026-12-09T04:05:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 719,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 14,
+        "human_merged_prs": 14,
+        "external_merged_prs": 14,
+        "contributors": 5
+      },
+      "labels": [
+        "Price: 75 USD",
+        "Time: <1 Hour",
+        "Priority: 2 (Medium)"
+      ],
+      "body_excerpt": "## Summary\nA reverted transaction reported on the success channel creates a persistent error toast. The bridge dismisses that toast only when the success message changes, so clearing the status (which happens before every staking action and on wallet changes) leaves the stale revert visible while the channel is empty and the next transaction is pending.\n\n## Trigger\nTrigger a reverted transaction, then start another staking action so the status channel is cleared; the previous revert toast remain",
+      "analysis": {
+        "score": 30.1,
+        "amount": 75.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "30 条评论，竞争激烈",
+          "有 14 个真人合并PR",
+          "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
+          "17 天内有提交，项目活跃",
+          "需求描述详实",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "5954",
+      "title": "CoWSwap Integration Improvements",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5954",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Time: <2 Hours",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "https://github.com/ubiquity/uusd.ubq.fi/issues/47",
+      "analysis": {
+        "score": 30.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "6 条评论，竞争中等",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "37",
+      "title": "Honor no-transform and strip modern digest headers when rewriting HTML",
+      "url": "https://github.com/ubiquity/ubq.fi-router/issues/37",
+      "repo": "ubiquity/ubq.fi-router",
+      "repo_info": {
+        "full_name": "ubiquity/ubq.fi-router",
+        "stars": 1,
+        "forks": 30,
+        "open_issues": 5,
+        "created_at": "2025-06-18T08:58:46Z",
+        "pushed_at": "2026-12-07T14:37:10Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 403,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 23,
+        "human_merged_prs": 23,
+        "external_merged_prs": 23,
+        "contributors": 2
+      },
+      "labels": [
+        "Price: 75 USD",
+        "Time: <1 Hour",
+        "Priority: 2 (Medium)"
+      ],
+      "body_excerpt": "The HTML revision decorator rewrites responses that upstream marked `Cache-Control: no-transform` (request or response directive), and it leaves modern `Content-Digest` and `Repr-Digest` headers intact, so rewritten HTML is delivered with hashes of the original representation.\n\nPriority: P2 (Codex review severity, both findings).\nNative review evidence: review `router` (ubq.fi-router) on vps, cwd `/home/codex/repos/ubiquity/ubq.fi-router`, reviewed base `91bebfb78f2b`, reviewed head `06748e4f494",
+      "analysis": {
+        "score": 24.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "优",
+        "time_budget_min": 60,
+        "reasons": [
+          "金额 $75",
+          "36 条评论，竞争激烈",
+          "近期有 23 个真人合并PR，仓库真实运作",
+          "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
+          "18 天内有提交，项目活跃",
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 60 分钟内可完成，适合挂机"
+        ]
+      }
+    },
+    {
+      "number": "5957",
+      "title": "Reminder is sent on PR reopening even with no assignee",
+      "url": "https://github.com/devpool-directory/devpool-directory/issues/5957",
+      "repo": "devpool-directory/devpool-directory",
+      "repo_info": {
+        "full_name": "devpool-directory/devpool-directory",
+        "stars": 20,
+        "forks": 45,
+        "open_issues": 130,
+        "created_at": "2023-04-14T11:31:23Z",
+        "pushed_at": "2026-12-12T13:39:08Z",
+        "archived": false,
+        "watchers": 6,
+        "size_kb": 70146,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 55,
+        "human_merged_prs": 55,
+        "external_merged_prs": 55,
+        "contributors": 21
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Price: 75 USD",
+        "Time: 2 Hours"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os-marketplace/daemon-disqualifier/issues/135",
+      "analysis": {
+        "score": 20.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $75",
+          "14 条评论，竞争激烈",
+          "近期有 55 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "需求描述过于单薄",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "135",
+      "title": "Reminder is sent on PR reopening even with no assignee",
+      "url": "https://github.com/ubiquity-os-marketplace/daemon-disqualifier/issues/135",
+      "repo": "ubiquity-os-marketplace/daemon-disqualifier",
+      "repo_info": {
+        "full_name": "ubiquity-os-marketplace/daemon-disqualifier",
+        "stars": 1,
+        "forks": 49,
+        "open_issues": 13,
+        "created_at": "2024-06-02T09:23:38Z",
+        "pushed_at": "2026-12-12T06:13:24Z",
+        "archived": false,
+        "watchers": 1,
+        "size_kb": 12289,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 54,
+        "human_merged_prs": 50,
+        "external_merged_prs": 50,
+        "contributors": 14
+      },
+      "labels": [
+        "Priority: 1 (Normal)",
+        "Price: 75 USD",
+        "Time: 2 Hours"
+      ],
+      "body_excerpt": "https://github.com/ubiquity-os-marketplace/.github-private/issues/24#issuecomment-4251532447\n\nReminders should not be posted on pull-request reopened, if there is currently no assignee on the task.",
+      "analysis": {
+        "score": 20.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $75",
+          "55 条评论，大概率已被抢",
+          "近期有 50 个真人合并PR，仓库真实运作",
+          "13 天内有提交，项目活跃",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "8",
+      "title": "Error Handling & Status Toasts – Handoff",
+      "url": "https://github.com/ubiquity/stake.ubq.fi/issues/8",
+      "repo": "ubiquity/stake.ubq.fi",
+      "repo_info": {
+        "full_name": "ubiquity/stake.ubq.fi",
+        "stars": 1,
+        "forks": 39,
+        "open_issues": 7,
+        "created_at": "2025-09-03T16:52:42Z",
+        "pushed_at": "2026-12-09T04:05:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 719,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 14,
+        "human_merged_prs": 14,
+        "external_merged_prs": 14,
+        "contributors": 5
+      },
+      "labels": [
+        "Price: 300 USD",
+        "Time: <4 Hours",
+        "Priority: 2 (Medium)"
+      ],
+      "body_excerpt": "# Error Handling & Status Toasts – Handoff\n\nObjective\n- Implement consistent error/success handling and user feedback via lightweight toasts/snackbars across key flows (RPC read failures, approve/stake actions, reward claim), without introducing large UI kits.\n\nContext\n- Repo: `stake.ubq.fi` (branch `pr-1`)\n- Existing context provider: `src/context/status-message.tsx` (extend or replace with a small toast system)\n- Styles live under `src/css/*`; maintain visual consistency.\n\nDeliverables\n- A min",
+      "analysis": {
+        "score": 18.0,
+        "amount": 300.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 240,
+        "reasons": [
+          "金额 $300",
+          "24 条评论，竞争激烈",
+          "有 14 个真人合并PR",
+          "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
+          "17 天内有提交，项目活跃",
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 4 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "47",
+      "title": "CoWSwap Integration Improvements",
+      "url": "https://github.com/ubiquity/uusd.ubq.fi/issues/47",
+      "repo": "ubiquity/uusd.ubq.fi",
+      "repo_info": {
+        "full_name": "ubiquity/uusd.ubq.fi",
+        "stars": 0,
+        "forks": 40,
+        "open_issues": 11,
+        "created_at": "2024-08-08T15:25:42Z",
+        "pushed_at": "2026-12-13T11:50:58Z",
+        "archived": false,
+        "watchers": 1,
+        "size_kb": 2024,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 15,
+        "human_merged_prs": 15,
+        "external_merged_prs": 15,
+        "contributors": 8
+      },
+      "labels": [
+        "Time: <2 Hours",
+        "Priority: 1 (Normal)",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "Related:\n- [ ] Only display inventory >$1.00 per asset https://github.com/ubiquity/uusd.ubq.fi/pull/43#issuecomment-4201508751 \n- [ ] Preloaded list https://github.com/ubiquity/uusd.ubq.fi/pull/43#issuecomment-4201514658\n- [ ] Max button https://github.com/ubiquity/uusd.ubq.fi/pull/43#issuecomment-4201519280",
+      "analysis": {
+        "score": 16.1,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "57 条评论，大概率已被抢",
+          "有 15 个真人合并PR",
+          "12 天内有提交，项目活跃",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "1",
+      "title": "Welcome to UbiquityOS!",
+      "url": "https://github.com/ubiquity-ubiquibot/ubiquity-os-demo-momy4/issues/1",
+      "repo": "ubiquity-ubiquibot/ubiquity-os-demo-momy4",
+      "repo_info": {
+        "full_name": "ubiquity-ubiquibot/ubiquity-os-demo-momy4",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 1,
+        "created_at": "2026-03-19T06:35:19Z",
+        "pushed_at": "2026-03-19T06:35:20Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 1,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 0,
+        "human_merged_prs": 0,
+        "external_merged_prs": 0,
+        "contributors": 1
+      },
+      "labels": [
+        "Priority: 3 (High)",
+        "Time: <2 Hours",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "This interactive demo showcases how UbiquityOS streamlines development workflows and automates task management.\n\nComment `/demo` below to initiate an interactive demonstration. Your AI team member @ubiquity-os-simulant will guide you through the core features while explaining their business impact.\n\n### Overview\n- Discover automated pricing for tasks\n- Explore context-sensitive inquiry capabilities\n- Engage with live collaboration tools\n- Understand comprehensive contribution tracking\n- Experien",
+      "analysis": {
+        "score": 0,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "仅 1 条评论",
+          "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
+          "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
+          "已 281 天无提交，项目停滞",
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    },
+    {
+      "number": "1",
+      "title": "Welcome to UbiquityOS!",
+      "url": "https://github.com/3scava1i3r/ubiquity-os-demo-uhmri/issues/1",
+      "repo": "3scava1i3r/ubiquity-os-demo-uhmri",
+      "repo_info": {
+        "full_name": "3scava1i3r/ubiquity-os-demo-uhmri",
+        "stars": 0,
+        "forks": 0,
+        "open_issues": 1,
+        "created_at": "2026-02-08T20:04:09Z",
+        "pushed_at": "2026-02-08T20:04:11Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 1,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 0,
+        "human_merged_prs": 0,
+        "external_merged_prs": 0,
+        "contributors": 1
+      },
+      "labels": [
+        "Priority: 3 (High)",
+        "Time: <2 Hours",
+        "Price: 75 USD"
+      ],
+      "body_excerpt": "This interactive demo showcases how UbiquityOS streamlines development workflows and automates task management.\n\nComment `/demo` below to initiate an interactive demonstration. Your AI team member @ubiquity-os-simulant will guide you through the core features while explaining their business impact.\n\n### Overview\n- Discover automated pricing for tasks\n- Explore context-sensitive inquiry capabilities\n- Engage with live collaboration tools\n- Understand comprehensive contribution tracking\n- Experien",
+      "analysis": {
+        "score": 0,
+        "amount": 75.0,
+        "rail": "ubq_crypto",
+        "rail_note": "Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险",
+        "cn_payout_possible": false,
+        "auto_fit": "中",
+        "time_budget_min": 120,
+        "reasons": [
+          "金额 $75",
+          "零评论，竞品少",
+          "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
+          "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
+          "已 320 天无提交，项目停滞",
+          "需求描述详实",
+          "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
+          "🤖 标注 2 小时内可完成"
+        ]
+      }
+    }
+  ],
+  "opire": [
+    {
+      "title": "Example: an agent framework buys a job with a seller bond and claims it when nothing arrives",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/26",
+      "repo": "agent402-dev/agent402-toolkit",
+      "amount": 100.0,
+      "trying_users": 37,
+      "claimer_users": 23,
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "Python"
+      ],
+      "repo_info": {
+        "full_name": "agent402-dev/agent402-toolkit",
+        "stars": 0,
+        "forks": 56,
+        "open_issues": 31,
+        "created_at": "2026-11-19T05:10:21Z",
+        "pushed_at": "2026-12-24T08:14:04Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 5132,
+        "license": "Apache-2.0",
+        "closed_bounties": null,
+        "merged_prs": 4,
+        "human_merged_prs": 4,
+        "external_merged_prs": 3,
+        "contributors": 4
+      },
+      "rail": "opire_crypto"
+    },
+    {
+      "title": "Example: pre-pay check of an x402 endpoint in a CrewAI agent",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/2",
+      "repo": "agent402-dev/agent402-toolkit",
+      "amount": 100.0,
+      "trying_users": 22,
+      "claimer_users": 11,
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "Python"
+      ],
+      "repo_info": {
+        "full_name": "agent402-dev/agent402-toolkit",
+        "stars": 0,
+        "forks": 56,
+        "open_issues": 31,
+        "created_at": "2026-11-19T05:10:21Z",
+        "pushed_at": "2026-12-24T08:14:04Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 5132,
+        "license": "Apache-2.0",
+        "closed_bounties": null,
+        "merged_prs": 4,
+        "human_merged_prs": 4,
+        "external_merged_prs": 3,
+        "contributors": 4
+      },
+      "rail": "opire_crypto"
+    },
+    {
+      "title": "c1work",
+      "url": "https://github.com/rodrigompy/bugb/issues/1",
+      "repo": "rodrigompy/bugb",
+      "amount": 100.0,
+      "trying_users": 0,
+      "claimer_users": 0,
+      "languages": [],
+      "repo_info": {
+        "full_name": "rodrigompy/bugb",
+        "stars": 0,
+        "forks": 11,
+        "open_issues": 0,
+        "created_at": "2026-05-31T02:22:24Z",
+        "pushed_at": "2026-05-31T03:37:40Z",
+        "archived": true,
+        "watchers": 0,
+        "size_kb": 11,
+        "license": null,
+        "closed_bounties": null,
+        "merged_prs": 0,
+        "human_merged_prs": 0,
+        "external_merged_prs": 0,
+        "contributors": 1
+      },
+      "rail": "opire_crypto"
+    },
+    {
+      "title": "Example: pre-pay check of an x402 endpoint in a Mastra agent",
+      "url": "https://github.com/agent402-dev/agent402-toolkit/issues/3",
+      "repo": "agent402-dev/agent402-toolkit",
+      "amount": 50.0,
+      "trying_users": 14,
+      "claimer_users": 9,
+      "languages": [
+        "TypeScript",
+        "Rust",
+        "Python"
+      ],
+      "repo_info": {
+        "full_name": "agent402-dev/agent402-toolkit",
+        "stars": 0,
+        "forks": 56,
+        "open_issues": 31,
+        "created_at": "2026-11-19T05:10:21Z",
+        "pushed_at": "2026-12-24T08:14:04Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 5132,
+        "license": "Apache-2.0",
+        "closed_bounties": null,
+        "merged_prs": 4,
+        "human_merged_prs": 4,
+        "external_merged_prs": 3,
+        "contributors": 4
+      },
+      "rail": "opire_crypto"
+    },
+    {
+      "title": "research implementation for Windows",
+      "url": "https://github.com/radumarias/rencfs/issues/3",
+      "repo": "radumarias/rencfs",
+      "amount": 42.0,
+      "trying_users": 0,
+      "claimer_users": 0,
+      "languages": [
+        "Rust"
+      ],
+      "repo_info": {
+        "full_name": "radumarias/rencfs",
+        "stars": 4,
+        "forks": 81,
+        "open_issues": 63,
+        "created_at": "2024-12-21T05:37:02Z",
+        "pushed_at": "2026-12-01T23:03:48Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 2924,
+        "license": "Apache-2.0",
+        "closed_bounties": null,
+        "merged_prs": 0,
+        "human_merged_prs": 0,
+        "external_merged_prs": 0,
+        "contributors": 17
+      },
+      "rail": "opire_crypto"
+    },
+    {
+      "title": "500 Server Error - Auto Solve hcapcha",
+      "url": "https://github.com/flowese/UdioWrapper/issues/7",
+      "repo": "flowese/UdioWrapper",
+      "amount": 20.0,
+      "trying_users": 63,
+      "claimer_users": 40,
+      "languages": [
+        "Python"
+      ],
+      "repo_info": {
+        "full_name": "flowese/UdioWrapper",
+        "stars": 185,
+        "forks": 95,
+        "open_issues": 47,
+        "created_at": "2024-04-12T16:10:59Z",
+        "pushed_at": "2024-07-22T17:47:47Z",
+        "archived": false,
+        "watchers": 5,
+        "size_kb": 2484,
+        "license": "MIT",
+        "closed_bounties": null,
+        "merged_prs": 0,
+        "human_merged_prs": 0,
+        "external_merged_prs": 0,
+        "contributors": 1
+      },
+      "rail": "opire_crypto"
+    }
+  ],
+  "signals": [
+    {
+      "title": "【开发任务】E30 插件审计日志与权限变更记录",
+      "url": "https://github.com/mxl2498/fangcun-draw/issues/200",
+      "repo": "mxl2498/fangcun-draw",
+      "labels": [
+        "help wanted",
+        "开发任务"
+      ],
+      "comments": 0,
+      "body_excerpt": "## 目标与范围\n记录插件安装/启用/停用/权限授予/执行结果（成功/失败/被拒）到本地审计日志，字段脱敏不含密钥与客户文本，提供查看与清理；失败不丢日志。\n\n## 验收\n- [ ] 关键事件均有记录且不含敏感数据；查看/清理可用\n- [ ] 日志损坏或写失败时功能保持可用并提示\n- [ ] 离线测试覆盖\n- [ ] 提交实现说明与离线测试结果；涉及界面附截图，新增/修改键在 24 个语言包中同步。\n\n## 认领与交付\n先查看本帖评论和开放 PR，回复「认领 + 预计时间 + 涉及模块」。共用入口请先协调，一项一个 PR，避免重复开发。\n\n从最新 `main` 建独立分支，英文提交并附 DCO"
+    },
+    {
+      "title": "Core tests fail on Julia pre in `test/DeepSplitting.jl:180`",
+      "url": "https://github.com/SciML/HighDimPDE.jl/issues/200",
+      "repo": "SciML/HighDimPDE.jl",
+      "labels": [
+        "bug",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "> 🚧 **UNREVIEWED — awaiting review by @ChrisRackauckas.** Filed by an AI agent running as @ChrisRackauckas; Chris has not seen this.\n> Harness: Antigravity · Model: Gemini Helium (High)\n> Conversation: local session f7789916-ffa6-477d-be72-dd4b89b6731c (no session URL)\n\nDefault-branch `Tests` workfl"
+    },
+    {
+      "title": "TypeScript pack: ast-grep rules",
+      "url": "https://github.com/danpamine/plinth/issues/200",
+      "repo": "danpamine/plinth",
+      "labels": [
+        "help wanted",
+        "sdd: ready",
+        "size: m",
+        "type: task",
+        "priority: low",
+        "area: packs"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Goal\nAdd the TypeScript ast-grep rules that keep tests and the pipeline honest, each with rule tests. Rules about architecture or about a framework are not shipped.\n\n## Audience\nOpen to contributors. Comment on the issue to claim it.\n\n## Project rules\n- ER-002 English only: all repository content"
+    },
+    {
+      "title": "[Launch] Delete hooks and other layers the app no longer needs",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/3885",
+      "repo": "TelegramMessenger/telegram-macos",
+      "labels": [
+        "help wanted",
+        "cross-platform",
+        "code-removal",
+        "launch"
+      ],
+      "comments": 424,
+      "body_excerpt": "**Goal:** less code between the app and its packages. The best request here deletes more than it adds, and the app does the same as before.\n\nMany `*Hooks` structs exist only because the Mac app target used to fill them in. Now `packages/AppWiring` does it once for the Mac, Linux and Windows, so a pa"
+    },
+    {
+      "title": "Normalize.entriesToJObj reads caller-owned collections twice and has no documented mutation contract",
+      "url": "https://github.com/com-vitthalmirji/toon4s/issues/200",
+      "repo": "com-vitthalmirji/toon4s",
+      "labels": [
+        "help wanted",
+        "priority: low",
+        "tech-debt",
+        "api-contract"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Gap\n\n`Toon.encode(value: Any, ...)` accepts arbitrary caller-owned objects, including `scala.collection.mutable` collections and `java.util` collections, and `Normalize` / `JavaNormalize` walk them directly with no copy. That is fine and normal for a serialization library; copying a large map de"
+    },
+    {
+      "title": "Expose archive, contact and locale app-state actions through AppStateSync/Client",
+      "url": "https://github.com/aiowapy/aiowapy/issues/200",
+      "repo": "aiowapy/aiowapy",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "needs design",
+        "area: client",
+        "area: protocol"
+      ],
+      "comments": 1,
+      "body_excerpt": "`src/aiowapy/protocol/appstate.py` already defines `archive_action()`, `unarchive_chats_action()`, `contact_action()` and `locale_action()` (and `parse_action_value()` knows their fields), but `AppStateSync`/`Client` only expose mute, pin, mark-read and push-name writes.\n\n**Scope**\n- confirm the cor"
+    },
+    {
+      "title": "Build formal plugin SDK and entry-point extension framework",
+      "url": "https://github.com/kaushikharsh99/PruneQuest/issues/200",
+      "repo": "kaushikharsh99/PruneQuest",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "area:backend"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Problem / Current Gap\n\nCurrent registries only support in-process Python registration. External researchers and teams cannot ship standalone pip-installable model adapters, importance scorers, pruning methods, recovery trainers, or exporters discovered automatically by CLI and Studio.\n\n### Propo"
+    },
+    {
+      "title": "Game engine mode console target: more handhelds",
+      "url": "https://github.com/PhilipJohnBasile/orvlet/issues/200",
+      "repo": "PhilipJohnBasile/orvlet",
+      "labels": [
+        "help wanted",
+        "ledger",
+        "size: L",
+        "area: Orvlet differentiators"
+      ],
+      "comments": 0,
+      "body_excerpt": "**Area:** Orvlet differentiators  \n**Status:** Partly built  \n**Size:** L  \n\nSome of this is already built. What is left is whatever it takes to meet every point under \"Done when\".\n\n### Done when\n\nNeo Geo Pocket and Color (ngpc toolchain, Mednafen), WonderSwan Color and SwanCrystal (Wonderful), Wata"
+    },
+    {
+      "title": "Tests: Cover icon limits, caching and the result cap in src/agent/mcp-registry.js",
+      "url": "https://github.com/hubforge-labs/Knitz/issues/200",
+      "repo": "hubforge-labs/Knitz",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "javascript"
+      ],
+      "comments": 1,
+      "body_excerpt": "### Summary\n`test/mcp-registry.test.js` covers entry parsing, HTTP errors, text filtering and one icon redirect. Several safety limits in `src/agent/mcp-registry.js` have no test.\n\n### What to do\nExtend `test/mcp-registry.test.js`, using a fake `fetchImpl` (no real network):\n- `fetchIcon` rejects a "
+    },
+    {
+      "title": "Juego nuevo: Salto de papel (plataformas)",
+      "url": "https://github.com/Bitcoindefi/stellar-game-hub/issues/20",
+      "repo": "Bitcoindefi/stellar-game-hub",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "> Plan completo para **una sola cuenta**, de punta a punta con Claude Code y el modelo Fable. Índice y reglas para trabajar en paralelo: #4.\n\n\n## Qué queremos lograr\n\nPlataformas 2D de precisión en un mundo de papel recortado. El personaje se pliega en tres formas: hoja (planea), bolita (rueda) y av"
+    },
+    {
+      "title": "[Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and too late at 96 and 192 kHz",
+      "url": "https://github.com/rawdawg-audio/rawDAWg/issues/200",
+      "repo": "rawdawg-audio/rawDAWg",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### What happened?\n\nFor very short or very high sounds, the Gate's threshold depends on the sample rate. A single-sample click opens it 4 to 5 dB below the threshold at 44.1 and 48 kHz, but needs to be 2 to 8 dB above it at 96 and 192 kHz. At 44.1 kHz a steady 8 kHz tone also opens it 4 dB too early"
+    },
+    {
+      "title": "Some errors of /election create don't say what to fix",
+      "url": "https://github.com/b0gz1b/dove/issues/200",
+      "repo": "b0gz1b/dove",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue",
+        "priority: low"
+      ],
+      "comments": 0,
+      "body_excerpt": "- `reminder_minutes` without `duration_minutes` answers \"The reminder must come after voting opens and before it closes.\" ([`services.py:51`](https://github.com/b0gz1b/dove/blob/25a54af/services.py#L51)). It should say that a duration is needed.\n- With `open_submissions`, giving one starting option "
+    },
+    {
+      "title": "Ten people outside the project finish something with Ponko",
+      "url": "https://github.com/ponkoengine/ponko/issues/1218",
+      "repo": "ponkoengine/ponko",
+      "labels": [
+        "help wanted",
+        "priority: P1",
+        "area: examples",
+        "size: L"
+      ],
+      "comments": 1,
+      "body_excerpt": "Needs people. No game by anyone outside the project is known yet. Until strangers use it, every priority here is a guess, and 1.0 asks for games by other people (#480).\n\n## Done when\n- [ ] Ten people outside the project finish something: a tutorial game, a jam game, a small port. Each is written dow"
+    },
+    {
+      "title": "Make emergency facility cache resilient to malformed stored values",
+      "url": "https://github.com/samyak1hub/UrbanTwinAI/issues/200",
+      "repo": "samyak1hub/UrbanTwinAI",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Context\nEmergencyIntelligence.tsx cachedFacilities reads JSON as a typed object without checking shape; a stored JSON null/array/string or invalid records can lead to incorrect cache behavior.\n\n## Proposed work and acceptance criteria\nValidate cache envelope and timestamp and discard invalid entr"
+    },
+    {
+      "title": "Docs: describe the response panel while sending and after a failed send",
+      "url": "https://github.com/kunalgoesbyken/gostman/issues/200",
+      "repo": "kunalgoesbyken/gostman",
+      "labels": [
+        "documentation",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 1,
+      "body_excerpt": "When a request fails, the response panel offers buttons: **Try again**, **Send again without certificate checks**, **Open Settings**, **Use a local relay**, **Trust this folder**. While a request is running it shows a timer and a **Cancel** button. None of this is in `docs/requests-and-responses.md`"
+    },
+    {
+      "title": "Settings, General: let me set my typing speed for the \"Time saved\" number",
+      "url": "https://github.com/kunalgoesbyken/pith/issues/200",
+      "repo": "kunalgoesbyken/pith",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "The Home page shows \"Time saved today\". Pith works it out from how many characters of text it added for you, divided by a typing speed. That speed is the config key `typing_wpm`, and it is 40 words a minute unless you edit `config.toml` by hand. Nothing in Settings says that the number is an estimat"
+    },
+    {
+      "title": "svg: apply six-component matrix transforms to painted geometry",
+      "url": "https://github.com/lucid-softworks/browser/issues/200",
+      "repo": "lucid-softworks/browser",
+      "labels": [
+        "bug",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "The first SVG matrix fixture uses matrix(2 0 0 1 0 0), which should double the rectangle width. Trace the six components from presentation attribute parsing through transform composition and painting.\n\n## WPT evidence\n\nOn Linux at [4e02c61](https://github.com/lucid-softworks/browser/commit/4e02c613a"
+    },
+    {
+      "title": "Multiaxial cycle counting, phase 2: Modified Wang-Brown counting of general load paths",
+      "url": "https://github.com/andreachiocca/multiaxial-fatigue/issues/200",
+      "repo": "andreachiocca/multiaxial-fatigue",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Problem\n\nPhase 1 of arbitrary periodic loading (d150-d153) assesses a closed polygonal path as exactly one cycle (`docs/research/arbitrary-periodic-loading.md`, sections on phase 1 and scope). A path with sub-cycles cannot be assessed, and `src/multifat/history/rainflow.py` counts scalar signals "
+    },
+    {
+      "title": "Add fast-langgraph to von-development/awesome-LangGraph (Packages)",
+      "url": "https://github.com/neul-labs/fast-langgraph/issues/52",
+      "repo": "neul-labs/fast-langgraph",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "listing"
+      ],
+      "comments": 0,
+      "body_excerpt": "[awesome-LangGraph](https://github.com/von-development/awesome-LangGraph) is the main community list for the LangGraph and LangChain ecosystem. Its **Packages** table lists installable libraries that extend LangGraph, which is what fast-langgraph is.\n\n## The list\n\n- **List:** [von-development/awesom"
+    },
+    {
+      "title": "Add regulog to vonzosten/awesome-LangGraph",
+      "url": "https://github.com/esploro-group/regulog/issues/86",
+      "repo": "esploro-group/regulog",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "listing"
+      ],
+      "comments": 0,
+      "body_excerpt": "\n[awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) is a community list for the LangChain and LangGraph ecosystem. regulog has a tested LangGraph adapter, so listing it under **Security & Governance** helps LangGraph users who need compliance checks find it. This issue asks you to p"
+    },
+    {
+      "title": "Add error: syntax error at or near (PostgreSQL)",
+      "url": "https://github.com/ultradevx/oopsdex/issues/500",
+      "repo": "ultradevx/oopsdex",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "new error"
+      ],
+      "comments": 0,
+      "body_excerpt": "This error is missing in the handbook:\n\n```\nERROR:  syntax error at or near \"user\"\n```\n\n**How common is it?** We found it in the public log files of about 24 projects on GitHub.\n\n**What to do:** add one small text file, `handbook/errors/postgres/syntax-error.md`, that says why it happens and how to "
+    },
+    {
+      "title": "Add MPL to punkpeye/awesome-mcp-devtools",
+      "url": "https://github.com/tokenshore/mpl/issues/28",
+      "repo": "tokenshore/mpl",
+      "labels": [
+        "good first issue",
+        "help wanted",
+        "listing"
+      ],
+      "comments": 0,
+      "body_excerpt": "[awesome-mcp-devtools](https://github.com/punkpeye/awesome-mcp-devtools) lists developer tools for the Model Context Protocol, with a **Proxies and Gateways** subsection. MPL is a proxy for MCP traffic that adds schema contracts, quality scores and an audit log.\n\n## The list\n\n- **List:** [punkpeye/a"
+    },
+    {
+      "title": "[Frontend DX] Contributor UI architecture guide: Storybook / doc example",
+      "url": "https://github.com/quasarpq-labs/quasarpq-frontend/issues/500",
+      "repo": "quasarpq-labs/quasarpq-frontend",
+      "labels": [
+        "good first issue",
+        "ready-for-agent",
+        "dx"
+      ],
+      "comments": 0,
+      "body_excerpt": "## What to build\nComplete **Storybook / doc example** for **Contributor UI architecture guide** in `quasarpq-frontend`.\n\n## Acceptance criteria\n- [ ] Clean TypeScript & Next.js App Router conventions\n- [ ] Verified with `npm run typecheck && npm run build`"
+    },
+    {
+      "title": "[Ops/Security] Load test suite (100 req/s): runbook guide",
+      "url": "https://github.com/quasarpq-labs/quasarpq-backend/issues/500",
+      "repo": "quasarpq-labs/quasarpq-backend",
+      "labels": [
+        "good first issue",
+        "ready-for-agent",
+        "security"
+      ],
+      "comments": 0,
+      "body_excerpt": "## What to build\nDeliver **runbook guide** for **Load test suite (100 req/s)** in `quasarpq-backend`.\n\n## Acceptance criteria\n- [ ] Zero unauthenticated state mutations on sensitive endpoints\n- [ ] Clean error responses and TypeScript types\n- [ ] Verified with `npm run typecheck && npm test`"
+    },
+    {
+      "title": "Style the \"What can be listed\" page",
+      "url": "https://github.com/hannahro15/open-source-discovery-platform/issues/81",
+      "repo": "hannahro15/open-source-discovery-platform",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "ui",
+        "design",
+        "Should Have",
+        "MVP 2",
+        "css"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Description\n\nThe guidelines page (#74) is only partly styled. #174 added base `h1` and `h2` styles and the shared `.page` container, but Tailwind's reset still removes list bullets and paragraph spacing, and the text runs the full page width. Finish the styling in a way the privacy policy (#42) a"
+    },
+    {
+      "title": "Research: free or cheap code signing for an open-source Windows installer",
+      "url": "https://github.com/AndriiShramko/shramko-goggles-link/issues/31",
+      "repo": "AndriiShramko/shramko-goggles-link",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "research",
+        "any-ai-plan",
+        "windows",
+        "level: 20$-chat"
+      ],
+      "comments": 2,
+      "body_excerpt": "The installer is unsigned, so Windows SmartScreen shows \"unknown publisher\" (More info, Run anyway). Many people stop there.\r\r\n\r\r\n**Question:** what can an individual open-source maintainer in the EU (Poland) use today, with current prices and eligibility? For example: SignPath Foundation (free for "
+    },
+    {
+      "title": "Add a review score section to the Social proof category",
+      "url": "https://github.com/BootForm/site-sections/issues/4",
+      "repo": "BootForm/site-sections",
+      "labels": [
+        "enhancement",
+        "good first issue",
+        "help wanted"
+      ],
+      "comments": 1,
+      "body_excerpt": "The Social proof category has testimonials, a logo strip and stats, but no star rating summary (\"4.9 out of 5 from 120 reviews\"). That's the most common kind of social proof on small business and rental sites.\n\n**What to add:** `sections/social-proof/review-score.html`, plus a `review-score` entry i"
+    },
+    {
+      "title": "📋 Project Organization & Tracking",
+      "url": "https://github.com/SepehrGhanbari/Ario/issues/168",
+      "repo": "SepehrGhanbari/Ario",
+      "labels": [
+        "documentation",
+        "enhancement",
+        "good first issue"
+      ],
+      "comments": 27,
+      "body_excerpt": "## 📋 Project Organization & Tracking\n\n### Overview\nThis issue serves as a **central tracking point** for all project organization, documentation, and community building efforts.\n\n---\n\n## 🎯 Goals\n\n1. **Improve Documentation**\n   - [x] Create CONTRIBUTING.md (PR #165)\n   - [x] Create ROADMAP.md (PR #1"
+    },
+    {
+      "title": "Submit Evergreen to relevant awesome lists",
+      "url": "https://github.com/arminazimi/evergreen/issues/297",
+      "repo": "arminazimi/evergreen",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "roadmap",
+        "lane: free-agent",
+        "size: XS",
+        "type: docs",
+        "area: community",
+        "priority: P2"
+      ],
+      "comments": 1,
+      "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
+    },
+    {
+      "title": "Display project preview image",
+      "url": "https://github.com/osscameroon/website/issues/500",
+      "repo": "osscameroon/website",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
+    }
+  ]
+}
