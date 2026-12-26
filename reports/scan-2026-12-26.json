@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-26T05:41:20+00:00",
-  "duration_sec": 72.6,
+  "generated_at": "2026-12-26T14:51:40+00:00",
+  "duration_sec": 65.0,
   "bounties": [
     {
-      "number": "133",
-      "title": "[BOUNTY $10000] turfin-logic/bounty-finder-bot#10 — 🛡️ [BOUNTY PATROL]: Etsy (1 HIGH/CRIT candidates | $10,000)",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "number": "141",
+      "title": "[BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -29,22 +29,70 @@
         "lang:python",
         "open"
       ],
-      "created_at": "2026-12-26T05:20:47Z",
-      "updated_at": "2026-12-26T05:30:13Z",
-      "body_excerpt": "Bounty: $10000\nLanguage: Python\nScore: 10885.4\nLink: https://github.com/turfin-logic/bounty-finder-bot/issues/10\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "created_at": "2026-12-26T11:16:46Z",
+      "updated_at": "2026-12-26T11:26:48Z",
+      "body_excerpt": "Bounty: $200\nLanguage: Python\nScore: 237.5\nLink: https://github.com/UniflexAI/tinynav/issues/292\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "analysis": {
-        "score": 73.0,
-        "amount": 10000.0,
+        "score": 70.8,
+        "amount": 200.0,
         "rail": "unknown",
         "rail_note": "通道未知，需人工确认",
         "cn_payout_possible": null,
         "auto_fit": "中",
         "time_budget_min": null,
         "reasons": [
-          "金额 $10000",
+          "金额 $200",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "142",
+      "title": "[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 705,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T11:16:48Z",
+      "updated_at": "2026-12-26T11:27:54Z",
+      "body_excerpt": "Bounty: $200\nLanguage: Python\nScore: 237.5\nLink: https://github.com/UniflexAI/tinynav/issues/291\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 66.8,
+        "amount": 200.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $200",
+          "仅 2 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -53,20 +101,20 @@
     {
       "number": "118",
       "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -92,7 +140,7 @@
           "金额 $50",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -101,20 +149,20 @@
     {
       "number": "117",
       "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -140,29 +188,29 @@
           "金额 $50",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
       }
     },
     {
-      "number": "119",
-      "title": "[BOUNTY $75] Hobie1Kenobi/agentic-crypto-swarm-prototype#52 — [BOUNTY][Example] Python LangGraph buyer-agent quickstart with offline mock 402 ",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "number": "140",
+      "title": "[BOUNTY $35] UniflexAI/tinynav#290 — Control bounty: should shifting waypoint timestamps preserve the sampled path?",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -173,22 +221,262 @@
         "lang:python",
         "open"
       ],
-      "created_at": "2026-12-25T20:32:36Z",
-      "updated_at": "2026-12-26T02:09:56Z",
-      "body_excerpt": "Bounty: $75\nLanguage: Python\nScore: 81.6\nLink: https://github.com/Hobie1Kenobi/agentic-crypto-swarm-prototype/issues/52\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "created_at": "2026-12-26T10:55:00Z",
+      "updated_at": "2026-12-26T11:01:31Z",
+      "body_excerpt": "Bounty: $35\nLanguage: Python\nScore: 41.6\nLink: https://github.com/UniflexAI/tinynav/issues/290\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "analysis": {
-        "score": 59.1,
-        "amount": 75.0,
+        "score": 59.3,
+        "amount": 35.0,
         "rail": "unknown",
         "rail_note": "通道未知，需人工确认",
         "cn_payout_possible": null,
         "auto_fit": "中",
         "time_budget_min": null,
         "reasons": [
-          "金额 $75",
-          "仅 2 条评论",
+          "金额 $35",
+          "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "143",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2931 — [bounty] Is a Python port of a CNC backlash simulator eligible?",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 705,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T12:28:21Z",
+      "updated_at": "2026-12-26T12:34:15Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2931\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "139",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left on sewing-machine bobbins",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 705,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T08:21:39Z",
+      "updated_at": "2026-12-26T08:39:52Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2914\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "138",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row pallet loading",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 705,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T07:59:55Z",
+      "updated_at": "2026-12-26T08:12:20Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2912\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "137",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — batch photo print sizing and crop checks",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 705,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T07:49:05Z",
+      "updated_at": "2026-12-26T08:05:06Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2910\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "134",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2901 — [bounty] Python port — Kubernetes quota drift summary",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 705,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T05:43:05Z",
+      "updated_at": "2026-12-26T05:55:11Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2901\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -197,20 +485,20 @@
     {
       "number": "132",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2897 — [bounty] Eligibility check for a two-lane ferry loading Python port",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -236,7 +524,7 @@
           "金额 $25",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -245,20 +533,20 @@
     {
       "number": "131",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2896 — [bounty] Python port — cold-chain temperature excursion summary",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -284,7 +572,7 @@
           "金额 $25",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -293,20 +581,20 @@
     {
       "number": "129",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2884 — [bounty] Buishand range test — eligibility question before claiming",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -332,7 +620,7 @@
           "金额 $25",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -341,20 +629,20 @@
     {
       "number": "123",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2863 — [bounty] Python port of a thermal printer row cooldown simulator",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -380,7 +668,103 @@
           "金额 $25",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "136",
+      "title": "[BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 705,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:typescript"
+      ],
+      "created_at": "2026-12-26T07:05:11Z",
+      "updated_at": "2026-12-26T13:14:04Z",
+      "body_excerpt": "Bounty: $50\nLanguage: TypeScript\nScore: 59.4\nLink: https://github.com/firecrawl/firecrawl/issues/6679\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 56.9,
+        "amount": 50.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $50",
+          "仅 1 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "135",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2905 — [bounty] Is the $25 Python port open for weighted interval scheduling with a job",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 33,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 705,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T06:04:52Z",
+      "updated_at": "2026-12-26T13:17:15Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2905\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 54.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "仅 1 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -389,20 +773,20 @@
     {
       "number": "126",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — detect long floats across a weaving repeat",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -428,7 +812,7 @@
           "金额 $25",
           "仅 2 条评论",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -437,20 +821,20 @@
     {
       "number": "124",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.ltl tutorial — why Berlin sees 02:30 twice",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 26,
+        "open_issues": 33,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T05:37:54Z",
+        "pushed_at": "2026-12-26T12:29:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 426,
+        "size_kb": 705,
         "license": "MIT",
-        "closed_bounties": 68,
+        "closed_bounties": 71,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -476,16 +860,72 @@
           "金额 $25",
           "仅 2 条评论",
           "有 7 个真人合并PR",
-          "历史结清 68 笔赏金",
+          "历史结清 71 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
       }
     },
     {
+      "number": "7059",
+      "title": "[Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 + benchmark/贡献段对齐）",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "repo": "Ikalus1988/MisakaNet",
+      "repo_info": {
+        "full_name": "Ikalus1988/MisakaNet",
+        "stars": 548,
+        "forks": 235,
+        "open_issues": 99,
+        "created_at": "2026-04-29T15:16:22Z",
+        "pushed_at": "2026-12-26T14:41:33Z",
+        "archived": false,
+        "watchers": 26,
+        "size_kb": 151425,
+        "license": "Apache-2.0",
+        "closed_bounties": 380,
+        "merged_prs": 96,
+        "human_merged_prs": 96,
+        "external_merged_prs": 0,
+        "contributors": 87
+      },
+      "labels": [
+        "documentation",
+        "good first issue",
+        "area:docs",
+        "bounty",
+        "zero-bounty",
+        "docs-only",
+        "i18n",
+        "scope:repo"
+      ],
+      "created_at": "2026-12-26T12:38:54Z",
+      "updated_at": "2026-12-26T12:42:53Z",
+      "body_excerpt": "> **Payment:** 本项目**不付钱**。`zero-bounty` / `$0` 只有信用回报：merge credit、贡献者图、Hall of Fame。真正的赏金只存在于有人用 Opire 的 `/reward <amount>` 资助的 issue 上。见 `JOIN.md`「Bounties & payment」。\n\n## 背景\n\n2026-12-26 英文 `README.md` 做了一次结构改版（干净地重排 + 瘦身）：\n\n- **#7046**：前五分钟（可直接跑的 `curl`）上移到 «What is» 之前；「双包陷阱」表移入 `docs/quickstart.md`；安装区顶部加「复制给 Agent」一行；DSH 安装命令上首屏。\n- **#7053**：开篇重复收敛成 4 条带数字亮点；Benchmarks 两次 267 查询运行压成一行；Opire 免责压到两句。\n- **#7056**：zh / ja / es 已**对齐结构**（前五分钟上移、亮点块、去重、双包陷阱移出→链 quickstart、复制给 Agent 一行）。\n\n结构已经一致（四份 README 都是 14 个 `##`、12 个徽章，`test_readme_badge_parity` / `test_readme_scope_section` 都绿）。**剩下的尾巴**",
+      "analysis": {
+        "score": 53.0,
+        "amount": null,
+        "rail": "opire_crypto",
+        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
+        "cn_payout_possible": false,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "零评论，竞品少",
+          "近期有 96 个真人合并PR，仓库真实运作",
+          "历史结清 380 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
+          "属低门槛友好型任务",
+          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
       "number": "39",
       "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
@@ -498,7 +938,7 @@
         "watchers": 8,
         "size_kb": 11640,
         "license": "Apache-2.0",
-        "closed_bounties": null,
+        "closed_bounties": 4,
         "merged_prs": null,
         "human_merged_prs": null,
         "external_merged_prs": null,
@@ -539,63 +979,9 @@
       }
     },
     {
-      "number": "6972",
-      "title": "[Standing][Good first issue][$0] 接入文档核验：补齐 8 个 docs:null 客户端 /integrations/ 页（官方文档取证 · 长期开放）",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
-      "repo": "Ikalus1988/MisakaNet",
-      "repo_info": {
-        "full_name": "Ikalus1988/MisakaNet",
-        "stars": 548,
-        "forks": 234,
-        "open_issues": 99,
-        "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-26T05:32:48Z",
-        "archived": false,
-        "watchers": 26,
-        "size_kb": 147164,
-        "license": "Apache-2.0",
-        "closed_bounties": 380,
-        "merged_prs": 95,
-        "human_merged_prs": 95,
-        "external_merged_prs": 0,
-        "contributors": 87
-      },
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "bounty",
-        "zero-bounty",
-        "docs-only",
-        "keep"
-      ],
-      "created_at": "2026-12-24T12:24:34Z",
-      "updated_at": "2026-12-25T12:29:30Z",
-      "body_excerpt": "> **长期置顶任务 · 不设截止日 · 不关闭。** 一次做一个客户端、写一篇文档；随时可以领。（更新于 2026-12-25）\n\n## 现状（为什么缺）\n`docs/data/clients.json` 是 `/install/` 客户端表的唯一数据源，安装器支持 18 个客户端。**13 个已有接入页**；`docs/integrations/` 里还剩 **4 个客户端无接入页**，另有 1 个已有页但尚未挂链。\n\n**2026-12-25 新合并**（#7000 / #7002）：`codex`（Codex CLI）、`hermes`（Hermes）、`openclaw`（OpenClaw）、`codewhale`（codewhale）——这 4 个已从下表移出。剩下的是：\n\n| client id | 名称 | 现状 |\n|---|---|---|\n| `vscode` | VS Code (Copilot) | 无页 · docs:null · 安装器 print-only |\n| `windsurf` | Windsurf | 无页 · docs:null · print-only |\n| `cline` | Cline | 无页 · docs:null · 唯一自动写入（`~/.cline/data/settings/cline_mcp_settings.json",
-      "analysis": {
-        "score": 49.0,
-        "amount": null,
-        "rail": "opire_crypto",
-        "rail_note": "加密货币结算在大陆存在合规风险，不建议",
-        "cn_payout_possible": false,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "仅 2 条评论",
-          "近期有 95 个真人合并PR，仓库真实运作",
-          "历史结清 380 笔赏金",
-          "0 天内有提交，项目活跃",
-          "需求描述详实",
-          "属低门槛友好型任务",
-          "⛔ 结算通道对大陆个人不可行：opire_crypto（加密货币结算在大陆存在合规风险，不建议）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
-    {
       "number": "6229",
       "title": "Automating Call To Action Delivery (Repo XP Report)",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -634,7 +1020,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -644,7 +1030,7 @@
     {
       "number": "6227",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -683,7 +1069,7 @@
           "金额 $400",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -693,7 +1079,7 @@
     {
       "number": "4998",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -732,7 +1118,7 @@
           "金额 $400",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -742,23 +1128,23 @@
     {
       "number": "185",
       "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
         "stars": 177,
-        "forks": 28,
-        "open_issues": 16,
+        "forks": 29,
+        "open_issues": 15,
         "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-25T17:14:50Z",
+        "pushed_at": "2026-12-26T14:29:35Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 81958,
+        "size_kb": 74120,
         "license": "GPL-3.0",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 96,
         "human_merged_prs": 90,
-        "external_merged_prs": 1,
+        "external_merged_prs": 3,
         "contributors": 17
       },
       "labels": [
@@ -789,7 +1175,7 @@
     {
       "number": "7",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/24",
+      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
       "repo": "ubiquity-os-storage/arbitrage-bot",
       "repo_info": {
         "full_name": "ubiquity-os-storage/arbitrage-bot",
@@ -876,7 +1262,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -923,7 +1309,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -970,7 +1356,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1017,7 +1403,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1064,7 +1450,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1111,7 +1497,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1158,7 +1544,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1205,7 +1591,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1252,7 +1638,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1299,7 +1685,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1346,7 +1732,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1393,7 +1779,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1440,7 +1826,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1487,7 +1873,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1534,7 +1920,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1581,7 +1967,7 @@
           "金额 $300",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1628,7 +2014,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1675,7 +2061,7 @@
           "金额 $300",
           "仅 3 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -1722,7 +2108,7 @@
           "金额 $300",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -1769,7 +2155,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "有 17 个真人合并PR",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -1816,7 +2202,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1863,7 +2249,7 @@
           "金额 $75",
           "仅 2 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1910,7 +2296,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -1957,7 +2343,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2004,7 +2390,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2051,7 +2437,7 @@
           "金额 $75",
           "仅 1 条评论",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2098,7 +2484,7 @@
           "金额 $300",
           "11 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -2145,7 +2531,7 @@
           "金额 $300",
           "9 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -2192,7 +2578,7 @@
           "金额 $300",
           "7 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -2239,7 +2625,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -2286,7 +2672,7 @@
           "金额 $300",
           "4 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 24 小时内可完成"
@@ -2380,7 +2766,7 @@
           "金额 $75",
           "6 条评论，竞争中等",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2428,7 +2814,7 @@
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
           "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
-          "18 天内有提交，项目活跃",
+          "19 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 60 分钟内可完成，适合挂机"
@@ -2475,7 +2861,7 @@
           "金额 $75",
           "14 条评论，竞争激烈",
           "近期有 55 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "需求描述过于单薄",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
@@ -2522,7 +2908,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "13 天内有提交，项目活跃",
+          "14 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2616,7 +3002,7 @@
           "金额 $75",
           "57 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "12 天内有提交，项目活跃",
+          "13 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2663,7 +3049,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 281 天无提交，项目停滞",
+          "已 282 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2735,8 +3121,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 56,
-        "open_issues": 31,
+        "forks": 57,
+        "open_issues": 35,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2766,8 +3152,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 56,
-        "open_issues": 31,
+        "forks": 57,
+        "open_issues": 35,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2824,8 +3210,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 56,
-        "open_issues": 31,
+        "forks": 57,
+        "open_issues": 35,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2901,15 +3287,15 @@
   ],
   "signals": [
     {
-      "title": "【开发任务】E30 插件审计日志与权限变更记录",
-      "url": "https://github.com/mxl2498/fangcun-draw/issues/200",
-      "repo": "mxl2498/fangcun-draw",
+      "title": "Reduce precompile, load time, and TTFX for documented ParameterizedFunctions workflows",
+      "url": "https://github.com/SciML/ParameterizedFunctions.jl/issues/200",
+      "repo": "SciML/ParameterizedFunctions.jl",
       "labels": [
         "help wanted",
-        "开发任务"
+        "performance"
       ],
-      "comments": 0,
-      "body_excerpt": "## 目标与范围\n记录插件安装/启用/停用/权限授予/执行结果（成功/失败/被拒）到本地审计日志，字段脱敏不含密钥与客户文本，提供查看与清理；失败不丢日志。\n\n## 验收\n- [ ] 关键事件均有记录且不含敏感数据；查看/清理可用\n- [ ] 日志损坏或写失败时功能保持可用并提示\n- [ ] 离线测试覆盖\n- [ ] 提交实现说明与离线测试结果；涉及界面附截图，新增/修改键在 24 个语言包中同步。\n\n## 认领与交付\n先查看本帖评论和开放 PR，回复「认领 + 预计时间 + 涉及模块」。共用入口请先协调，一项一个 PR，避免重复开发。\n\n从最新 `main` 建独立分支，英文提交并附 DCO"
+      "comments": 1,
+      "body_excerpt": "> 🚧 **UNREVIEWED — awaiting review by @ChrisRackauckas.** Filed by an AI agent running as @ChrisRackauckas; Chris has not seen this.\n> Harness: Antigravity (Gemini Neon High) · Model: Gemini Neon (High)\n> Conversation: local session 83ed73a3-330f-48fa-a970-6a773d538ac3 (no session URL)\n\nOwner-direct"
     },
     {
       "title": "Core tests fail on Julia pre in `test/DeepSplitting.jl:180`",
@@ -2919,7 +3305,7 @@
         "bug",
         "help wanted"
       ],
-      "comments": 0,
+      "comments": 1,
       "body_excerpt": "> 🚧 **UNREVIEWED — awaiting review by @ChrisRackauckas.** Filed by an AI agent running as @ChrisRackauckas; Chris has not seen this.\n> Harness: Antigravity · Model: Gemini Helium (High)\n> Conversation: local session f7789916-ffa6-477d-be72-dd4b89b6731c (no session URL)\n\nDefault-branch `Tests` workfl"
     },
     {
@@ -2947,8 +3333,32 @@
         "code-removal",
         "launch"
       ],
-      "comments": 424,
+      "comments": 567,
       "body_excerpt": "**Goal:** less code between the app and its packages. The best request here deletes more than it adds, and the app does the same as before.\n\nMany `*Hooks` structs exist only because the Mac app target used to fill them in. Now `packages/AppWiring` does it once for the Mac, Linux and Windows, so a pa"
+    },
+    {
+      "title": "[Launch] Use the app on real Linux and Windows computers and fix what fails",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/3884",
+      "repo": "TelegramMessenger/telegram-macos",
+      "labels": [
+        "help wanted",
+        "cross-platform",
+        "launch"
+      ],
+      "comments": 194,
+      "body_excerpt": "**Goal:** the app is used on real computers, not only on virtual machines without a screen. What is found is fixed.\n\nBuild it from today's `loom`, start it with `--sample`, and go through the list on your own computer. Each line needs a real keyboard, mouse, sound card or desktop:\n\n- [ ] Typing Chin"
+    },
+    {
+      "title": "[Launch] What a person can't do yet in the Linux and Windows app",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/3882",
+      "repo": "TelegramMessenger/telegram-macos",
+      "labels": [
+        "help wanted",
+        "cross-platform",
+        "launch"
+      ],
+      "comments": 442,
+      "body_excerpt": "The app builds and runs on Linux, and since today also on Windows ([report by @Jevga22](https://github.com/TelegramMessenger/telegram-macos/issues/3285#issuecomment-8066974181)). This is the list of what a person still can't do in it. It is kept up to date; when something here works, it is ticked.\n\n"
     },
     {
       "title": "Normalize.entriesToJObj reads caller-owned collections twice and has no documented mutation contract",
@@ -2960,7 +3370,7 @@
         "tech-debt",
         "api-contract"
       ],
-      "comments": 0,
+      "comments": 2,
       "body_excerpt": "### Gap\n\n`Toon.encode(value: Any, ...)` accepts arbitrary caller-owned objects, including `scala.collection.mutable` collections and `java.util` collections, and `Normalize` / `JavaNormalize` walk them directly with no copy. That is fine and normal for a serialization library; copying a large map de"
     },
     {
@@ -3003,19 +3413,6 @@
       "body_excerpt": "**Area:** Orvlet differentiators  \n**Status:** Partly built  \n**Size:** L  \n\nSome of this is already built. What is left is whatever it takes to meet every point under \"Done when\".\n\n### Done when\n\nNeo Geo Pocket and Color (ngpc toolchain, Mednafen), WonderSwan Color and SwanCrystal (Wonderful), Wata"
     },
     {
-      "title": "Tests: Cover icon limits, caching and the result cap in src/agent/mcp-registry.js",
-      "url": "https://github.com/hubforge-labs/Knitz/issues/200",
-      "repo": "hubforge-labs/Knitz",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue",
-        "javascript"
-      ],
-      "comments": 1,
-      "body_excerpt": "### Summary\n`test/mcp-registry.test.js` covers entry parsing, HTTP errors, text filtering and one icon redirect. Several safety limits in `src/agent/mcp-registry.js` have no test.\n\n### What to do\nExtend `test/mcp-registry.test.js`, using a fake `fetchImpl` (no real network):\n- `fetchIcon` rejects a "
-    },
-    {
       "title": "Juego nuevo: Salto de papel (plataformas)",
       "url": "https://github.com/Bitcoindefi/stellar-game-hub/issues/20",
       "repo": "Bitcoindefi/stellar-game-hub",
@@ -3037,19 +3434,6 @@
       ],
       "comments": 0,
       "body_excerpt": "### What happened?\n\nFor very short or very high sounds, the Gate's threshold depends on the sample rate. A single-sample click opens it 4 to 5 dB below the threshold at 44.1 and 48 kHz, but needs to be 2 to 8 dB above it at 96 and 192 kHz. At 44.1 kHz a steady 8 kHz tone also opens it 4 dB too early"
-    },
-    {
-      "title": "Some errors of /election create don't say what to fix",
-      "url": "https://github.com/b0gz1b/dove/issues/200",
-      "repo": "b0gz1b/dove",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue",
-        "priority: low"
-      ],
-      "comments": 0,
-      "body_excerpt": "- `reminder_minutes` without `duration_minutes` answers \"The reminder must come after voting opens and before it closes.\" ([`services.py:51`](https://github.com/b0gz1b/dove/blob/25a54af/services.py#L51)). It should say that a duration is needed.\n- With `open_submissions`, giving one starting option "
     },
     {
       "title": "Ten people outside the project finish something with Ponko",
