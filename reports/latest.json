@@ -1,22 +1,22 @@
 {
-  "generated_at": "2026-12-26T14:51:40+00:00",
-  "duration_sec": 65.0,
+  "generated_at": "2026-12-26T20:05:18+00:00",
+  "duration_sec": 73.9,
   "bounties": [
     {
       "number": "141",
       "title": "[BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -51,20 +51,68 @@
       }
     },
     {
-      "number": "142",
-      "title": "[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "number": "144",
+      "title": "[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL)",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T17:07:30Z",
+      "updated_at": "2026-12-26T17:21:57Z",
+      "body_excerpt": "Bounty: $20000\nLanguage: Python\nScore: 21770.8\nLink: https://github.com/Solizardking/Crust/issues/766\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 69.0,
+        "amount": 20000.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $20000",
+          "仅 1 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "142",
+      "title": "[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 39,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -99,20 +147,20 @@
       }
     },
     {
-      "number": "118",
-      "title": "[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "number": "148",
+      "title": "[BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a late pl",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -125,19 +173,19 @@
         "lang:python",
         "open"
       ],
-      "created_at": "2026-12-25T07:03:19Z",
-      "updated_at": "2026-12-25T07:10:31Z",
-      "body_excerpt": "Bounty: $50\nLanguage: Python\nScore: 25.2\nLink: https://github.com/alfrexo95/bounty-bot/issues/142\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "created_at": "2026-12-26T18:52:05Z",
+      "updated_at": "2026-12-26T19:01:46Z",
+      "body_excerpt": "Bounty: $100\nLanguage: Python\nScore: 118.7\nLink: https://github.com/UniflexAI/tinynav/issues/304\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "analysis": {
-        "score": 60.9,
-        "amount": 50.0,
+        "score": 65.0,
+        "amount": 100.0,
         "rail": "unknown",
         "rail_note": "通道未知，需人工确认",
         "cn_payout_possible": null,
         "auto_fit": "中",
         "time_budget_min": null,
         "reasons": [
-          "金额 $50",
+          "金额 $100",
           "零评论，竞品少",
           "有 7 个真人合并PR",
           "历史结清 71 笔赏金",
@@ -147,20 +195,68 @@
       }
     },
     {
-      "number": "117",
-      "title": "[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "number": "146",
+      "title": "[BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:javascript"
+      ],
+      "created_at": "2026-12-26T17:57:06Z",
+      "updated_at": "2026-12-26T18:08:06Z",
+      "body_excerpt": "Bounty: $100\nLanguage: JavaScript\nScore: 118.7\nLink: https://github.com/fastify/fastify/issues/7493\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 61.0,
+        "amount": 100.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $100",
+          "仅 2 条评论",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "147",
+      "title": "[BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate when odometry arrives in pairs",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 39,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -173,19 +269,19 @@
         "lang:python",
         "open"
       ],
-      "created_at": "2026-12-25T07:03:17Z",
-      "updated_at": "2026-12-25T07:09:18Z",
-      "body_excerpt": "Bounty: $50\nLanguage: Python\nScore: 82.8\nLink: https://github.com/zhangjiayang6835-cyber/bounty-plaza/issues/4558\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "created_at": "2026-12-26T18:13:48Z",
+      "updated_at": "2026-12-26T18:28:08Z",
+      "body_excerpt": "Bounty: $35\nLanguage: Python\nScore: 41.6\nLink: https://github.com/UniflexAI/tinynav/issues/302\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "analysis": {
-        "score": 60.9,
-        "amount": 50.0,
+        "score": 59.3,
+        "amount": 35.0,
         "rail": "unknown",
         "rail_note": "通道未知，需人工确认",
         "cn_payout_possible": null,
         "auto_fit": "中",
         "time_budget_min": null,
         "reasons": [
-          "金额 $50",
+          "金额 $35",
           "零评论，竞品少",
           "有 7 个真人合并PR",
           "历史结清 71 笔赏金",
@@ -197,18 +293,18 @@
     {
       "number": "140",
       "title": "[BOUNTY $35] UniflexAI/tinynav#290 — Control bounty: should shifting waypoint timestamps preserve the sampled path?",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -243,20 +339,116 @@
       }
     },
     {
-      "number": "143",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2931 — [bounty] Is a Python port of a CNC backlash simulator eligible?",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "number": "149",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T19:36:01Z",
+      "updated_at": "2026-12-26T19:45:17Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2998\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "145",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2987 — [bounty] Python port of a knitted sleeve shaping planner",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 39,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 372,
+        "license": "MIT",
+        "closed_bounties": 71,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-26T17:46:02Z",
+      "updated_at": "2026-12-26T17:55:45Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/2987\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 71 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "143",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#2931 — [bounty] Is a Python port of a CNC backlash simulator eligible?",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 6,
+        "open_issues": 39,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -293,18 +485,18 @@
     {
       "number": "139",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left on sewing-machine bobbins",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -341,18 +533,18 @@
     {
       "number": "138",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row pallet loading",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -389,18 +581,18 @@
     {
       "number": "137",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — batch photo print sizing and crop checks",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -437,18 +629,18 @@
     {
       "number": "134",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2901 — [bounty] Python port — Kubernetes quota drift summary",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -485,18 +677,18 @@
     {
       "number": "132",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2897 — [bounty] Eligibility check for a two-lane ferry loading Python port",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -533,18 +725,18 @@
     {
       "number": "131",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2896 — [bounty] Python port — cold-chain temperature excursion summary",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -581,18 +773,18 @@
     {
       "number": "129",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2884 — [bounty] Buishand range test — eligibility question before claiming",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -629,18 +821,18 @@
     {
       "number": "123",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2863 — [bounty] Python port of a thermal printer row cooldown simulator",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -677,18 +869,18 @@
     {
       "number": "136",
       "title": "[BOUNTY $50] firecrawl/firecrawl#6679 — [Propuesta bounty] Ejemplo JS/Node: extraer entradas recientes de un changelog a",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -725,18 +917,18 @@
     {
       "number": "135",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2905 — [bounty] Is the $25 Python port open for weighted interval scheduling with a job",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -773,18 +965,18 @@
     {
       "number": "126",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2882 — [bounty] Python port — detect long floats across a weaving repeat",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -821,18 +1013,18 @@
     {
       "number": "124",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#2880 — [bounty] stdlib/time/tz.ltl tutorial — why Berlin sees 02:30 twice",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 6,
-        "open_issues": 33,
+        "open_issues": 39,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-26T12:29:09Z",
+        "pushed_at": "2026-12-26T19:36:46Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 705,
+        "size_kb": 372,
         "license": "MIT",
         "closed_bounties": 71,
         "merged_prs": 7,
@@ -869,18 +1061,18 @@
     {
       "number": "7059",
       "title": "[Bounty][$0][i18n] 润色并补齐现有 ja / es / zh README（对照 2026-12-26 英文改版：介绍视频 + 原生润色 + benchmark/贡献段对齐）",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Ikalus1988/MisakaNet",
       "repo_info": {
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 548,
         "forks": 235,
-        "open_issues": 99,
+        "open_issues": 100,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-26T14:41:33Z",
+        "pushed_at": "2026-12-26T20:01:10Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 151425,
+        "size_kb": 149160,
         "license": "Apache-2.0",
         "closed_bounties": 380,
         "merged_prs": 96,
@@ -925,7 +1117,7 @@
     {
       "number": "39",
       "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "XHToken/Spark-X2.6",
       "repo_info": {
         "full_name": "XHToken/Spark-X2.6",
@@ -970,7 +1162,7 @@
         "reasons": [
           "未标注金额",
           "零评论，竞品少",
-          "6 天内有提交，项目活跃",
+          "7 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
@@ -981,7 +1173,7 @@
     {
       "number": "6229",
       "title": "Automating Call To Action Delivery (Repo XP Report)",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -1030,7 +1222,7 @@
     {
       "number": "6227",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -1079,7 +1271,7 @@
     {
       "number": "4998",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "devpool-directory/devpool-directory",
       "repo_info": {
         "full_name": "devpool-directory/devpool-directory",
@@ -1128,18 +1320,18 @@
     {
       "number": "185",
       "title": "【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
         "stars": 177,
         "forks": 29,
-        "open_issues": 15,
+        "open_issues": 16,
         "created_at": "2026-09-09T15:56:29Z",
         "pushed_at": "2026-12-26T14:29:35Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 74120,
+        "size_kb": 74121,
         "license": "GPL-3.0",
         "closed_bounties": 0,
         "merged_prs": 96,
@@ -1175,7 +1367,7 @@
     {
       "number": "7",
       "title": "Multi Chain Arbitrage",
-      "url": "https://github.com/jiezishu000/empire-digital-shop/issues/1",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "ubiquity-os-storage/arbitrage-bot",
       "repo_info": {
         "full_name": "ubiquity-os-storage/arbitrage-bot",
@@ -3097,7 +3289,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 320 天无提交，项目停滞",
+          "已 321 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -3121,8 +3313,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 57,
-        "open_issues": 35,
+        "forks": 59,
+        "open_issues": 38,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -3152,8 +3344,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 57,
-        "open_issues": 35,
+        "forks": 59,
+        "open_issues": 38,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -3210,8 +3402,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 57,
-        "open_issues": 35,
+        "forks": 59,
+        "open_issues": 38,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -3287,6 +3479,44 @@
   ],
   "signals": [
     {
+      "title": "Run the Sutra container with a read-only root filesystem",
+      "url": "https://github.com/debrajrout/sutra/issues/200",
+      "repo": "debrajrout/sutra",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "deployment",
+        "beginner"
+      ],
+      "comments": 0,
+      "body_excerpt": "The Helm chart already runs Sutra as a normal user with no extra Linux capabilities. Its root filesystem is still writable, though the server keeps its state in PostgreSQL and object storage. Making it read-only is a small extra protection, and some clusters require it before they accept a pod.\n\n###"
+    },
+    {
+      "title": "fix(workspaces): support brace, ? and [] globs without exponential backtracking",
+      "url": "https://github.com/Rynia/wirepulse/issues/68",
+      "repo": "Rynia/wirepulse",
+      "labels": [
+        "bug",
+        "help wanted",
+        "hard"
+      ],
+      "comments": 0,
+      "body_excerpt": "## Problem\n`matchWorkspaceGlob` (`src/workspaces.ts:77-88`) has two problems with one root cause, its hand-written matcher.\n\n1. **Valid globs are treated as literal text.** Only `*` and `**` are supported (`src/workspaces.ts:82-85`). Braces, `?` and `[...]` are escaped, so `{apps,packages}/*` finds "
+    },
+    {
+      "title": "Add a robot challenge: slalom",
+      "url": "https://github.com/arbindpd96/arduino-robotics-simulator-lab/issues/7",
+      "repo": "arbindpd96/arduino-robotics-simulator-lab",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "Add a challenge where the robot drives around a row of boxes and reaches a green area.\n\n**Start here**\n- Add the area to `MAPS` in `lib/engine/parts/robot.js`. The area `maze` is a good example.\n- Add the goal, the rules and one answer to `lib/engine/learn/challenges.js`.\n\n**It is complete when**\n- "
+    },
+    {
       "title": "Reduce precompile, load time, and TTFX for documented ParameterizedFunctions workflows",
       "url": "https://github.com/SciML/ParameterizedFunctions.jl/issues/200",
       "repo": "SciML/ParameterizedFunctions.jl",
@@ -3296,17 +3526,6 @@
       ],
       "comments": 1,
       "body_excerpt": "> 🚧 **UNREVIEWED — awaiting review by @ChrisRackauckas.** Filed by an AI agent running as @ChrisRackauckas; Chris has not seen this.\n> Harness: Antigravity (Gemini Neon High) · Model: Gemini Neon (High)\n> Conversation: local session 83ed73a3-330f-48fa-a970-6a773d538ac3 (no session URL)\n\nOwner-direct"
-    },
-    {
-      "title": "Core tests fail on Julia pre in `test/DeepSplitting.jl:180`",
-      "url": "https://github.com/SciML/HighDimPDE.jl/issues/200",
-      "repo": "SciML/HighDimPDE.jl",
-      "labels": [
-        "bug",
-        "help wanted"
-      ],
-      "comments": 1,
-      "body_excerpt": "> 🚧 **UNREVIEWED — awaiting review by @ChrisRackauckas.** Filed by an AI agent running as @ChrisRackauckas; Chris has not seen this.\n> Harness: Antigravity · Model: Gemini Helium (High)\n> Conversation: local session f7789916-ffa6-477d-be72-dd4b89b6731c (no session URL)\n\nDefault-branch `Tests` workfl"
     },
     {
       "title": "TypeScript pack: ast-grep rules",
@@ -3333,7 +3552,7 @@
         "code-removal",
         "launch"
       ],
-      "comments": 567,
+      "comments": 608,
       "body_excerpt": "**Goal:** less code between the app and its packages. The best request here deletes more than it adds, and the app does the same as before.\n\nMany `*Hooks` structs exist only because the Mac app target used to fill them in. Now `packages/AppWiring` does it once for the Mac, Linux and Windows, so a pa"
     },
     {
@@ -3345,7 +3564,7 @@
         "cross-platform",
         "launch"
       ],
-      "comments": 194,
+      "comments": 252,
       "body_excerpt": "**Goal:** the app is used on real computers, not only on virtual machines without a screen. What is found is fixed.\n\nBuild it from today's `loom`, start it with `--sample`, and go through the list on your own computer. Each line needs a real keyboard, mouse, sound card or desktop:\n\n- [ ] Typing Chin"
     },
     {
@@ -3357,7 +3576,7 @@
         "cross-platform",
         "launch"
       ],
-      "comments": 442,
+      "comments": 598,
       "body_excerpt": "The app builds and runs on Linux, and since today also on Windows ([report by @Jevga22](https://github.com/TelegramMessenger/telegram-macos/issues/3285#issuecomment-8066974181)). This is the list of what a person still can't do in it. It is kept up to date; when something here works, it is ticked.\n\n"
     },
     {
@@ -3398,6 +3617,17 @@
       ],
       "comments": 0,
       "body_excerpt": "### Problem / Current Gap\n\nCurrent registries only support in-process Python registration. External researchers and teams cannot ship standalone pip-installable model adapters, importance scorers, pruning methods, recovery trainers, or exporters discovered automatically by CLI and Studio.\n\n### Propo"
+    },
+    {
+      "title": "WC306: the same new function in two new files",
+      "url": "https://github.com/NAMAN-VERMA-02/wirecheck/issues/200",
+      "repo": "NAMAN-VERMA-02/wirecheck",
+      "labels": [
+        "help wanted",
+        "level 2"
+      ],
+      "comments": 0,
+      "body_excerpt": "An agent writes `slug()` in `app/a.py` and an identical one in `app/b.py`, in one change. wirecheck is silent. When one of the two existed before, it is reported.\n\n**What to do**\n- `_existing_callables` in `src/wirecheck/checks/wiring.py` leaves out everything new. Compare the new functions with eac"
     },
     {
       "title": "Game engine mode console target: more handhelds",
@@ -3493,41 +3723,6 @@
       ],
       "comments": 0,
       "body_excerpt": "The first SVG matrix fixture uses matrix(2 0 0 1 0 0), which should double the rectangle width. Trace the six components from presentation attribute parsing through transform composition and painting.\n\n## WPT evidence\n\nOn Linux at [4e02c61](https://github.com/lucid-softworks/browser/commit/4e02c613a"
-    },
-    {
-      "title": "Multiaxial cycle counting, phase 2: Modified Wang-Brown counting of general load paths",
-      "url": "https://github.com/andreachiocca/multiaxial-fatigue/issues/200",
-      "repo": "andreachiocca/multiaxial-fatigue",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Problem\n\nPhase 1 of arbitrary periodic loading (d150-d153) assesses a closed polygonal path as exactly one cycle (`docs/research/arbitrary-periodic-loading.md`, sections on phase 1 and scope). A path with sub-cycles cannot be assessed, and `src/multifat/history/rainflow.py` counts scalar signals "
-    },
-    {
-      "title": "Add fast-langgraph to von-development/awesome-LangGraph (Packages)",
-      "url": "https://github.com/neul-labs/fast-langgraph/issues/52",
-      "repo": "neul-labs/fast-langgraph",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "listing"
-      ],
-      "comments": 0,
-      "body_excerpt": "[awesome-LangGraph](https://github.com/von-development/awesome-LangGraph) is the main community list for the LangGraph and LangChain ecosystem. Its **Packages** table lists installable libraries that extend LangGraph, which is what fast-langgraph is.\n\n## The list\n\n- **List:** [von-development/awesom"
-    },
-    {
-      "title": "Add regulog to vonzosten/awesome-LangGraph",
-      "url": "https://github.com/esploro-group/regulog/issues/86",
-      "repo": "esploro-group/regulog",
-      "labels": [
-        "good first issue",
-        "help wanted",
-        "listing"
-      ],
-      "comments": 0,
-      "body_excerpt": "\n[awesome-LangGraph](https://github.com/vonzosten/awesome-LangGraph) is a community list for the LangChain and LangGraph ecosystem. regulog has a tested LangGraph adapter, so listing it under **Security & Governance** helps LangGraph users who need compliance checks find it. This issue asks you to p"
     },
     {
       "title": "Add error: syntax error at or near (PostgreSQL)",

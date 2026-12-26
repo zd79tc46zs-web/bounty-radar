@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-26T14:51:40+00:00
-- 扫描耗时：65.0 秒
-- GitHub 赏金候选：**25** 条
+- 生成时间：2026-12-26T20:05:18+00:00
+- 扫描耗时：73.9 秒
+- GitHub 赏金候选：**29** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -11,112 +11,112 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [[BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 1. [[BOUNTY $200] UniflexAI/tinynav#292 — [Bounty] Would desktop GPU benchmarks qualify for DINOv2 INT8?](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：70.8/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$200
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
 - 判断依据：金额 $200；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 2. [[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 2. [[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：69.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$20000
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
+- 判断依据：金额 $20000；仅 1 条评论；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 3. [[BOUNTY $200] UniflexAI/tinynav#291 — Unitree Go2 Isaac Sim bounty: is native Windows simulation eligible?](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：66.8/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$200
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
 - 判断依据：金额 $200；仅 2 条评论；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 3. [[BOUNTY $50] alfrexo95/bounty-bot#142 — 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 4. [[BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a late pl](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
-- **可信度评分**：60.9/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$50
+- **可信度评分**：65.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$100
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
-- 判断依据：金额 $50；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
+- 判断依据：金额 $100；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 4. [[BOUNTY $50] zhangjiayang6835-cyber/bounty-plaza#4558 — [Bounty] 🪙 [Web3] [BOUNTY $50] Hobie1Kenobi/agentic-crypto-swarm-pro](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 5. [[BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
-- **可信度评分**：60.9/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$50
+- **可信度评分**：61.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$100
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
-- 判断依据：金额 $50；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
+- 判断依据：金额 $100；仅 2 条评论；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 5. [[BOUNTY $35] UniflexAI/tinynav#290 — Control bounty: should shifting waypoint timestamps preserve the sampled path?](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 6. [[BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate when odometry arrives in pairs](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：59.3/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$35
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
 - 判断依据：金额 $35；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 6. [[BOUNTY $25] bad-antics/lateralus-lang#2931 — [bounty] Is a Python port of a CNC backlash simulator eligible?](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 7. [[BOUNTY $35] UniflexAI/tinynav#290 — Control bounty: should shifting waypoint timestamps preserve the sampled path?](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：59.3/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$35
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
+- 判断依据：金额 $35；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 8. [[BOUNTY $25] bad-antics/lateralus-lang#2998 — [bounty] stdlib.serialize tutorial](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$25
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
 - 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 7. [[BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left on sewing-machine bobbins](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 9. [[BOUNTY $25] bad-antics/lateralus-lang#2987 — [bounty] Python port of a knitted sleeve shaping planner](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$25
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
 - 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 8. [[BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row pallet loading](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 10. [[BOUNTY $25] bad-antics/lateralus-lang#2931 — [bounty] Is a Python port of a CNC backlash simulator eligible?](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$25
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
 - 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 9. [[BOUNTY $25] bad-antics/lateralus-lang#2910 — [bounty] Python port — batch photo print sizing and crop checks](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 11. [[BOUNTY $25] bad-antics/lateralus-lang#2914 — [bounty] Python port — thread left on sewing-machine bobbins](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$25
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
 - 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 10. [[BOUNTY $25] bad-antics/lateralus-lang#2901 — [bounty] Python port — Kubernetes quota drift summary](https://github.com/jiezishu000/empire-digital-shop/issues/1)
+### 12. [[BOUNTY $25] bad-antics/lateralus-lang#2912 — [bounty] Python port — mixed-row pallet loading](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$25
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 11. [[BOUNTY $25] bad-antics/lateralus-lang#2897 — [bounty] Eligibility check for a two-lane ferry loading Python port](https://github.com/jiezishu000/empire-digital-shop/issues/1)
-
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 12. [[BOUNTY $25] bad-antics/lateralus-lang#2896 — [bounty] Python port — cold-chain temperature excursion summary](https://github.com/jiezishu000/empire-digital-shop/issues/1)
-
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T12:29:09Z
+- 仓库信号：★1 ｜ 历史结清赏金 71 笔 ｜ 提交于 2026-12-26T19:36:46Z
 - 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 71 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
@@ -263,17 +263,21 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
+- Run the Sutra container with a read-only root filesystem — `debrajrout/sutra` (0 评论)
+  - https://github.com/debrajrout/sutra/issues/200
+- fix(workspaces): support brace, ? and [] globs without exponential backtracking — `Rynia/wirepulse` (0 评论)
+  - https://github.com/Rynia/wirepulse/issues/68
+- Add a robot challenge: slalom — `arbindpd96/arduino-robotics-simulator-lab` (0 评论)
+  - https://github.com/arbindpd96/arduino-robotics-simulator-lab/issues/7
 - Reduce precompile, load time, and TTFX for documented ParameterizedFunctions wor — `SciML/ParameterizedFunctions.jl` (1 评论)
   - https://github.com/SciML/ParameterizedFunctions.jl/issues/200
-- Core tests fail on Julia pre in `test/DeepSplitting.jl:180` — `SciML/HighDimPDE.jl` (1 评论)
-  - https://github.com/SciML/HighDimPDE.jl/issues/200
 - TypeScript pack: ast-grep rules — `danpamine/plinth` (0 评论)
   - https://github.com/danpamine/plinth/issues/200
-- [Launch] Delete hooks and other layers the app no longer needs — `TelegramMessenger/telegram-macos` (567 评论)
+- [Launch] Delete hooks and other layers the app no longer needs — `TelegramMessenger/telegram-macos` (608 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/3885
-- [Launch] Use the app on real Linux and Windows computers and fix what fails — `TelegramMessenger/telegram-macos` (194 评论)
+- [Launch] Use the app on real Linux and Windows computers and fix what fails — `TelegramMessenger/telegram-macos` (252 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/3884
-- [Launch] What a person can't do yet in the Linux and Windows app — `TelegramMessenger/telegram-macos` (442 评论)
+- [Launch] What a person can't do yet in the Linux and Windows app — `TelegramMessenger/telegram-macos` (598 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/3882
 - Normalize.entriesToJObj reads caller-owned collections twice and has no document — `com-vitthalmirji/toon4s` (2 评论)
   - https://github.com/com-vitthalmirji/toon4s/issues/200
@@ -281,12 +285,8 @@
   - https://github.com/aiowapy/aiowapy/issues/200
 - Build formal plugin SDK and entry-point extension framework — `kaushikharsh99/PruneQuest` (0 评论)
   - https://github.com/kaushikharsh99/PruneQuest/issues/200
-- Game engine mode console target: more handhelds — `PhilipJohnBasile/orvlet` (0 评论)
-  - https://github.com/PhilipJohnBasile/orvlet/issues/200
-- Juego nuevo: Salto de papel (plataformas) — `Bitcoindefi/stellar-game-hub` (0 评论)
-  - https://github.com/Bitcoindefi/stellar-game-hub/issues/20
-- [Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and to — `rawdawg-audio/rawDAWg` (0 评论)
-  - https://github.com/rawdawg-audio/rawDAWg/issues/200
+- WC306: the same new function in two new files — `NAMAN-VERMA-02/wirecheck` (0 评论)
+  - https://github.com/NAMAN-VERMA-02/wirecheck/issues/200
 
 ---
 
