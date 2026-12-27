@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-27T05:31:00+00:00
-- 扫描耗时：65.2 秒
-- GitHub 赏金候选：**22** 条
+- 生成时间：2026-12-27T15:16:48+00:00
+- 扫描耗时：75.7 秒
+- GitHub 赏金候选：**24** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -11,111 +11,113 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 1. [[BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$500
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $500；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 2. [[BOUNTY $400] bad-antics/lateralus-lang#3060 — [bounty] package-registry-mvp](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$400
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $400；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 3. [[BOUNTY $300] bad-antics/lateralus-lang#3063 — [bounty] lsp-hover-signatures](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$300
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $300；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 4. [[BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$250
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 2. [[BOUNTY $20000] Solizardking/Crust#766 — [Imperial × Crust bounty] IMP-03: Fictional fee and funding display (0.25 SOL)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 5. [[BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
-- **可信度评分**：69.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$20000
+- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$250
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $20000；仅 1 条评论；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 3. [[BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 6. [[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$250
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 7. [[BOUNTY $200] bad-antics/lateralus-lang#3065 — [bounty] playground-gallery](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：70.8/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$200
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $200；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 8. [[BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：68.1/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$150
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $150；零评论，竞品少；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $150；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 4. [[BOUNTY $100] UniflexAI/tinynav#310 — MPC alternative for the control-node bounty: offline validation and eligibility](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：65.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$100
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $100；零评论，竞品少；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 5. [[BOUNTY $100] UniflexAI/tinynav#304 — Control bounty: should a PID/MPC replay score the published arc during a late pl](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 9. [[BOUNTY $100] UniflexAI/tinynav#310 — MPC alternative for the control-node bounty: offline validation and eligibility](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：65.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$100
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $100；零评论，竞品少；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $100；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 6. [[BOUNTY] Suggestion #1407](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：63.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
-- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
-- **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-26T07:38:04Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 7. [[BOUNTY] Suggestion #1373](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：63.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
-- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
-- **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-26T07:38:04Z
-- 判断依据：未标注金额；零评论，竞品少；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 8. [[BOUNTY $100] fastify/fastify#7493 — [Docs + bounty request] Add README.id.md Indonesian translation — $100](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：61.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$100
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $100；仅 2 条评论；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 9. [[BOUNTY $35] UniflexAI/tinynav#302 — Control bounty: test the speed estimate when odometry arrives in pairs](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：59.3/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$35
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $35；零评论，竞品少；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 10. [[BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coastline length by terrain class](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 10. [[BOUNTY $25] bad-antics/lateralus-lang#3128 — [bounty] Python port — rolling attendance alerts with excused sessions](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$25
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 11. [[BOUNTY $25] bad-antics/lateralus-lang#3016 — [bounty] Python port — Trading Risk and Position Size Calculator](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 12. [[BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port — optimal resistor combination calculator](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 11. [[BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sprinkler coverage along a garden bed](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$25
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 72 笔 ｜ 提交于 2026-12-27T05:25:38Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 72 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 12. [[BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box replenishment with price and surplus tie-breaks](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$25
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T15:04:49Z
+- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -128,7 +130,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P2. [Multiple Matchmaking Comments](https://github.com/devpool-directory/devpool-directory/issues/6230)
 
@@ -136,7 +138,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P3. [Resolve the selected RPC when each request is made](https://github.com/devpool-directory/devpool-directory/issues/6141)
 
@@ -144,7 +146,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P4. [Apply the health-check deadline to response decoding](https://github.com/devpool-directory/devpool-directory/issues/6140)
 
@@ -152,7 +154,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P5. [Dismiss reverted-receipt toasts when the status clears](https://github.com/devpool-directory/devpool-directory/issues/6139)
 
@@ -160,7 +162,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P6. [Honor no-transform and strip modern digest headers when rewriting HTML](https://github.com/devpool-directory/devpool-directory/issues/6021)
 
@@ -168,7 +170,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P7. [Preserve explicit repository choice and title edits in the proposal router](https://github.com/devpool-directory/devpool-directory/issues/6019)
 
@@ -176,7 +178,7 @@
 - 自动适配度：**优** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Priority: 2 (Medium), Price: 75 USD, Time: <1 Hour
-- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $75；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P8. [New Proposal Router](https://github.com/devpool-directory/devpool-directory/issues/6251)
 
@@ -184,7 +186,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P9. [Generalized "GitHub Webhook + Contributor Role -> Rewards" With Config v3](https://github.com/devpool-directory/devpool-directory/issues/6246)
 
@@ -192,7 +194,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P10. [Check dev experience on starting an issue](https://github.com/devpool-directory/devpool-directory/issues/6244)
 
@@ -200,7 +202,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P11. [CI: fix `check_storage_layout` for new contracts](https://github.com/devpool-directory/devpool-directory/issues/6221)
 
@@ -208,7 +210,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P12. [Integrate Wallet Connect via Reown AppKit](https://github.com/devpool-directory/devpool-directory/issues/5874)
 
@@ -216,7 +218,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 3 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P13. [Formal verification](https://github.com/devpool-directory/devpool-directory/issues/5845)
 
@@ -224,7 +226,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Time: <1 Day, Priority: 1 (Normal), Price: 300 USD
-- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P14. [premade configs that are hands-off for partners](https://github.com/devpool-directory/devpool-directory/issues/5837)
 
@@ -232,7 +234,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Price: 300 USD, Time: <4 Hours, Priority: 2 (Medium)
-- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ### P15. [E2E Smoke (Playwright) – Handoff](https://github.com/devpool-directory/devpool-directory/issues/5081)
 
@@ -240,7 +242,7 @@
 - 自动适配度：**中** ｜ 结算通道：`ubq_crypto`
 - 大陆可收款：⛔ 否
 - 标签：Price: 300 USD, Time: <4 Hours, Priority: 2 (Medium)
-- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；14 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
+- 判断依据：金额 $300；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；15 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）
 
 ## 三、Opire 平台赏金
 
@@ -261,30 +263,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
+- Rust, urgent: the last pages that don't look like in Swift — `TelegramMessenger/Loom` (140 评论)
+  - https://github.com/TelegramMessenger/Loom/issues/4324
 - Run the Sutra container with a read-only root filesystem — `debrajrout/sutra` (0 评论)
   - https://github.com/debrajrout/sutra/issues/200
-- fix(workspaces): support brace, ? and [] globs without exponential backtracking — `Rynia/wirepulse` (0 评论)
-  - https://github.com/Rynia/wirepulse/issues/68
 - Add a robot challenge: slalom — `arbindpd96/arduino-robotics-simulator-lab` (0 评论)
   - https://github.com/arbindpd96/arduino-robotics-simulator-lab/issues/7
 - Reduce precompile, load time, and TTFX for documented ParameterizedFunctions wor — `SciML/ParameterizedFunctions.jl` (1 评论)
   - https://github.com/SciML/ParameterizedFunctions.jl/issues/200
-- [跨代适配征集] Y700 二代 (TB320FC) / 三代 (TB321FU) / 五代 (TB323FU) / 无极 (TB324ZC) 原生 macOS — `chenyuhao0628/legion-y700-gen4-macos` (6 评论)
-  - https://github.com/chenyuhao0628/legion-y700-gen4-macos/issues/7
 - TypeScript pack: ast-grep rules — `danpamine/plinth` (0 评论)
   - https://github.com/danpamine/plinth/issues/200
-- [Launch] Delete hooks and other layers the app no longer needs — `TelegramMessenger/telegram-macos` (661 评论)
+- [Launch] Delete hooks and other layers the app no longer needs — `TelegramMessenger/telegram-macos` (700 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/3885
-- [Launch] Use the app on real Linux and Windows computers and fix what fails — `TelegramMessenger/telegram-macos` (335 评论)
+- [Launch] Use the app on real Linux and Windows computers and fix what fails — `TelegramMessenger/telegram-macos` (393 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/3884
-- [Launch] Open every page of the app and list what doesn't answer — `TelegramMessenger/telegram-macos` (35 评论)
+- [Launch] Open every page of the app and list what doesn't answer — `TelegramMessenger/telegram-macos` (39 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/3883
-- [Launch] What a person can't do yet in the Linux and Windows app — `TelegramMessenger/telegram-macos` (926 评论)
+- [Launch] What a person can't do yet in the Linux and Windows app — `TelegramMessenger/telegram-macos` (1169 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/3882
 - Normalize.entriesToJObj reads caller-owned collections twice and has no document — `com-vitthalmirji/toon4s` (2 评论)
   - https://github.com/com-vitthalmirji/toon4s/issues/200
 - Expose archive, contact and locale app-state actions through AppStateSync/Client — `aiowapy/aiowapy` (1 评论)
   - https://github.com/aiowapy/aiowapy/issues/200
+- Build formal plugin SDK and entry-point extension framework — `kaushikharsh99/PruneQuest` (0 评论)
+  - https://github.com/kaushikharsh99/PruneQuest/issues/200
 
 ---
 
