@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T15:16:48+00:00",
-  "duration_sec": 75.7,
+  "generated_at": "2026-12-27T20:35:23+00:00",
+  "duration_sec": 76.2,
   "bounties": [
     {
       "number": "160",
@@ -11,12 +11,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -59,12 +59,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -107,12 +107,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -155,12 +155,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -203,12 +203,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -251,12 +251,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -299,12 +299,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -347,12 +347,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -395,12 +395,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -435,54 +435,6 @@
       }
     },
     {
-      "number": "170",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3128 — [bounty] Python port — rolling attendance alerts with excused sessions",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
-      "repo": "Bx1-dev/bounty-board",
-      "repo_info": {
-        "full_name": "Bx1-dev/bounty-board",
-        "stars": 1,
-        "forks": 7,
-        "open_issues": 57,
-        "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 630,
-        "license": "MIT",
-        "closed_bounties": 73,
-        "merged_prs": 7,
-        "human_merged_prs": 7,
-        "external_merged_prs": 7,
-        "contributors": 7
-      },
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "created_at": "2026-12-27T13:06:19Z",
-      "updated_at": "2026-12-27T13:20:08Z",
-      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/3128\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
-      "analysis": {
-        "score": 58.0,
-        "amount": 25.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "中",
-        "time_budget_min": null,
-        "reasons": [
-          "金额 $25",
-          "零评论，竞品少",
-          "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
-          "0 天内有提交，项目活跃",
-          "🤖 需求体量小，可能适合自动化"
-        ]
-      }
-    },
-    {
       "number": "169",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sprinkler coverage along a garden bed",
       "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
@@ -491,12 +443,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -531,54 +483,6 @@
       }
     },
     {
-      "number": "165",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3082 — [bounty] Python port — whole-box replenishment with price and surplus tie-breaks",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
-      "repo": "Bx1-dev/bounty-board",
-      "repo_info": {
-        "full_name": "Bx1-dev/bounty-board",
-        "stars": 1,
-        "forks": 7,
-        "open_issues": 57,
-        "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 630,
-        "license": "MIT",
-        "closed_bounties": 73,
-        "merged_prs": 7,
-        "human_merged_prs": 7,
-        "external_merged_prs": 7,
-        "contributors": 7
-      },
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "created_at": "2026-12-27T09:10:06Z",
-      "updated_at": "2026-12-27T09:14:26Z",
-      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/3082\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
-      "analysis": {
-        "score": 58.0,
-        "amount": 25.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "中",
-        "time_budget_min": null,
-        "reasons": [
-          "金额 $25",
-          "零评论，竞品少",
-          "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
-          "0 天内有提交，项目活跃",
-          "🤖 需求体量小，可能适合自动化"
-        ]
-      }
-    },
-    {
       "number": "164",
       "title": "[BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: why a fifth warehouse bin changes index width",
       "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
@@ -587,12 +491,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -635,12 +539,12 @@
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -675,20 +579,20 @@
       }
     },
     {
-      "number": "153",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3016 — [bounty] Python port — Trading Risk and Position Size Calculator",
+      "number": "172",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3154 — [bounty] qgram tutorial — when a perfect bigram score hides a different string",
       "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
       "repo": "Bx1-dev/bounty-board",
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
         "forks": 7,
-        "open_issues": 57,
+        "open_issues": 59,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
+        "pushed_at": "2026-12-27T18:03:57Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 630,
+        "size_kb": 672,
         "license": "MIT",
         "closed_bounties": 73,
         "merged_prs": 7,
@@ -701,11 +605,11 @@
         "lang:python",
         "open"
       ],
-      "created_at": "2026-12-26T23:42:30Z",
-      "updated_at": "2026-12-26T23:55:53Z",
-      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/3016\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "created_at": "2026-12-27T17:24:24Z",
+      "updated_at": "2026-12-27T18:28:15Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 13.6\nLink: https://github.com/bad-antics/lateralus-lang/issues/3154\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
       "analysis": {
-        "score": 58.0,
+        "score": 54.0,
         "amount": 25.0,
         "rail": "unknown",
         "rail_note": "通道未知，需人工确认",
@@ -714,55 +618,7 @@
         "time_budget_min": null,
         "reasons": [
           "金额 $25",
-          "零评论，竞品少",
-          "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
-          "0 天内有提交，项目活跃",
-          "🤖 需求体量小，可能适合自动化"
-        ]
-      }
-    },
-    {
-      "number": "152",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3009 — [Feature]: [bounty] Python port — optimal resistor combination calculator",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
-      "repo": "Bx1-dev/bounty-board",
-      "repo_info": {
-        "full_name": "Bx1-dev/bounty-board",
-        "stars": 1,
-        "forks": 7,
-        "open_issues": 57,
-        "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T15:04:49Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 630,
-        "license": "MIT",
-        "closed_bounties": 73,
-        "merged_prs": 7,
-        "human_merged_prs": 7,
-        "external_merged_prs": 7,
-        "contributors": 7
-      },
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "created_at": "2026-12-26T22:25:41Z",
-      "updated_at": "2026-12-26T22:39:33Z",
-      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/3009\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
-      "analysis": {
-        "score": 58.0,
-        "amount": 25.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "中",
-        "time_budget_min": null,
-        "reasons": [
-          "金额 $25",
-          "零评论，竞品少",
+          "仅 2 条评论",
           "有 7 个真人合并PR",
           "历史结清 73 笔赏金",
           "0 天内有提交，项目活跃",
@@ -834,13 +690,13 @@
       "repo_info": {
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 549,
-        "forks": 235,
-        "open_issues": 139,
+        "forks": 234,
+        "open_issues": 128,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-27T15:13:27Z",
+        "pushed_at": "2026-12-27T20:14:27Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 150216,
+        "size_kb": 152066,
         "license": "Apache-2.0",
         "closed_bounties": 380,
         "merged_prs": 96,
@@ -889,13 +745,13 @@
       "repo_info": {
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 549,
-        "forks": 235,
-        "open_issues": 139,
+        "forks": 234,
+        "open_issues": 128,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-27T15:13:27Z",
+        "pushed_at": "2026-12-27T20:14:27Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 150216,
+        "size_kb": 152066,
         "license": "Apache-2.0",
         "closed_bounties": 380,
         "merged_prs": 96,
@@ -1090,16 +946,16 @@
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
-        "stars": 177,
+        "stars": 178,
         "forks": 29,
-        "open_issues": 16,
+        "open_issues": 17,
         "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-27T14:20:41Z",
+        "pushed_at": "2026-12-27T15:59:52Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 74336,
+        "size_kb": 74442,
         "license": "GPL-3.0",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 96,
         "human_merged_prs": 90,
         "external_merged_prs": 3,
@@ -3055,7 +2911,7 @@
           "零评论，竞品少",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 321 天无提交，项目停滞",
+          "已 322 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -3197,8 +3053,8 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 81,
-        "open_issues": 63,
+        "forks": 82,
+        "open_issues": 64,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
         "archived": false,
@@ -3245,6 +3101,17 @@
   ],
   "signals": [
     {
+      "title": "Add an automated smoke test for the Firefox build",
+      "url": "https://github.com/nimbus-agent/nimbus-web-clipper/issues/200",
+      "repo": "nimbus-agent/nimbus-web-clipper",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "The extension ships to Firefox, but every end-to-end spec drives Chromium (`playwright.config.ts`, `test/e2e/`). `docs/development.md` asks for \"Repeat in Firefox\" by hand. A Firefox-only break (the background script, the `browser` seam, page access) can reach users before anyone sees it.\n\n## What t"
+    },
+    {
       "title": "Rust, urgent: the last pages that don't look like in Swift",
       "url": "https://github.com/TelegramMessenger/Loom/issues/4324",
       "repo": "TelegramMessenger/Loom",
@@ -3254,7 +3121,7 @@
         "rust",
         "urgent"
       ],
-      "comments": 140,
+      "comments": 250,
       "body_excerpt": "**Urgent, with bonus points.** These are the last pages that Rust doesn't draw exactly like Swift. When they are equal, the Mac app can switch to the Rust engine.\n\nOf the 1,390 pages in our comparison, 875 with visible drawing are already equal, and 312 never draw anything. **58 are open.** (Commit "
     },
     {
@@ -3319,7 +3186,7 @@
         "code-removal",
         "launch"
       ],
-      "comments": 700,
+      "comments": 723,
       "body_excerpt": "**Goal:** less code between the app and its packages. The best request here deletes more than it adds, and the app does the same as before.\n\nMany `*Hooks` structs exist only because the Mac app target used to fill them in. Now `packages/AppWiring` does it once for the Mac, Linux and Windows, so a pa"
     },
     {
@@ -3331,7 +3198,7 @@
         "cross-platform",
         "launch"
       ],
-      "comments": 393,
+      "comments": 442,
       "body_excerpt": "**Goal:** the app is used on real computers, not only on virtual machines without a screen. What is found is fixed.\n\nBuild it from today's `loom`, start it with `--sample`, and go through the list on your own computer. Each line needs a real keyboard, mouse, sound card or desktop:\n\n- [ ] Typing Chin"
     },
     {
@@ -3343,7 +3210,7 @@
         "cross-platform",
         "launch"
       ],
-      "comments": 39,
+      "comments": 40,
       "body_excerpt": "**Goal:** one command that opens every page of the Linux and Windows app with the sample account and lists what doesn't answer, so that nobody has to find the gaps by clicking.\n\n@Jevga22 opened 89 screens on Windows without a crash. But a page that opens can still be empty, because a function it cal"
     },
     {
@@ -3355,7 +3222,7 @@
         "cross-platform",
         "launch"
       ],
-      "comments": 1169,
+      "comments": 1365,
       "body_excerpt": "The app builds and runs on Linux, and since today also on Windows ([report by @Jevga22](https://github.com/TelegramMessenger/telegram-macos/issues/3285#issuecomment-8066974181)). This is the list of what a person still can't do in it. It is kept up to date; when something here works, it is ticked.\n\n"
     },
     {
@@ -3483,40 +3350,6 @@
       "body_excerpt": "When a request fails, the response panel offers buttons: **Try again**, **Send again without certificate checks**, **Open Settings**, **Use a local relay**, **Trust this folder**. While a request is running it shows a timer and a **Cancel** button. None of this is in `docs/requests-and-responses.md`"
     },
     {
-      "title": "Settings, General: let me set my typing speed for the \"Time saved\" number",
-      "url": "https://github.com/kunalgoesbyken/pith/issues/200",
-      "repo": "kunalgoesbyken/pith",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "The Home page shows \"Time saved today\". Pith works it out from how many characters of text it added for you, divided by a typing speed. That speed is the config key `typing_wpm`, and it is 40 words a minute unless you edit `config.toml` by hand. Nothing in Settings says that the number is an estimat"
-    },
-    {
-      "title": "`(MP3_160K)` and `[MP3@320kbps]` behind a song stay in its title",
-      "url": "https://github.com/lijunzh/hunch/issues/500",
-      "repo": "lijunzh/hunch",
-      "labels": [
-        "bug",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "A bracket behind a song that only says how it is stored is left out of the title: `Harbor Lights - Low Tide (MP3 160kbps).mp3` is called \"Low Tide\". Some common ways to write it aren't known yet and stay in the title:\n\n```text\nHarbor Lights - Low Tide(MP3_160K).mp3                   \"Low Tide(MP3_16"
-    },
-    {
-      "title": "Add error: syntax error at or near (PostgreSQL)",
-      "url": "https://github.com/ultradevx/oopsdex/issues/500",
-      "repo": "ultradevx/oopsdex",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "new error"
-      ],
-      "comments": 0,
-      "body_excerpt": "This error is missing in the handbook:\n\n```\nERROR:  syntax error at or near \"user\"\n```\n\n**How common is it?** We found it in the public log files of about 24 projects on GitHub.\n\n**What to do:** add one small text file, `handbook/errors/postgres/syntax-error.md`, that says why it happens and how to "
-    },
-    {
       "title": "Add MPL to punkpeye/awesome-mcp-devtools",
       "url": "https://github.com/tokenshore/mpl/issues/28",
       "repo": "tokenshore/mpl",
@@ -3624,6 +3457,28 @@
       ],
       "comments": 1,
       "body_excerpt": "<!-- evergreen-roadmap-key: growth.awesome -->\n> **Epic:** #1221 · **Phase:** v0.8.0 — Adoption and visibility (2026-10-28 → 2027-01-26)\n> **Lane:** `lane: free-agent` — Freebuff, Kilo Code, or any contributor · **Size:** XS (under 1 hour)\n> **Order:** 254 of 276 · **Priority:** P2 · **Wave:** W6 Re"
+    },
+    {
+      "title": "Display project preview image",
+      "url": "https://github.com/osscameroon/website/issues/500",
+      "repo": "osscameroon/website",
+      "labels": [
+        "good first issue"
+      ],
+      "comments": 0,
+      "body_excerpt": "### Descriprion\n\nCurrently, it's the owner logo that is displayed, but we want the project image instead.\nWe can get it in looking for the first image present in the readme. \n\n### Preview\n\n<img width=\"1183\" height=\"627\" alt=\"Image\" src=\"https://github.com/user-attachments/assets/603fc44c-315a-4bea-8"
+    },
+    {
+      "title": "corpus-repair: testdir:typeparam/issue47272.go — command exceeded time limit",
+      "url": "https://github.com/bashsharp/bashsharp-tests/issues/500",
+      "repo": "bashsharp/bashsharp-tests",
+      "labels": [
+        "good first issue",
+        "corpus-repair",
+        "group:G2-interpreter-speed"
+      ],
+      "comments": 0,
+      "body_excerpt": "**Root:** `testdir:typeparam/issue47272.go` (runner `testdir`, failing mode(s): interpreted)\n**Group:** `G2-interpreter-speed` — see [go-corpus-state-2026-09-24](https://github.com/bashsharp/bashsharp/blob/main/docs/go-corpus-state-2026-09-24.md). **Newly failing since 2026-09-17.**\n**First line of "
     }
   ]
 }
