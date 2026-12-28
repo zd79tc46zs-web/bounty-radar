@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-28T00:13:53+00:00",
-  "duration_sec": 66.6,
+  "generated_at": "2026-12-28T07:20:14+00:00",
+  "duration_sec": 65.0,
   "bounties": [
+    {
+      "number": "175",
+      "title": "[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 9,
+        "open_issues": 67,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 461,
+        "license": "MIT",
+        "closed_bounties": 74,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-28T00:55:57Z",
+      "updated_at": "2026-12-28T01:09:23Z",
+      "body_excerpt": "Bounty: $2665.98\nLanguage: Python\nScore: 2659.4\nLink: https://github.com/itzebe/blackheart-toolkit/issues/16\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 73.0,
+        "amount": 2665.98,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $2666",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 74 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
     {
       "number": "160",
       "title": "[BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25",
@@ -10,15 +58,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -44,7 +92,7 @@
           "金额 $500",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -58,15 +106,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -92,7 +140,7 @@
           "金额 $400",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -106,15 +154,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -140,7 +188,55 @@
           "金额 $300",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "181",
+      "title": "[BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 9,
+        "open_issues": 67,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 461,
+        "license": "MIT",
+        "closed_bounties": 74,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-28T07:05:01Z",
+      "updated_at": "2026-12-28T07:09:23Z",
+      "body_excerpt": "Bounty: $250\nLanguage: Python\nScore: 272.1\nLink: https://github.com/bad-antics/lateralus-lang/issues/3242\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 73.0,
+        "amount": 250.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $250",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -154,15 +250,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -188,7 +284,7 @@
           "金额 $250",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -202,15 +298,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -236,7 +332,7 @@
           "金额 $250",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -250,15 +346,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -284,7 +380,55 @@
           "金额 $250",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "174",
+      "title": "[BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 9,
+        "open_issues": 67,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 461,
+        "license": "MIT",
+        "closed_bounties": 74,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "open",
+        "lang:go"
+      ],
+      "created_at": "2026-12-28T00:14:08Z",
+      "updated_at": "2026-12-28T00:17:15Z",
+      "body_excerpt": "Bounty: $200\nLanguage: Go\nScore: 237.5\nLink: https://github.com/NoFxAiOS/nofx/issues/1831\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 70.8,
+        "amount": 200.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $200",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -298,15 +442,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -332,7 +476,7 @@
           "金额 $200",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -346,15 +490,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -380,7 +524,103 @@
           "金额 $150",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "180",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-Lateralus port",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 9,
+        "open_issues": 67,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 461,
+        "license": "MIT",
+        "closed_bounties": 74,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-28T02:24:20Z",
+      "updated_at": "2026-12-28T02:34:03Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/3220\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 74 笔赏金",
+          "0 天内有提交，项目活跃",
+          "🤖 需求体量小，可能适合自动化"
+        ]
+      }
+    },
+    {
+      "number": "177",
+      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3214 — [bounty] dict_encoding tutorial - filter shipment rows with a per-label mask",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "Bx1-dev/bounty-board",
+      "repo_info": {
+        "full_name": "Bx1-dev/bounty-board",
+        "stars": 1,
+        "forks": 9,
+        "open_issues": 67,
+        "created_at": "2026-12-16T00:07:00Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
+        "archived": false,
+        "watchers": 0,
+        "size_kb": 461,
+        "license": "MIT",
+        "closed_bounties": 74,
+        "merged_prs": 7,
+        "human_merged_prs": 7,
+        "external_merged_prs": 7,
+        "contributors": 7
+      },
+      "labels": [
+        "bounty",
+        "lang:python",
+        "open"
+      ],
+      "created_at": "2026-12-28T01:23:55Z",
+      "updated_at": "2026-12-28T01:34:19Z",
+      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/3214\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
+      "analysis": {
+        "score": 58.0,
+        "amount": 25.0,
+        "rail": "unknown",
+        "rail_note": "通道未知，需人工确认",
+        "cn_payout_possible": null,
+        "auto_fit": "中",
+        "time_budget_min": null,
+        "reasons": [
+          "金额 $25",
+          "零评论，竞品少",
+          "有 7 个真人合并PR",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -394,15 +634,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -428,7 +668,7 @@
           "金额 $25",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -442,15 +682,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -476,7 +716,7 @@
           "金额 $25",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -490,15 +730,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -524,55 +764,7 @@
           "金额 $25",
           "零评论，竞品少",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
-          "0 天内有提交，项目活跃",
-          "🤖 需求体量小，可能适合自动化"
-        ]
-      }
-    },
-    {
-      "number": "155",
-      "title": "[BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coastline length by terrain class",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
-      "repo": "Bx1-dev/bounty-board",
-      "repo_info": {
-        "full_name": "Bx1-dev/bounty-board",
-        "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
-        "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
-        "archived": false,
-        "watchers": 0,
-        "size_kb": 699,
-        "license": "MIT",
-        "closed_bounties": 73,
-        "merged_prs": 7,
-        "human_merged_prs": 7,
-        "external_merged_prs": 7,
-        "contributors": 7
-      },
-      "labels": [
-        "bounty",
-        "lang:python",
-        "open"
-      ],
-      "created_at": "2026-12-27T02:29:17Z",
-      "updated_at": "2026-12-27T02:39:02Z",
-      "body_excerpt": "Bounty: $25\nLanguage: Python\nScore: 27.2\nLink: https://github.com/bad-antics/lateralus-lang/issues/3037\n\n---\nComment `/claim` on this issue to claim it.\nBroker fee: 10%.",
-      "analysis": {
-        "score": 58.0,
-        "amount": 25.0,
-        "rail": "unknown",
-        "rail_note": "通道未知，需人工确认",
-        "cn_payout_possible": null,
-        "auto_fit": "中",
-        "time_budget_min": null,
-        "reasons": [
-          "金额 $25",
-          "零评论，竞品少",
-          "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -586,15 +778,15 @@
       "repo_info": {
         "full_name": "Bx1-dev/bounty-board",
         "stars": 1,
-        "forks": 7,
-        "open_issues": 60,
+        "forks": 9,
+        "open_issues": 67,
         "created_at": "2026-12-16T00:07:00Z",
-        "pushed_at": "2026-12-27T23:18:08Z",
+        "pushed_at": "2026-12-28T07:06:09Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 699,
+        "size_kb": 461,
         "license": "MIT",
-        "closed_bounties": 73,
+        "closed_bounties": 74,
         "merged_prs": 7,
         "human_merged_prs": 7,
         "external_merged_prs": 7,
@@ -620,7 +812,7 @@
           "金额 $25",
           "仅 2 条评论",
           "有 7 个真人合并PR",
-          "历史结清 73 笔赏金",
+          "历史结清 74 笔赏金",
           "0 天内有提交，项目活跃",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -691,16 +883,16 @@
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 549,
         "forks": 234,
-        "open_issues": 130,
+        "open_issues": 165,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-27T22:41:58Z",
+        "pushed_at": "2026-12-28T07:01:58Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 149695,
+        "size_kb": 150569,
         "license": "Apache-2.0",
         "closed_bounties": 380,
-        "merged_prs": 96,
-        "human_merged_prs": 96,
+        "merged_prs": 97,
+        "human_merged_prs": 94,
         "external_merged_prs": 0,
         "contributors": 87
       },
@@ -727,7 +919,7 @@
         "reasons": [
           "未标注金额",
           "仅 2 条评论",
-          "近期有 96 个真人合并PR，仓库真实运作",
+          "近期有 94 个真人合并PR，仓库真实运作",
           "历史结清 380 笔赏金",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -746,16 +938,16 @@
         "full_name": "Ikalus1988/MisakaNet",
         "stars": 549,
         "forks": 234,
-        "open_issues": 130,
+        "open_issues": 165,
         "created_at": "2026-04-29T15:16:22Z",
-        "pushed_at": "2026-12-27T22:41:58Z",
+        "pushed_at": "2026-12-28T07:01:58Z",
         "archived": false,
         "watchers": 26,
-        "size_kb": 149695,
+        "size_kb": 150569,
         "license": "Apache-2.0",
         "closed_bounties": 380,
-        "merged_prs": 96,
-        "human_merged_prs": 96,
+        "merged_prs": 97,
+        "human_merged_prs": 94,
         "external_merged_prs": 0,
         "contributors": 87
       },
@@ -782,7 +974,7 @@
         "reasons": [
           "未标注金额",
           "仅 2 条评论",
-          "近期有 96 个真人合并PR，仓库真实运作",
+          "近期有 94 个真人合并PR，仓库真实运作",
           "历史结清 380 笔赏金",
           "0 天内有提交，项目活跃",
           "需求描述详实",
@@ -950,15 +1142,15 @@
         "forks": 29,
         "open_issues": 17,
         "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-27T15:59:52Z",
+        "pushed_at": "2026-12-28T07:08:18Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 74442,
+        "size_kb": 80135,
         "license": "GPL-3.0",
         "closed_bounties": 0,
         "merged_prs": 96,
-        "human_merged_prs": 90,
-        "external_merged_prs": 3,
+        "human_merged_prs": 88,
+        "external_merged_prs": 2,
         "contributors": 17
       },
       "labels": [
@@ -979,7 +1171,7 @@
         "reasons": [
           "未标注金额",
           "仅 2 条评论",
-          "近期有 90 个真人合并PR，仓库真实运作",
+          "近期有 88 个真人合并PR，仓库真实运作",
           "0 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -1028,7 +1220,7 @@
           "金额 $400",
           "16 条评论，竞争激烈",
           "有 5 个真人合并PR",
-          "4 天内有提交，项目活跃",
+          "5 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -2534,7 +2726,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "18 天内有提交，项目活跃",
+          "19 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -2722,7 +2914,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "15 天内有提交，项目活跃",
+          "16 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2769,7 +2961,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "18 天内有提交，项目活跃",
+          "19 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2863,7 +3055,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 283 天无提交，项目停滞",
+          "已 284 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -3090,7 +3282,7 @@
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -3101,204 +3293,59 @@
   ],
   "signals": [
     {
-      "title": "Add an automated smoke test for the Firefox build",
-      "url": "https://github.com/nimbus-agent/nimbus-web-clipper/issues/200",
-      "repo": "nimbus-agent/nimbus-web-clipper",
+      "title": "Taida_Century_nRF52_minidev - pin mapping",
+      "url": "https://github.com/sandeepmistry/arduino-nRF5/issues/200",
+      "repo": "sandeepmistry/arduino-nRF5",
       "labels": [
-        "enhancement",
         "help wanted"
       ],
-      "comments": 0,
-      "body_excerpt": "The extension ships to Firefox, but every end-to-end spec drives Chromium (`playwright.config.ts`, `test/e2e/`). `docs/development.md` asks for \"Repeat in Firefox\" by hand. A Firefox-only break (the background script, the `browser` seam, page access) can reach users before anyone sees it.\n\n## What t"
+      "comments": 9,
+      "body_excerpt": "First up - the README reference no longer has a valid link. Im planning on hosting the schematics i was provided, so i can provide somewhere to point to if needed. For reference, it seems to also be called 'Gold Core' at this point in time on aliexpress.\n\nRegarding the variant.h pin mapping by @carl"
     },
     {
-      "title": "Rust, urgent: the last pages that don't look like in Swift",
-      "url": "https://github.com/TelegramMessenger/Loom/issues/4324",
-      "repo": "TelegramMessenger/Loom",
+      "title": "Increase the performance of parsing and evaluation speed",
+      "url": "https://github.com/haskell-nix/hnix/issues/200",
+      "repo": "haskell-nix/hnix",
       "labels": [
-        "help wanted",
-        "difficulty: hard",
-        "rust",
-        "urgent"
+        "help wanted"
       ],
-      "comments": 306,
-      "body_excerpt": "**Urgent, with bonus points.** These are the last pages that Rust doesn't draw exactly like Swift. When they are equal, the Mac app can switch to the Rust engine.\n\nOf the 1,390 pages in our comparison, 875 with visible drawing are already equal, and 312 never draw anything. **58 are open.** (Commit "
+      "comments": 35,
+      "body_excerpt": "Here's the bar:\r\n\r\n```\r\n[nix-shell:~/src/hnix]$ time nix-instantiate -I nix=$PWD/data/nix/corepkgs --eval --expr \"import $HOME/src/nix/nixpkgs {}\" > /dev/null\r\n\r\nreal\t0m0.089s\r\nuser\t0m0.077s\r\nsys\t0m0.010s\r\n\r\n[nix-shell:~/src/hnix]$ time ./dist/build/hnix/hnix -I nix=$PWD/data/nix/corepkgs --eval --e"
     },
     {
-      "title": "Run the Sutra container with a read-only root filesystem",
-      "url": "https://github.com/debrajrout/sutra/issues/200",
-      "repo": "debrajrout/sutra",
+      "title": "Publish on Debian/Ubuntu repositories",
+      "url": "https://github.com/editorconfig-checker/editorconfig-checker/issues/200",
+      "repo": "editorconfig-checker/editorconfig-checker",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 3,
+      "body_excerpt": "Hey! :wave:\r\n\r\nIt would be cool if `editorconfig-checker` would be published on other repositories than Arch, like Debian/Ubuntu repositories.\r\nPractically it would be cool that with my Ubuntu 22.04 LTS version, I will be able to do `sudo apt install editorconfig-checker` to install it easily.\r\n\r\nI "
+    },
+    {
+      "title": "GitLab CI yaml includes custom tags that cannot be resolved by from_yaml ",
+      "url": "https://github.com/JonathonReinhart/scuba/issues/200",
+      "repo": "JonathonReinhart/scuba",
       "labels": [
         "enhancement",
         "help wanted",
-        "good first issue",
-        "deployment",
-        "beginner"
-      ],
-      "comments": 0,
-      "body_excerpt": "The Helm chart already runs Sutra as a normal user with no extra Linux capabilities. Its root filesystem is still writable, though the server keeps its state in PostgreSQL and object storage. Making it read-only is a small extra protection, and some clusters require it before they accept a pod.\n\n###"
-    },
-    {
-      "title": "Add a robot challenge: slalom",
-      "url": "https://github.com/arbindpd96/arduino-robotics-simulator-lab/issues/7",
-      "repo": "arbindpd96/arduino-robotics-simulator-lab",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "Add a challenge where the robot drives around a row of boxes and reaches a green area.\n\n**Start here**\n- Add the area to `MAPS` in `lib/engine/parts/robot.js`. The area `maze` is a good example.\n- Add the goal, the rules and one answer to `lib/engine/learn/challenges.js`.\n\n**It is complete when**\n- "
-    },
-    {
-      "title": "Reduce precompile, load time, and TTFX for documented ParameterizedFunctions workflows",
-      "url": "https://github.com/SciML/ParameterizedFunctions.jl/issues/200",
-      "repo": "SciML/ParameterizedFunctions.jl",
-      "labels": [
-        "help wanted",
-        "performance"
-      ],
-      "comments": 1,
-      "body_excerpt": "> 🚧 **UNREVIEWED — awaiting review by @ChrisRackauckas.** Filed by an AI agent running as @ChrisRackauckas; Chris has not seen this.\n> Harness: Antigravity (Gemini Neon High) · Model: Gemini Neon (High)\n> Conversation: local session 83ed73a3-330f-48fa-a970-6a773d538ac3 (no session URL)\n\nOwner-direct"
-    },
-    {
-      "title": "TypeScript pack: ast-grep rules",
-      "url": "https://github.com/danpamine/plinth/issues/200",
-      "repo": "danpamine/plinth",
-      "labels": [
-        "help wanted",
-        "sdd: ready",
-        "size: m",
-        "type: task",
-        "priority: low",
-        "area: packs"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Goal\nAdd the TypeScript ast-grep rules that keep tests and the pipeline honest, each with rule tests. Rules about architecture or about a framework are not shipped.\n\n## Audience\nOpen to contributors. Comment on the issue to claim it.\n\n## Project rules\n- ER-002 English only: all repository content"
-    },
-    {
-      "title": "[Launch] Delete hooks and other layers the app no longer needs",
-      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/3885",
-      "repo": "TelegramMessenger/telegram-macos",
-      "labels": [
-        "help wanted",
-        "cross-platform",
-        "code-removal",
-        "launch"
-      ],
-      "comments": 728,
-      "body_excerpt": "**Goal:** less code between the app and its packages. The best request here deletes more than it adds, and the app does the same as before.\n\nMany `*Hooks` structs exist only because the Mac app target used to fill them in. Now `packages/AppWiring` does it once for the Mac, Linux and Windows, so a pa"
-    },
-    {
-      "title": "[Launch] Use the app on real Linux and Windows computers and fix what fails",
-      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/3884",
-      "repo": "TelegramMessenger/telegram-macos",
-      "labels": [
-        "help wanted",
-        "cross-platform",
-        "launch"
-      ],
-      "comments": 459,
-      "body_excerpt": "**Goal:** the app is used on real computers, not only on virtual machines without a screen. What is found is fixed.\n\nBuild it from today's `loom`, start it with `--sample`, and go through the list on your own computer. Each line needs a real keyboard, mouse, sound card or desktop:\n\n- [ ] Typing Chin"
-    },
-    {
-      "title": "[Launch] Open every page of the app and list what doesn't answer",
-      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/3883",
-      "repo": "TelegramMessenger/telegram-macos",
-      "labels": [
-        "help wanted",
-        "cross-platform",
-        "launch"
-      ],
-      "comments": 41,
-      "body_excerpt": "**Goal:** one command that opens every page of the Linux and Windows app with the sample account and lists what doesn't answer, so that nobody has to find the gaps by clicking.\n\n@Jevga22 opened 89 screens on Windows without a crash. But a page that opens can still be empty, because a function it cal"
-    },
-    {
-      "title": "[Launch] What a person can't do yet in the Linux and Windows app",
-      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/3882",
-      "repo": "TelegramMessenger/telegram-macos",
-      "labels": [
-        "help wanted",
-        "cross-platform",
-        "launch"
-      ],
-      "comments": 1483,
-      "body_excerpt": "The app builds and runs on Linux, and since today also on Windows ([report by @Jevga22](https://github.com/TelegramMessenger/telegram-macos/issues/3285#issuecomment-8066974181)). This is the list of what a person still can't do in it. It is kept up to date; when something here works, it is ticked.\n\n"
-    },
-    {
-      "title": "Normalize.entriesToJObj reads caller-owned collections twice and has no documented mutation contract",
-      "url": "https://github.com/com-vitthalmirji/toon4s/issues/200",
-      "repo": "com-vitthalmirji/toon4s",
-      "labels": [
-        "help wanted",
-        "priority: low",
-        "tech-debt",
-        "api-contract"
+        "gitlab-ci"
       ],
       "comments": 2,
-      "body_excerpt": "### Gap\n\n`Toon.encode(value: Any, ...)` accepts arbitrary caller-owned objects, including `scala.collection.mutable` collections and `java.util` collections, and `Normalize` / `JavaNormalize` walk them directly with no copy. That is fine and normal for a serialization library; copying a large map de"
+      "body_excerpt": "GitLab has added a custom yaml tag: [!reference](https://docs.gitlab.com/ee/ci/yaml/yaml_optimization.html#reference-tags). This tag copies content from another path within the yaml document. The example use cases are to reuse script blocks in other CI jobs. Implementation in ruby is here: [lib/gitl"
     },
     {
-      "title": "Expose archive, contact and locale app-state actions through AppStateSync/Client",
-      "url": "https://github.com/aiowapy/aiowapy/issues/200",
-      "repo": "aiowapy/aiowapy",
+      "title": "CON-7: Discover connectors, checkers and channels through entry points",
+      "url": "https://github.com/HelloTrillion/trillion/issues/200",
+      "repo": "HelloTrillion/trillion",
       "labels": [
         "enhancement",
         "help wanted",
-        "needs design",
-        "area: client",
-        "area: protocol"
-      ],
-      "comments": 1,
-      "body_excerpt": "`src/aiowapy/protocol/appstate.py` already defines `archive_action()`, `unarchive_chats_action()`, `contact_action()` and `locale_action()` (and `parse_action_value()` knows their fields), but `AppStateSync`/`Client` only expose mute, pin, mark-read and push-name writes.\n\n**Scope**\n- confirm the cor"
-    },
-    {
-      "title": "Build formal plugin SDK and entry-point extension framework",
-      "url": "https://github.com/kaushikharsh99/PruneQuest/issues/200",
-      "repo": "kaushikharsh99/PruneQuest",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "area:backend"
+        "area:connectors",
+        "P0"
       ],
       "comments": 0,
-      "body_excerpt": "### Problem / Current Gap\n\nCurrent registries only support in-process Python registration. External researchers and teams cannot ship standalone pip-installable model adapters, importance scorers, pruning methods, recovery trainers, or exporters discovered automatically by CLI and Studio.\n\n### Propo"
-    },
-    {
-      "title": "WC306: the same new function in two new files",
-      "url": "https://github.com/NAMAN-VERMA-02/wirecheck/issues/200",
-      "repo": "NAMAN-VERMA-02/wirecheck",
-      "labels": [
-        "help wanted",
-        "wocs",
-        "level 2"
-      ],
-      "comments": 0,
-      "body_excerpt": "An agent writes `slug()` in `app/a.py` and an identical one in `app/b.py`, in one change. wirecheck is silent. When one of the two existed before, it is reported.\n\n**What to do**\n- `_existing_callables` in `src/wirecheck/checks/wiring.py` leaves out everything new. Compare the new functions with eac"
-    },
-    {
-      "title": "Game engine mode console target: more handhelds",
-      "url": "https://github.com/PhilipJohnBasile/orvlet/issues/200",
-      "repo": "PhilipJohnBasile/orvlet",
-      "labels": [
-        "help wanted",
-        "ledger",
-        "size: L",
-        "area: Orvlet differentiators"
-      ],
-      "comments": 0,
-      "body_excerpt": "**Area:** Orvlet differentiators  \n**Status:** Partly built  \n**Size:** L  \n\nSome of this is already built. What is left is whatever it takes to meet every point under \"Done when\".\n\n### Done when\n\nNeo Geo Pocket and Color (ngpc toolchain, Mednafen), WonderSwan Color and SwanCrystal (Wonderful), Wata"
-    },
-    {
-      "title": "Juego nuevo: Salto de papel (plataformas)",
-      "url": "https://github.com/Bitcoindefi/stellar-game-hub/issues/20",
-      "repo": "Bitcoindefi/stellar-game-hub",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "> Plan completo para **una sola cuenta**, de punta a punta con Claude Code y el modelo Fable. Índice y reglas para trabajar en paralelo: #4.\n\n\n## Qué queremos lograr\n\nPlataformas 2D de precisión en un mundo de papel recortado. El personaje se pliega en tres formas: hoja (planea), bolita (rueda) y av"
+      "body_excerpt": "pyproject.toml declares trillion.connectors, trillion.checkers and trillion.channels with no entries, and only trillion.tools is discovered. Connectors (src/trillion/connectors/), watchers (src/trillion/attention/) and channels (src/trillion/channels/manager.py) are wired by hand. Give each a small "
     },
     {
       "title": "[Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and too late at 96 and 192 kHz",
@@ -3313,41 +3360,165 @@
       "body_excerpt": "### What happened?\n\nFor very short or very high sounds, the Gate's threshold depends on the sample rate. A single-sample click opens it 4 to 5 dB below the threshold at 44.1 and 48 kHz, but needs to be 2 to 8 dB above it at 96 and 192 kHz. At 44.1 kHz a steady 8 kHz tone also opens it 4 dB too early"
     },
     {
-      "title": "Ten people outside the project finish something with Ponko",
-      "url": "https://github.com/ponkoengine/ponko/issues/1218",
-      "repo": "ponkoengine/ponko",
+      "title": "Chinese formatting crash on dedicated servers",
+      "url": "https://github.com/joshiejack/Harvest-Festival/issues/200",
+      "repo": "joshiejack/Harvest-Festival",
       "labels": [
+        "to investigate",
+        "help wanted"
+      ],
+      "comments": 9,
+      "body_excerpt": "when talking to blacksmith game crashed,version:Harvest-Festival-1.10.2-0.6.0-219,follow the log:\r\nTranslatableComponent{key='disconnect.genericReason', args=[Internal Exception: java.io.IOException: Error while read(...): Connection reset by peer], siblings=[], style=Style{hasParent=false, color=nu"
+    },
+    {
+      "title": "Windows - RAM SEARCH:  The ability to edit an address value.",
+      "url": "https://github.com/TASEmulators/desmume/issues/200",
+      "repo": "TASEmulators/desmume",
+      "labels": [
+        "enhancement",
         "help wanted",
-        "priority: P1",
-        "area: examples",
-        "size: L"
+        "winport"
+      ],
+      "comments": 2,
+      "body_excerpt": "The ram search (and ram watch too) would be complete if it has a poke feature by double clicking an address value in the ram search results to make a change to it on the fly. \r\n\r\nA feature like this would be useful when searching the games ASM or static addresses and would speed things up wile hacki"
+    },
+    {
+      "title": "Apply Solution Upgrade",
+      "url": "https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200",
+      "repo": "WaelHamze/dyn365-ce-vsts-tasks",
+      "labels": [
+        "help wanted"
       ],
       "comments": 1,
-      "body_excerpt": "Needs people. No game by anyone outside the project is known yet. Until strangers use it, every priority here is a guess, and 1.0 asks for games by other people (#480).\n\n## Done when\n- [ ] Ten people outside the project finish something: a tutorial game, a jam game, a small port. Each is written dow"
+      "body_excerpt": "Hi,\r\n\r\nI was wondering if somebody could help. We are using these Power Devops tools. When we apply solution upgrade it is not deleting old web resources which are not part of our new version of solution.\r\n\r\n\r\n![Capture-CICD](https://user-images.githubusercontent.com/66673559/89392120-03634d00-d701-"
     },
     {
-      "title": "Make emergency facility cache resilient to malformed stored values",
-      "url": "https://github.com/samyak1hub/UrbanTwinAI/issues/200",
-      "repo": "samyak1hub/UrbanTwinAI",
+      "title": "PHP postfix templates blank in settings",
+      "url": "https://github.com/xylo/intellij-postfix-templates/issues/200",
+      "repo": "xylo/intellij-postfix-templates",
       "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
+        "help wanted"
       ],
-      "comments": 0,
-      "body_excerpt": "## Context\nEmergencyIntelligence.tsx cachedFacilities reads JSON as a typed object without checking shape; a stored JSON null/array/string or invalid records can lead to incorrect cache behavior.\n\n## Proposed work and acceptance criteria\nValidate cache envelope and timestamp and discard invalid entr"
+      "comments": 2,
+      "body_excerpt": "![image](https://user-images.githubusercontent.com/2361308/123330232-5855bf00-d570-11eb-804b-6ddb43aad962.png)\r\n\r\nI have tried to reinstall the plugin.\r\n\r\nAlso tried to remove `/Users/{me}/Library/Application Support/JetBrains/Toolbox/apps/PhpStorm/ch-0/211.7142.44/PhpStorm.app.plugins/intellij-post"
     },
     {
-      "title": "Docs: describe the response panel while sending and after a failed send",
-      "url": "https://github.com/kunalgoesbyken/gostman/issues/200",
-      "repo": "kunalgoesbyken/gostman",
+      "title": "Add type information",
+      "url": "https://github.com/aesara-devs/aesara/issues/200",
+      "repo": "aesara-devs/aesara",
       "labels": [
         "documentation",
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 2,
+      "body_excerpt": "This project would probably be a lot easier to understand and navigate with type annotations."
+    },
+    {
+      "title": "[Console] refresh based on changes",
+      "url": "https://github.com/drogue-iot/drogue-cloud/issues/200",
+      "repo": "drogue-iot/drogue-cloud",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "component/console"
+      ],
+      "comments": 2,
+      "body_excerpt": "Currently in the console we refresh after executing a change. e.g. in the device registry, we remove/add/update a device, and then refresh.\r\n\r\nHowever, sometimes (like deletions) this takes a bit longer so one needs to manually refresh. Which also isn't always obvious how to achieve that.\r\n\r\nIt woul"
+    },
+    {
+      "title": "Insulin Resistance",
+      "url": "https://github.com/dwyl/health/issues/200",
+      "repo": "dwyl/health",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "priority-1",
+        "chore",
+        "T1h",
+        "research"
+      ],
+      "comments": 2,
+      "body_excerpt": "https://m.youtube.com/watch?v=NyFSkGMWP5Q\n\nWe need to focus on this. 🎯 "
+    },
+    {
+      "title": "Collect possible \"places\" where a loading indicator might be useful",
+      "url": "https://github.com/locator-kn/web/issues/200",
+      "repo": "locator-kn/web",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "uiux",
+        "discuss"
+      ],
+      "comments": 1,
+      "body_excerpt": "- Open dev tools and use network-throttling (eg. 3G or less)\n\nplease extend the following list:\n- [ ] welcome.latestLocations\n- [ ] insertTrip.locations\n- [ ] search.searchResults\n- [ ] locationDetail.content\n"
+    },
+    {
+      "title": "Add a CSS preprocessor to the build tooling",
+      "url": "https://github.com/jaegertracing/jaeger-ui/issues/200",
+      "repo": "jaegertracing/jaeger-ui",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 1,
+      "body_excerpt": "A preprocessor would reduce duplicate styles by allowing code reuse, mixins, etc.\r\n\r\n[PostCSS](http://postcss.org/) is a primary candidate.\r\n\r\n[This selection of plugins](https://jf.io/2015/10/26/a-selection-of-postcss-plugins#plugin-selection) is a good starting point, but it may need to be refresh"
+    },
+    {
+      "title": "Publish to Arch User Repository (AUR)",
+      "url": "https://github.com/Riff-Developers/riff/issues/200",
+      "repo": "Riff-Developers/riff",
+      "labels": [
         "help wanted",
         "good first issue"
       ],
-      "comments": 1,
-      "body_excerpt": "When a request fails, the response panel offers buttons: **Try again**, **Send again without certificate checks**, **Open Settings**, **Use a local relay**, **Trust this folder**. While a request is running it shows a timer and a **Cancel** button. None of this is in `docs/requests-and-responses.md`"
+      "comments": 6,
+      "body_excerpt": "### Problem\nThe current version of Riff on the Arch User Repository (AUR) is outdated and unmaintained. This has caused us to receive multiple bug reports from Arch users using outdated versions of Riff. \n\n### Goal\nTo address this we want a way to automatically push updates to the AUR when a new bui"
+    },
+    {
+      "title": "Actualizar - Pasos del tutorial Learn Angular",
+      "url": "https://github.com/angular-hispano/angular-docs-es/issues/200",
+      "repo": "angular-hispano/angular-docs-es",
+      "labels": [
+        "help wanted",
+        "docs-translation"
+      ],
+      "comments": 0,
+      "body_excerpt": "El original cambió después de traducirse. Solo hay que aplicar el delta al español, no retraducir.\n\nCómo hacerlo: [actualizar una traducción](https://github.com/angular-hispano/angular-docs-es/blob/main/CONTRIBUTING.md#actualizar). El número entre paréntesis son las líneas de prosa que cambiaron.\n\n#"
+    },
+    {
+      "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
+      "url": "https://github.com/Philip44-0/mcrs/issues/200",
+      "repo": "Philip44-0/mcrs",
+      "labels": [
+        "help wanted",
+        "feature",
+        "module"
+      ],
+      "comments": 0,
+      "body_excerpt": "Store the signed receipts in a log that cannot be changed and export it in the format the tax audit expects. Include the quarterly backup reminder.\n\nPart of the milestone *M11 - Fiscal Support*. Background and the full list: [docs/fiscal-requirements.md](https://github.com/Philip44-0/mcrs/blob/main/"
+    },
+    {
+      "title": "Document approach to form submit buttons",
+      "url": "https://github.com/springernature/frontend-playbook/issues/200",
+      "repo": "springernature/frontend-playbook",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "There was recently a discussion on Slack wrt whether to use `<input type=\"submit\">` or `<button>` for form submit buttons. It was agreed in the end that we should use `<button>`.\r\n\r\nSee #frontend 26th Sept 1:54PM: https://springernature.slack.com/archives/C0GDUEGMS/p1506430489000133\r\n\r\nSomeone needs"
+    },
+    {
+      "title": "Upgrade knex to version 0.21.8",
+      "url": "https://github.com/splashinn/nog/issues/200",
+      "repo": "splashinn/nog",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "Libraries.io has found that there is a newer version of knex that this project depends on.\n\nMore info: https://libraries.io/npm/knex/0.21.8"
     },
     {
       "title": "Show 999,500 stars as \"1m\", not \"1000k\"",

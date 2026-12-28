@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-28T00:13:53+00:00
-- 扫描耗时：66.6 秒
-- GitHub 赏金候选：**21** 条
+- 生成时间：2026-12-28T07:20:14+00:00
+- 扫描耗时：65.0 秒
+- GitHub 赏金候选：**25** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -11,113 +11,113 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [[BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 1. [[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$2666
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $2666；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 2. [[BOUNTY $500] bad-antics/lateralus-lang#3058 — [bounty] aoc-2024-all-25](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$500
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $500；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $500；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 2. [[BOUNTY $400] bad-antics/lateralus-lang#3060 — [bounty] package-registry-mvp](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 3. [[BOUNTY $400] bad-antics/lateralus-lang#3060 — [bounty] package-registry-mvp](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$400
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $400；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $400；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 3. [[BOUNTY $300] bad-antics/lateralus-lang#3063 — [bounty] lsp-hover-signatures](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 4. [[BOUNTY $300] bad-antics/lateralus-lang#3063 — [bounty] lsp-hover-signatures](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$300
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $300；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $300；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 4. [[BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$250
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 5. [[BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 5. [[BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$250
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 6. [[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 6. [[BOUNTY $250] laymanzzh/bounty-scout#1 — Bounty Scout 简报 2026-12-27](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$250
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 7. [[BOUNTY $200] bad-antics/lateralus-lang#3065 — [bounty] playground-gallery](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 7. [[BOUNTY $250] laymanzzh/bounty-scout#2 — Bounty Scout 简报 2026-12-27](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$250
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 8. [[BOUNTY $250] bad-antics/lateralus-lang#3050 — [bounty] benchmark-ingest](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$250
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $250；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 9. [[BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：70.8/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$200
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $200；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $200；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 8. [[BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 10. [[BOUNTY $200] bad-antics/lateralus-lang#3065 — [bounty] playground-gallery](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：70.8/100 ｜ 仓库：`Bx1-dev/bounty-board`
+- **金额**：$200
+- **结算通道**：`unknown` — 通道未知，需人工确认
+- **大陆可收款**：❓ 需确认
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $200；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+
+### 11. [[BOUNTY $150] bad-antics/lateralus-lang#3051 — [bounty] rosetta-20](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：68.1/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$150
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $150；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $150；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
-### 9. [[BOUNTY $25] bad-antics/lateralus-lang#3169 — [bounty] leibniz-pi](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 10. [[BOUNTY $25] bad-antics/lateralus-lang#3125 — [bounty] Python port — sprinkler coverage along a garden bed](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 12. [[BOUNTY $25] bad-antics/lateralus-lang#3220 — [bounty] wheel-primes: Python-to-Lateralus port](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
 - **金额**：$25
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 11. [[BOUNTY $25] bad-antics/lateralus-lang#3077 — [bounty] dict_encoding tutorial: why a fifth warehouse bin changes index width](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 12. [[BOUNTY $25] bad-antics/lateralus-lang#3037 — [bounty] Python port — raster coastline length by terrain class](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 73 笔 ｜ 提交于 2026-12-27T23:18:08Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 73 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★1 ｜ 历史结清赏金 74 笔 ｜ 提交于 2026-12-28T07:06:09Z
+- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 74 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -263,30 +263,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Add an automated smoke test for the Firefox build — `nimbus-agent/nimbus-web-clipper` (0 评论)
-  - https://github.com/nimbus-agent/nimbus-web-clipper/issues/200
-- Rust, urgent: the last pages that don't look like in Swift — `TelegramMessenger/Loom` (306 评论)
-  - https://github.com/TelegramMessenger/Loom/issues/4324
-- Run the Sutra container with a read-only root filesystem — `debrajrout/sutra` (0 评论)
-  - https://github.com/debrajrout/sutra/issues/200
-- Add a robot challenge: slalom — `arbindpd96/arduino-robotics-simulator-lab` (0 评论)
-  - https://github.com/arbindpd96/arduino-robotics-simulator-lab/issues/7
-- Reduce precompile, load time, and TTFX for documented ParameterizedFunctions wor — `SciML/ParameterizedFunctions.jl` (1 评论)
-  - https://github.com/SciML/ParameterizedFunctions.jl/issues/200
-- TypeScript pack: ast-grep rules — `danpamine/plinth` (0 评论)
-  - https://github.com/danpamine/plinth/issues/200
-- [Launch] Delete hooks and other layers the app no longer needs — `TelegramMessenger/telegram-macos` (728 评论)
-  - https://github.com/TelegramMessenger/telegram-macos/issues/3885
-- [Launch] Use the app on real Linux and Windows computers and fix what fails — `TelegramMessenger/telegram-macos` (459 评论)
-  - https://github.com/TelegramMessenger/telegram-macos/issues/3884
-- [Launch] Open every page of the app and list what doesn't answer — `TelegramMessenger/telegram-macos` (41 评论)
-  - https://github.com/TelegramMessenger/telegram-macos/issues/3883
-- [Launch] What a person can't do yet in the Linux and Windows app — `TelegramMessenger/telegram-macos` (1483 评论)
-  - https://github.com/TelegramMessenger/telegram-macos/issues/3882
-- Normalize.entriesToJObj reads caller-owned collections twice and has no document — `com-vitthalmirji/toon4s` (2 评论)
-  - https://github.com/com-vitthalmirji/toon4s/issues/200
-- Expose archive, contact and locale app-state actions through AppStateSync/Client — `aiowapy/aiowapy` (1 评论)
-  - https://github.com/aiowapy/aiowapy/issues/200
+- Taida_Century_nRF52_minidev - pin mapping — `sandeepmistry/arduino-nRF5` (9 评论)
+  - https://github.com/sandeepmistry/arduino-nRF5/issues/200
+- Increase the performance of parsing and evaluation speed — `haskell-nix/hnix` (35 评论)
+  - https://github.com/haskell-nix/hnix/issues/200
+- Publish on Debian/Ubuntu repositories — `editorconfig-checker/editorconfig-checker` (3 评论)
+  - https://github.com/editorconfig-checker/editorconfig-checker/issues/200
+- GitLab CI yaml includes custom tags that cannot be resolved by from_yaml  — `JonathonReinhart/scuba` (2 评论)
+  - https://github.com/JonathonReinhart/scuba/issues/200
+- CON-7: Discover connectors, checkers and channels through entry points — `HelloTrillion/trillion` (0 评论)
+  - https://github.com/HelloTrillion/trillion/issues/200
+- [Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and to — `rawdawg-audio/rawDAWg` (0 评论)
+  - https://github.com/rawdawg-audio/rawDAWg/issues/200
+- Chinese formatting crash on dedicated servers — `joshiejack/Harvest-Festival` (9 评论)
+  - https://github.com/joshiejack/Harvest-Festival/issues/200
+- Windows - RAM SEARCH:  The ability to edit an address value. — `TASEmulators/desmume` (2 评论)
+  - https://github.com/TASEmulators/desmume/issues/200
+- Apply Solution Upgrade — `WaelHamze/dyn365-ce-vsts-tasks` (1 评论)
+  - https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200
+- PHP postfix templates blank in settings — `xylo/intellij-postfix-templates` (2 评论)
+  - https://github.com/xylo/intellij-postfix-templates/issues/200
+- Add type information — `aesara-devs/aesara` (2 评论)
+  - https://github.com/aesara-devs/aesara/issues/200
+- [Console] refresh based on changes — `drogue-iot/drogue-cloud` (2 评论)
+  - https://github.com/drogue-iot/drogue-cloud/issues/200
 
 ---
 
