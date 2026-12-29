@@ -1,8 +1,8 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-28T18:55:03+00:00
-- 扫描耗时：66.0 秒
-- GitHub 赏金候选：**31** 条
+- 生成时间：2026-12-29T02:55:11+00:00
+- 扫描耗时：74.9 秒
+- GitHub 赏金候选：**7** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
 - 需求信号：**30** 条
@@ -11,70 +11,7 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [[BOUNTY $2665.98] itzebe/blackheart-toolkit#16 — [bounty-watch] policy-blocked](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$2666
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $2666；零评论，竞品少；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 2. [[BOUNTY $300] bad-antics/lateralus-lang#3280 — [bounty] lsp-hover-signatures](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：73.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$300
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $300；零评论，竞品少；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 3. [[BOUNTY $200] NoFxAiOS/nofx#1831 — [BOUNTY提案]PR标题指南简体中文版($50)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：70.8/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$200
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $200；零评论，竞品少；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 4. [[BOUNTY $250] bad-antics/lateralus-lang#3288 — [bounty] benchmark-ingest](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：69.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$250
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $250；仅 2 条评论；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 5. [[BOUNTY $250] bad-antics/lateralus-lang#3242 — [bounty] benchmark-ingest](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：69.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$250
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $250；仅 2 条评论；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 6. [[BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#6 — [$50 bounty] Kamra + Tongxin: extend a guest card for a stay](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：65.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$100
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $100；零评论，竞品少；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 7. [[BOUNTY $100] yuzzihe/tongxin-hotel-lock-integration#7 — [$80 bounty] Kamra + Tongxin: checkout and card return integration](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：61.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$100
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $100；仅 2 条评论；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 8. [[BOUNTY] Suggestion #1383](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 1. [[BOUNTY] Suggestion #1383](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：59.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
@@ -82,41 +19,57 @@
 - 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-26T07:38:04Z
 - 判断依据：未标注金额；仅 2 条评论；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
-### 9. [[BOUNTY $25] bad-antics/lateralus-lang#3293 — [bounty] Python port — shelf life and stock rotation under daily demand](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
+- **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
+- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
+- **大陆可收款**：✅ 是
+- 仓库信号：★973 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
+- 判断依据：未标注金额；零评论，竞品少；9 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+
+### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；16 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 4. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 1 条评论；近期有 55 个真人合并PR，仓库真实运作；16 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 5. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`devpool-directory/devpool-directory`
+- **金额**：$400
+- **结算通道**：`ubq_crypto` — Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险
+- **大陆可收款**：⛔ 否
+- 仓库信号：★20 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-12T13:39:08Z
+- 判断依据：金额 $400；仅 2 条评论；近期有 55 个真人合并PR，仓库真实运作；16 天内有提交，项目活跃；需求描述过于单薄；⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）；🤖 需求体量小，可能适合自动化
+
+### 6. [【Feature】建立一个能够兼容交大所有院系通知公告网页的消息接受框架](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：48.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★179 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-29T02:35:32Z
+- 判断依据：未标注金额；仅 2 条评论；近期有 91 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
-### 10. [[BOUNTY $25] bad-antics/lateralus-lang#3283 — [bounty] stdlib.influx_line tutorial — typed fields and exact escaping](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 7. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
+- **可信度评分**：46.0/100 ｜ 仓库：`ubiquity-os-storage/arbitrage-bot`
+- **金额**：$400
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 11. [[BOUNTY $25] bad-antics/lateralus-lang#3270 — [bounty] automorphic: Python-to-Lateralus port](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
-
-### 12. [[BOUNTY $25] bad-antics/lateralus-lang#3268 — [bounty] Python port — detecting silent intervals in PCM audio](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：58.0/100 ｜ 仓库：`Bx1-dev/bounty-board`
-- **金额**：$25
-- **结算通道**：`unknown` — 通道未知，需人工确认
-- **大陆可收款**：❓ 需确认
-- 仓库信号：★1 ｜ 历史结清赏金 75 笔 ｜ 提交于 2026-12-28T18:33:31Z
-- 判断依据：金额 $25；零评论，竞品少；有 7 个真人合并PR；历史结清 75 笔赏金；0 天内有提交，项目活跃；🤖 需求体量小，可能适合自动化
+- 仓库信号：★0 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-23T02:30:38Z
+- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；6 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -266,8 +219,6 @@
   - https://github.com/tulia-lang/Tulia/issues/200
 - Design interval merging for local schedules — `sazid63/ViLok` (0 评论)
   - https://github.com/sazid63/ViLok/issues/200
-- Test with a screen reader — `Wacns-Projects/omnigraft` (1 评论)
-  - https://github.com/Wacns-Projects/omnigraft/issues/200
 - Rust, urgent: 445 pages on Linux and Windows don't look like in Swift yet — `TelegramMessenger/Loom` (36 评论)
   - https://github.com/TelegramMessenger/Loom/issues/5437
 - [Feature Request] OPML import in a specific folder — `a-chacon/chaski-app` (1 评论)
@@ -282,10 +233,12 @@
   - https://github.com/Aaqibhafeezkhan/NoCodeComments/issues/200
 - Add an automated smoke test for the Firefox build — `nimbus-agent/nimbus-web-clipper` (0 评论)
   - https://github.com/nimbus-agent/nimbus-web-clipper/issues/200
-- Rust, urgent: the last pages that don't look like in Swift — `TelegramMessenger/Loom` (388 评论)
+- Rust, urgent: the last pages that don't look like in Swift — `TelegramMessenger/Loom` (400 评论)
   - https://github.com/TelegramMessenger/Loom/issues/4324
-- Rust, urgent: the 2D physics, particle, tile map and animation parts that are sl — `TelegramMessenger/Loom` (111 评论)
+- Rust, urgent: the 2D physics, particle, tile map and animation parts that are sl — `TelegramMessenger/Loom` (129 评论)
   - https://github.com/TelegramMessenger/Loom/issues/4313
+- Run the Sutra container with a read-only root filesystem — `debrajrout/sutra` (0 评论)
+  - https://github.com/debrajrout/sutra/issues/200
 
 ---
 
