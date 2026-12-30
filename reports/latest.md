@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-30T01:32:42+00:00
-- 扫描耗时：66.6 秒
+- 生成时间：2026-12-30T11:46:37+00:00
+- 扫描耗时：74.6 秒
 - GitHub 赏金候选：**7** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -11,21 +11,21 @@
 
 ## 一、高价值赏金候选（按可信度×可行性排序）
 
-### 1. [[BOUNTY] Suggestion #1383](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
-
-- **可信度评分**：59.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
-- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
-- **大陆可收款**：✅ 是
-- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-26T07:38:04Z
-- 判断依据：未标注金额；仅 2 条评论；近期有 25 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；3 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
-
-### 2. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+### 1. [HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★975 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
 - 判断依据：未标注金额；零评论，竞品少；10 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+
+### 2. [[BOUNTY] Suggestion #1383](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
+
+- **可信度评分**：49.0/100 ｜ 仓库：`SPLURT-Station/S.P.L.U.R.T-tg`
+- **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
+- **大陆可收款**：✅ 是
+- 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-30T07:16:00Z
+- 判断依据：未标注金额；4 条评论，竞争中等；近期有 27 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；0 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
@@ -59,7 +59,7 @@
 - **可信度评分**：48.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★180 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-29T16:23:04Z
+- 仓库信号：★180 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-30T04:04:36Z
 - 判断依据：未标注金额；仅 2 条评论；近期有 94 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 7. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
@@ -69,7 +69,7 @@
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
 - 仓库信号：★0 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-23T02:30:38Z
-- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；6 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；7 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -215,30 +215,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Explain this three.js message: PointerLockControls that cannot lock — `laaielichter/Threesmith` (0 评论)
-  - https://github.com/laaielichter/Threesmith/issues/200
+- test(ai): add Pydantic validation unit tests for HealthResponse and ComponentSta — `TheVicky1/Safai_OS` (1 评论)
+  - https://github.com/TheVicky1/Safai_OS/issues/200
+- Keep the project name and version in one place, and remove dead links from email — `sharjeelfaiq/express-mongodb-starter` (1 评论)
+  - https://github.com/sharjeelfaiq/express-mongodb-starter/issues/200
+- Sheets: Preserve currency, accounting, and date formats when stepping decimal pl — `sahil0x01/prefill` (0 评论)
+  - https://github.com/sahil0x01/prefill/issues/200
 - C5, C6: more than one packet per connection event — `simantic-dev/esp-open-radio` (0 评论)
   - https://github.com/simantic-dev/esp-open-radio/issues/200
-- [Launch] What a person can't do yet in the Linux and Windows app, part 2 — `TelegramMessenger/telegram-macos` (104 评论)
+- [Launch] What a person can't do yet in the Linux and Windows app, part 2 — `TelegramMessenger/telegram-macos` (279 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/8270
 - Overhead festoons and cables: stray cable end in Steentilstraat and wires crossi — `Luuk-Ros/grunn-op-scheuvels` (0 评论)
   - https://github.com/Luuk-Ros/grunn-op-scheuvels/issues/55
 - A picture in Markdown that carries data away — `laaielichter/AgathOS` (0 评论)
   - https://github.com/laaielichter/AgathOS/issues/200
-- No Swift in Loom: the tests of the engine, scenes, games and sound move to Rust — `TelegramMessenger/Loom` (311 评论)
+- No Swift in Loom: the tests of the engine, scenes, games and sound move to Rust — `TelegramMessenger/Loom` (327 评论)
   - https://github.com/TelegramMessenger/Loom/issues/6690
 - Hear "remember that …" in Portuguese — `laaielichter/Stashpad` (0 评论)
   - https://github.com/laaielichter/Stashpad/issues/200
 - Show the "Something went wrong" message when a file never arrives on a weak conn — `sattiku/haqdaar` (0 评论)
   - https://github.com/sattiku/haqdaar/issues/200
-- Priority: no Swift in Loom, down to 0 lines — `TelegramMessenger/Loom` (38 评论)
+- Priority: delete the Swift of the engine in large pieces, down to 0 lines — `TelegramMessenger/Loom` (300 评论)
   - https://github.com/TelegramMessenger/Loom/issues/6232
 - Upkeep of build and tests — `tulia-lang/Tulia` (0 评论)
   - https://github.com/tulia-lang/Tulia/issues/200
-- Rust, urgent: 445 pages on Linux and Windows don't look like in Swift yet — `TelegramMessenger/Loom` (36 评论)
-  - https://github.com/TelegramMessenger/Loom/issues/5437
-- [Feature Request] OPML import in a specific folder — `a-chacon/chaski-app` (1 评论)
-  - https://github.com/a-chacon/chaski-app/issues/200
 
 ---
 

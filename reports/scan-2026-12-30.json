@@ -1,55 +1,7 @@
 {
-  "generated_at": "2026-12-30T01:32:42+00:00",
-  "duration_sec": 66.6,
+  "generated_at": "2026-12-30T11:46:37+00:00",
+  "duration_sec": 74.6,
   "bounties": [
-    {
-      "number": "1492",
-      "title": "[BOUNTY] Suggestion #1383",
-      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
-      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
-      "repo_info": {
-        "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
-        "stars": 65,
-        "forks": 424,
-        "open_issues": 142,
-        "created_at": "2024-06-03T00:09:18Z",
-        "pushed_at": "2026-12-26T07:38:04Z",
-        "archived": false,
-        "watchers": 4,
-        "size_kb": 3736728,
-        "license": "AGPL-3.0",
-        "closed_bounties": 46,
-        "merged_prs": 25,
-        "human_merged_prs": 25,
-        "external_merged_prs": 25,
-        "contributors": 100
-      },
-      "labels": [
-        "bounty"
-      ],
-      "created_at": "2026-12-28T11:50:01Z",
-      "updated_at": "2026-12-28T14:29:23Z",
-      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nDoing a second pass on alt job titles would be *neat*... some, like \"Blacksmith\" for the Assistant, are literally doubles of titles other jobs hold, while others, such as 'Rental Mommy' for the Psychologist, make it pretty much impossible to even guess at the job the person holds without pulling up the manifest. Alternatively, including the original job title next to the custom one.\n\n**Reason:**\n[BOUNTY] Cleanup of dupes / inappropriate job titles (i.e., blacksmith for assistant, and *completely* irrelevant titles for actual jobs) ",
-      "analysis": {
-        "score": 59.0,
-        "amount": null,
-        "rail": "paypal",
-        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
-        "cn_payout_possible": true,
-        "auto_fit": "待判",
-        "time_budget_min": null,
-        "reasons": [
-          "未标注金额",
-          "仅 2 条评论",
-          "近期有 25 个真人合并PR，仓库真实运作",
-          "历史结清 46 笔赏金",
-          "3 天内有提交，项目活跃",
-          "需求描述详实",
-          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
-          "⏱ 无工时标注，需人工判断是否可自动化"
-        ]
-      }
-    },
     {
       "number": "39",
       "title": "HER Hack-Astron #9 | Spark × SkillHub Hardware Challenge｜硬件实战挑战赛",
@@ -59,7 +11,7 @@
         "full_name": "XHToken/Spark-X2.6",
         "stars": 975,
         "forks": 139,
-        "open_issues": 33,
+        "open_issues": 34,
         "created_at": "2026-08-24T06:36:40Z",
         "pushed_at": "2026-12-19T14:53:19Z",
         "archived": false,
@@ -101,6 +53,54 @@
           "10 天内有提交，项目活跃",
           "需求描述详实",
           "属低门槛友好型任务",
+          "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
+          "⏱ 无工时标注，需人工判断是否可自动化"
+        ]
+      }
+    },
+    {
+      "number": "1492",
+      "title": "[BOUNTY] Suggestion #1383",
+      "url": "https://github.com/Priivacy-ai/agent-log-analyzer/issues/27",
+      "repo": "SPLURT-Station/S.P.L.U.R.T-tg",
+      "repo_info": {
+        "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
+        "stars": 65,
+        "forks": 424,
+        "open_issues": 139,
+        "created_at": "2024-06-03T00:09:18Z",
+        "pushed_at": "2026-12-30T07:16:00Z",
+        "archived": false,
+        "watchers": 4,
+        "size_kb": 3738496,
+        "license": "AGPL-3.0",
+        "closed_bounties": 46,
+        "merged_prs": 27,
+        "human_merged_prs": 27,
+        "external_merged_prs": 27,
+        "contributors": 100
+      },
+      "labels": [
+        "bounty"
+      ],
+      "created_at": "2026-12-28T11:50:01Z",
+      "updated_at": "2026-12-30T02:31:21Z",
+      "body_excerpt": "### About the Bounty\n\n## Original issue text:\n\n**Suggestion:**\nDoing a second pass on alt job titles would be *neat*... some, like \"Blacksmith\" for the Assistant, are literally doubles of titles other jobs hold, while others, such as 'Rental Mommy' for the Psychologist, make it pretty much impossible to even guess at the job the person holds without pulling up the manifest. Alternatively, including the original job title next to the custom one.\n\n**Reason:**\n[BOUNTY] Cleanup of dupes / inappropriate job titles (i.e., blacksmith for assistant, and *completely* irrelevant titles for actual jobs) ",
+      "analysis": {
+        "score": 49.0,
+        "amount": null,
+        "rail": "paypal",
+        "rail_note": "PayPal 大陆商家可提现，但单笔固定费 $35",
+        "cn_payout_possible": true,
+        "auto_fit": "待判",
+        "time_budget_min": null,
+        "reasons": [
+          "未标注金额",
+          "4 条评论，竞争中等",
+          "近期有 27 个真人合并PR，仓库真实运作",
+          "历史结清 46 笔赏金",
+          "0 天内有提交，项目活跃",
+          "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -264,10 +264,10 @@
         "forks": 29,
         "open_issues": 9,
         "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-29T16:23:04Z",
+        "pushed_at": "2026-12-30T04:04:36Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 99959,
+        "size_kb": 100126,
         "license": "GPL-3.0",
         "closed_bounties": 0,
         "merged_prs": 96,
@@ -342,7 +342,7 @@
           "金额 $400",
           "16 条评论，竞争激烈",
           "有 5 个真人合并PR",
-          "6 天内有提交，项目活跃",
+          "7 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -1848,7 +1848,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "20 天内有提交，项目活跃",
+          "21 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -1909,8 +1909,8 @@
       "repo_info": {
         "full_name": "ubiquity/ubq.fi-router",
         "stars": 1,
-        "forks": 30,
-        "open_issues": 5,
+        "forks": 31,
+        "open_issues": 6,
         "created_at": "2025-06-18T08:58:46Z",
         "pushed_at": "2026-12-07T14:37:10Z",
         "archived": false,
@@ -1941,7 +1941,7 @@
           "金额 $75",
           "36 条评论，竞争激烈",
           "近期有 23 个真人合并PR，仓库真实运作",
-          "🚨 刷量/农场特征：零关注者、fork/star=30/1 异常",
+          "🚨 刷量/农场特征：零关注者、fork/star=31/1 异常",
           "22 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
@@ -2036,7 +2036,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "17 天内有提交，项目活跃",
+          "18 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2083,7 +2083,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "20 天内有提交，项目活跃",
+          "21 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2177,7 +2177,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 285 天无提交，项目停滞",
+          "已 286 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2249,8 +2249,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 64,
-        "open_issues": 22,
+        "forks": 65,
+        "open_issues": 25,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2280,8 +2280,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 64,
-        "open_issues": 22,
+        "forks": 65,
+        "open_issues": 25,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2315,7 +2315,7 @@
         "watchers": 0,
         "size_kb": 11,
         "license": null,
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2338,8 +2338,8 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 64,
-        "open_issues": 22,
+        "forks": 65,
+        "open_issues": 25,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2375,7 +2375,7 @@
         "watchers": 0,
         "size_kb": 2924,
         "license": "Apache-2.0",
-        "closed_bounties": null,
+        "closed_bounties": 0,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2415,16 +2415,51 @@
   ],
   "signals": [
     {
-      "title": "Explain this three.js message: PointerLockControls that cannot lock",
-      "url": "https://github.com/laaielichter/Threesmith/issues/200",
-      "repo": "laaielichter/Threesmith",
+      "title": "test(ai): add Pydantic validation unit tests for HealthResponse and ComponentStatus in src/schemas/health.py",
+      "url": "https://github.com/TheVicky1/Safai_OS/issues/200",
+      "repo": "TheVicky1/Safai_OS",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "good first issue",
+        "beginner-friendly",
+        "first-timers-only",
+        "hacktoberfest",
+        "up-for-grabs",
+        "quick-win",
+        "area:ai-ml",
+        "area:testing",
+        "python"
+      ],
+      "comments": 1,
+      "body_excerpt": "### Domain\nAPI Schema Validation & Unit Testing (`src/schemas/`)\n\n### Target Files\n- `src/schemas/health.py` (reference only)\n- `tests/test_health_schemas.py` (new)\n\n### Difficulty\nBeginner (Python & Pydantic v2 Testing - ~20 minutes)\n\n### Keywords & Topics\nPython, Pydantic v2, Schema Validation, He"
+    },
+    {
+      "title": "Keep the project name and version in one place, and remove dead links from emails",
+      "url": "https://github.com/sharjeelfaiq/express-mongodb-starter/issues/200",
+      "repo": "sharjeelfaiq/express-mongodb-starter",
       "labels": [
         "enhancement",
         "help wanted",
         "good first issue"
       ],
+      "comments": 1,
+      "body_excerpt": "## Problem\n- The name and version in the Swagger document are written by hand, so they can differ from `package.json`.\n- The verification emails contain social links that go nowhere (`href=\"#\"`), and three templates show the placeholder address `support@example.com`. A project made from this starter"
+    },
+    {
+      "title": "Sheets: Preserve currency, accounting, and date formats when stepping decimal places",
+      "url": "https://github.com/sahil0x01/prefill/issues/200",
+      "repo": "sahil0x01/prefill",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue",
+        "frontend",
+        "area: Sheets",
+        "tests"
+      ],
       "comments": 0,
-      "body_excerpt": "**Level: easy.** A good first contribution: one small change with a test next to an example you can copy.\n\n**What happens now**\n\nthree.js r187 prints this message (from `examples/jsm/controls/PointerLockControls.js`), and Threesmith does not know it yet:\n\n```\n$ threesmith explain 'THREE.PointerLockC"
+      "body_excerpt": "Clicking the `.0` / `.00` decimal buttons in Sheets calls `stepNumberFormatDecimals`, which currently has two issues:\n\n1. It only recognizes quoted currency symbols (`^\"([^\"]+)\"`), so standard unquoted currency formats (`$#,##0.00`, `$#,##0.00;($#,##0.00);\"-\"`) and Prefill Sheets' own **Accounting**"
     },
     {
       "title": "C5, C6: more than one packet per connection event",
@@ -2449,7 +2484,7 @@
         "cross-platform",
         "launch"
       ],
-      "comments": 104,
+      "comments": 279,
       "body_excerpt": "#3882 reached GitHub's limit of 2500 comments, so claims, reports and questions about it go here from now on. The list of what works and what is missing stays in the text of #3882 and is still kept up to date.\n\nClaims made in #3882 stay valid. Nobody has to repeat them."
     },
     {
@@ -2481,11 +2516,11 @@
       "repo": "TelegramMessenger/Loom",
       "labels": [
         "help wanted",
-        "rust",
-        "urgent"
+        "later",
+        "rust"
       ],
-      "comments": 311,
-      "body_excerpt": "In the end Loom has no Swift at all, and that includes its tests. The behaviour they check stays checked.\n\n**What it holds today**\n\n| Folder | Swift lines |\n| --- | ---: |\n| `Tests/LoomTests` | 89,220 |\n| `Tests/Loom3DPortableTests`, `Loom3DTests`, `Loom3DPhysicsTests` | 24,180 |\n| `Tests/Loom2DTest"
+      "comments": 327,
+      "body_excerpt": "**Later.** Deleting the Swift of the engine itself comes first now: #6232 has the new list, with large units that were ours until today. Requests that are open here, and tests you have already begun, still land. Please don't start new ones for now, take a unit from #6232 instead: the tests of that u"
     },
     {
       "title": "Hear \"remember that …\" in Portuguese",
@@ -2515,7 +2550,7 @@
       "body_excerpt": "**Time:** 2 to 3 hours\n\n**What happens:** If one of the page's script files fails, the first question shows \"Something went wrong\" with a link to start again (#89). But on a weak connection a file often does not fail. It just never arrives. Then the message does not appear either. The question looks"
     },
     {
-      "title": "Priority: no Swift in Loom, down to 0 lines",
+      "title": "Priority: delete the Swift of the engine in large pieces, down to 0 lines",
       "url": "https://github.com/TelegramMessenger/Loom/issues/6232",
       "repo": "TelegramMessenger/Loom",
       "labels": [
@@ -2523,8 +2558,8 @@
         "rust",
         "urgent"
       ],
-      "comments": 38,
-      "body_excerpt": "**This is the priority now: the Swift in Loom goes, all of it. The goal is 0 lines.**\n\nThe old Swift engine is already deleted. What is left stands around the Rust engine: `Sources` has about 263,000 lines, and the tests, the desktop shell and the tools come on top. Rust decides everything, and each"
+      "comments": 300,
+      "body_excerpt": "**The priority: delete the Swift of the engine itself, in large pieces. The goal is 0 lines.** Tests that only move to Rust come later.\n\n`Sources` still has 240,700 lines of Swift (30 December, 01:30 UTC). In the last hours most requests moved tests, and the engine's own Swift fell by about 2,400 li"
     },
     {
       "title": "Upkeep of build and tests",
@@ -2551,6 +2586,21 @@
       "body_excerpt": "**Urgent.** Since 2cb88d7ab every page of the app is drawn by Rust on Linux and Windows too: all 832 pages of our comparison open, day and night. **387 are equal to the Swift picture to the pixel, 445 are not yet.** Linux and Windows differ on the same pages, so one repair counts for both. When the "
     },
     {
+      "title": "feat(seo): add <lastmod> and <priority> metadata to sitemap.xml",
+      "url": "https://github.com/TheVicky1/GitVerse/issues/200",
+      "repo": "TheVicky1/GitVerse",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "beginner-friendly",
+        "community",
+        "open source",
+        "contributions-welcome"
+      ],
+      "comments": 0,
+      "body_excerpt": "### 🎯 Problem & Motivation\nCurrently, sitemap() in cmd/gendocs/main.go generates <url><loc>...</loc></url> entries in site/sitemap.xml without <lastmod> timestamps or <priority> hints. Adding <lastmod> (sourced from catalog.LastVerified) and <priority> helps search engine crawlers prioritize high-va"
+    },
+    {
       "title": "[Feature Request] OPML import in a specific folder",
       "url": "https://github.com/a-chacon/chaski-app/issues/200",
       "repo": "a-chacon/chaski-app",
@@ -2568,7 +2618,7 @@
       "labels": [
         "help wanted"
       ],
-      "comments": 0,
+      "comments": 1,
       "body_excerpt": "**T2 research-definition action — candidate definition only; `claim_ceiling=NO_CLAIM`.** Not a work order; no checker, no verdict, no tier change.\n\n`T2-ACT-ROW-2026-0209-C2-counterexample-certificate-verifier` is an OPEN action for `ROW-2026-0209/C2-counterexample-certificate-verifier`, a T2 child r"
     },
     {
@@ -2597,18 +2647,6 @@
       "body_excerpt": "## What happens\n\n`CRUDMixin._process_response()` tries JSON first when reporting a validation error. Some servers return plain text instead. The existing test exercises JSON only, so a change that loses the plain-text message could pass the suite.\n\nStart in [`_crud.py`](https://github.com/tigrbl/tig"
     },
     {
-      "title": "feat(language): add a Fish shell comment profile",
-      "url": "https://github.com/Aaqibhafeezkhan/NoCodeComments/issues/200",
-      "repo": "Aaqibhafeezkhan/NoCodeComments",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "up-for-grabs"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Problem\nNoCodeComments supports several shell dialects, but the current shell profile covers sh, bash and zsh. Fish has its own file extension and lexical rules. Add a dedicated `.fish` profile instead of relying on generic fallback handling.\n\n## Acceptance criteria\n- [ ] Detect `.fish` files as "
-    },
-    {
       "title": "Add an automated smoke test for the Firefox build",
       "url": "https://github.com/nimbus-agent/nimbus-web-clipper/issues/200",
       "repo": "nimbus-agent/nimbus-web-clipper",
@@ -2633,32 +2671,15 @@
       "body_excerpt": "**Urgent, with bonus points.** These are the last pages that Rust doesn't draw exactly like Swift. When they are equal, the Mac app can switch to the Rust engine.\n\nOf the 1,390 pages in our comparison, 875 with visible drawing are already equal, and 312 never draw anything. **58 are open.** (Commit "
     },
     {
-      "title": "Rust, urgent: the 2D physics, particle, tile map and animation parts that are slower than in Swift",
-      "url": "https://github.com/TelegramMessenger/Loom/issues/4313",
-      "repo": "TelegramMessenger/Loom",
+      "title": "[S4][coherence] The explore agent is told it can't run commands, but it has the shell tool",
+      "url": "https://github.com/YahyaHammad/Venastine-Research-Harness/issues/500",
+      "repo": "YahyaHammad/Venastine-Research-Harness",
       "labels": [
-        "help wanted",
-        "performance",
-        "difficulty: medium",
-        "rust",
-        "urgent"
-      ],
-      "comments": 132,
-      "body_excerpt": "**Urgent, with bonus points.** Most of our 3D and game code in Rust is far faster than in Swift. These rows aren't. They need no Mac and no app, each has its own small benchmark.\n\nRelease, macOS arm64, 27 December.\n\n| Crate | Case | Swift | Rust |\n| --- | --- | ---: | ---: |\n| `rust/tiled-import`, `"
-    },
-    {
-      "title": "Run the Sutra container with a read-only root filesystem",
-      "url": "https://github.com/debrajrout/sutra/issues/200",
-      "repo": "debrajrout/sutra",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "good first issue",
-        "deployment",
-        "beginner"
+        "bug",
+        "good first issue"
       ],
       "comments": 0,
-      "body_excerpt": "The Helm chart already runs Sutra as a normal user with no extra Linux capabilities. Its root filesystem is still writable, though the server keeps its state in PostgreSQL and object storage. Making it read-only is a small extra protection, and some clusters require it before they accept a pod.\n\n###"
+      "body_excerpt": "### What happens\n\n`agents/builtin/explore.md` lists `shell` in `allowed_tools`. Further down, under \"Read-only, by construction\", it says:\n\n> You cannot write, edit or run anything that changes state — those tools are not in your set.\n\n### Why it's wrong / Severity\n\n`S4`. The shell can change things"
     },
     {
       "title": "Preserve Unicode filenames when extracting Ask context path hints",
@@ -2670,18 +2691,6 @@
       ],
       "comments": 2,
       "body_excerpt": "## Background\nWhen a user asks about an explicit workspace-relative file containing non-ASCII characters, Ask's path-hint regex can stop at the parent directory. This broadens a precise file query into a directory query and can promote unrelated knowledge about sibling files.\n\n## Offline evidence\nAt"
-    },
-    {
-      "title": "Tests of out_s3 pass even if the plugin does not upload anything",
-      "url": "https://github.com/fluent/fluent-plugin-s3/issues/500",
-      "repo": "fluent/fluent-plugin-s3",
-      "labels": [
-        "help wanted",
-        "enhancement",
-        "good first issue"
-      ],
-      "comments": 1,
-      "body_excerpt": "### Describe the bug\n\n`test/test_out_s3.rb` does not check that the plugin calls `put`. If the line that uploads the object is removed from [`out_s3.rb`](https://github.com/fluent/fluent-plugin-s3/blob/4f456b93f681ff62c89f88dd0aa413fce6e69ccb/lib/fluent/plugin/out_s3.rb#L391), the result of the test"
     },
     {
       "title": "[Frontend DX] Contributor UI architecture guide: Storybook / doc example",
