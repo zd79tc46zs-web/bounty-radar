@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-29T20:25:17+00:00
-- 扫描耗时：67.1 秒
+- 生成时间：2026-12-30T01:32:42+00:00
+- 扫描耗时：66.6 秒
 - GitHub 赏金候选：**7** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -215,6 +215,18 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
+- Explain this three.js message: PointerLockControls that cannot lock — `laaielichter/Threesmith` (0 评论)
+  - https://github.com/laaielichter/Threesmith/issues/200
+- C5, C6: more than one packet per connection event — `simantic-dev/esp-open-radio` (0 评论)
+  - https://github.com/simantic-dev/esp-open-radio/issues/200
+- [Launch] What a person can't do yet in the Linux and Windows app, part 2 — `TelegramMessenger/telegram-macos` (104 评论)
+  - https://github.com/TelegramMessenger/telegram-macos/issues/8270
+- Overhead festoons and cables: stray cable end in Steentilstraat and wires crossi — `Luuk-Ros/grunn-op-scheuvels` (0 评论)
+  - https://github.com/Luuk-Ros/grunn-op-scheuvels/issues/55
+- A picture in Markdown that carries data away — `laaielichter/AgathOS` (0 评论)
+  - https://github.com/laaielichter/AgathOS/issues/200
+- No Swift in Loom: the tests of the engine, scenes, games and sound move to Rust — `TelegramMessenger/Loom` (311 评论)
+  - https://github.com/TelegramMessenger/Loom/issues/6690
 - Hear "remember that …" in Portuguese — `laaielichter/Stashpad` (0 评论)
   - https://github.com/laaielichter/Stashpad/issues/200
 - Show the "Something went wrong" message when a file never arrives on a weak conn — `sattiku/haqdaar` (0 评论)
@@ -227,18 +239,6 @@
   - https://github.com/TelegramMessenger/Loom/issues/5437
 - [Feature Request] OPML import in a specific folder — `a-chacon/chaski-app` (1 评论)
   - https://github.com/a-chacon/chaski-app/issues/200
-- [T2 research-definition] T2-ACT-ROW-2026-0209-C2-counterexample-certificate-veri — `cangzeng/agent-math-ledger` (0 评论)
-  - https://github.com/cangzeng/agent-math-ledger/issues/200
-- iOS build • Generate a reproducible iOS development build on macOS — `0xMudit/x1-chat` (0 评论)
-  - https://github.com/0xMudit/x1-chat/issues/200
-- Test plain-text HTTP 422 error responses in the REST client — `tigrbl/tigrbl` (0 评论)
-  - https://github.com/tigrbl/tigrbl/issues/200
-- feat(language): add a Fish shell comment profile — `Aaqibhafeezkhan/NoCodeComments` (0 评论)
-  - https://github.com/Aaqibhafeezkhan/NoCodeComments/issues/200
-- Add an automated smoke test for the Firefox build — `nimbus-agent/nimbus-web-clipper` (0 评论)
-  - https://github.com/nimbus-agent/nimbus-web-clipper/issues/200
-- Rust, urgent: the last pages that don't look like in Swift — `TelegramMessenger/Loom` (408 评论)
-  - https://github.com/TelegramMessenger/Loom/issues/4324
 
 ---
 
