@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-30T19:25:54+00:00
-- 扫描耗时：65.3 秒
+- 生成时间：2026-12-31T01:00:16+00:00
+- 扫描耗时：68.2 秒
 - GitHub 赏金候选：**7** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -16,7 +16,7 @@
 - **可信度评分**：50.0/100 ｜ 仓库：`XHToken/Spark-X2.6`
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
-- 仓库信号：★975 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
+- 仓库信号：★974 ｜ 历史结清赏金 4 笔 ｜ 提交于 2026-12-19T14:53:19Z
 - 判断依据：未标注金额；零评论，竞品少；11 天内有提交，项目活跃；需求描述详实；属低门槛友好型任务；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 2. [[BOUNTY] Suggestion #1383](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
@@ -215,30 +215,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Add doc comments in rattle/compiler/backend/passes/quick-specialize/src/decode/s — `openrattleorg/rattle` (0 评论)
-  - https://github.com/openrattleorg/rattle/issues/8662
-- Add doc comments in rattle/compiler/backend/passes/optimize/src/terms/evaluate.r — `openrattleorg/rattle` (0 评论)
-  - https://github.com/openrattleorg/rattle/issues/8661
-- Add doc comments in rattle/compiler/backend/passes/optimize/src/passes/propagate — `openrattleorg/rattle` (0 评论)
-  - https://github.com/openrattleorg/rattle/issues/8660
-- Add doc comments in rattle/compiler/backend/passes/optimize/src/passes/propagate — `openrattleorg/rattle` (0 评论)
-  - https://github.com/openrattleorg/rattle/issues/8659
-- Keep merge previews from initializing or rebuilding a store — `study8677/memobox` (0 评论)
-  - https://github.com/study8677/memobox/issues/33
-- Add doc comments in rattle/compiler/backend/passes/optimize/src/passes/propagate — `openrattleorg/rattle` (0 评论)
-  - https://github.com/openrattleorg/rattle/issues/8658
-- Add doc comments in rattle/compiler/backend/passes/optimize/src/passes/promote/p — `openrattleorg/rattle` (0 评论)
-  - https://github.com/openrattleorg/rattle/issues/8657
-- Try the first two detective-style web development labs as a beginner — `katiale902/source-lab` (0 评论)
-  - https://github.com/katiale902/source-lab/issues/22
-- Test the daily planner on mobile and report accessibility issues — `katiale902/life-dashboard` (0 评论)
-  - https://github.com/katiale902/life-dashboard/issues/18
-- Add synthetic test examples for ambiguous job-scam warnings — `katiale902/jobcat` (0 评论)
-  - https://github.com/katiale902/jobcat/issues/17
-- Add doc comments in rattle/compiler/backend/passes/optimize/src/passes/promote/p — `openrattleorg/rattle` (0 评论)
-  - https://github.com/openrattleorg/rattle/issues/8656
-- [Bug]: A postcode typed early vanishes, and searches run twice — `NotAFlightRisk/find-an-nhs-dentist` (0 评论)
-  - https://github.com/NotAFlightRisk/find-an-nhs-dentist/issues/12
+- Tailwind: ship CSS mask utilities/plugin for using icons with utility classes — `Kakahaja07/fmicon` (0 评论)
+  - https://github.com/Kakahaja07/fmicon/issues/200
+- test(ai): add Pydantic validation unit tests for HealthResponse and ComponentSta — `TheVicky1/Safai_OS` (1 评论)
+  - https://github.com/TheVicky1/Safai_OS/issues/200
+- Keep the project name and version in one place, and remove dead links from email — `sharjeelfaiq/express-mongodb-starter` (1 评论)
+  - https://github.com/sharjeelfaiq/express-mongodb-starter/issues/200
+- Sheets: Preserve currency, accounting, and date formats when stepping decimal pl — `sahil0x01/prefill` (0 评论)
+  - https://github.com/sahil0x01/prefill/issues/200
+- C5, C6: more than one packet per connection event — `simantic-dev/esp-open-radio` (0 评论)
+  - https://github.com/simantic-dev/esp-open-radio/issues/200
+- A picture in Markdown that carries data away — `laaielichter/AgathOS` (0 评论)
+  - https://github.com/laaielichter/AgathOS/issues/200
+- No Swift in Loom: the tests of the engine, scenes, games and sound move to Rust — `TelegramMessenger/Loom` (334 评论)
+  - https://github.com/TelegramMessenger/Loom/issues/6690
+- Hear "remember that …" in Portuguese — `laaielichter/Stashpad` (0 评论)
+  - https://github.com/laaielichter/Stashpad/issues/200
+- Show the "Something went wrong" message when a file never arrives on a weak conn — `sattiku/haqdaar` (0 评论)
+  - https://github.com/sattiku/haqdaar/issues/200
+- Priority: delete the Swift of the engine in large pieces, down to 0 lines — `TelegramMessenger/Loom` (650 评论)
+  - https://github.com/TelegramMessenger/Loom/issues/6232
+- Upkeep of build and tests — `tulia-lang/Tulia` (0 评论)
+  - https://github.com/tulia-lang/Tulia/issues/200
+- Rust, urgent: 445 pages on Linux and Windows don't look like in Swift yet — `TelegramMessenger/Loom` (36 评论)
+  - https://github.com/TelegramMessenger/Loom/issues/5437
 
 ---
 
