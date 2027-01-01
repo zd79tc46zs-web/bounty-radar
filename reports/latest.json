@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T20:10:09+00:00",
-  "duration_sec": 65.9,
+  "generated_at": "2027-01-01T01:37:26+00:00",
+  "duration_sec": 75.8,
   "bounties": [
     {
       "number": "39",
@@ -67,7 +67,7 @@
         "full_name": "SPLURT-Station/S.P.L.U.R.T-tg",
         "stars": 65,
         "forks": 427,
-        "open_issues": 141,
+        "open_issues": 140,
         "created_at": "2024-06-03T00:09:18Z",
         "pushed_at": "2026-12-30T07:16:00Z",
         "archived": false,
@@ -2307,7 +2307,7 @@
       "repo_info": {
         "full_name": "rodrigompy/bugb",
         "stars": 0,
-        "forks": 11,
+        "forks": 10,
         "open_issues": 0,
         "created_at": "2026-05-31T02:22:24Z",
         "pushed_at": "2026-05-31T03:37:40Z",
@@ -2367,8 +2367,8 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 84,
-        "open_issues": 65,
+        "forks": 83,
+        "open_issues": 64,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
         "archived": false,
@@ -2396,15 +2396,15 @@
       "repo_info": {
         "full_name": "flowese/UdioWrapper",
         "stars": 185,
-        "forks": 98,
-        "open_issues": 48,
+        "forks": 97,
+        "open_issues": 47,
         "created_at": "2024-04-12T16:10:59Z",
         "pushed_at": "2024-07-22T17:47:47Z",
         "archived": false,
         "watchers": 5,
         "size_kb": 2484,
         "license": "MIT",
-        "closed_bounties": 0,
+        "closed_bounties": null,
         "merged_prs": 0,
         "human_merged_prs": 0,
         "external_merged_prs": 0,
@@ -2477,7 +2477,7 @@
         "loom-refactor",
         "code-removal"
       ],
-      "comments": 127,
+      "comments": 180,
       "body_excerpt": "> **Claims, new from 30 December, 21:15 UTC ([details and what is free](https://github.com/TelegramMessenger/Loom/issues/6232#issuecomment-8234557928)):** at most two units per person, both repositories together. A claim names its files. It ends by itself after three hours without a public commit or"
     },
     {
@@ -2593,6 +2593,19 @@
       "body_excerpt": "**Time:** 2 to 3 hours\n\n**What happens:** If one of the page's script files fails, the first question shows \"Something went wrong\" with a link to start again (#89). But on a weak connection a file often does not fail. It just never arrives. Then the message does not appear either. The question looks"
     },
     {
+      "title": "Delete the packages InlineStickerLayer and the Swift Lottie player",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/7547",
+      "repo": "TelegramMessenger/telegram-macos",
+      "labels": [
+        "help wanted",
+        "code-removal",
+        "rust",
+        "priority"
+      ],
+      "comments": 39,
+      "body_excerpt": "The last step of #6759, after the other parts are in `loom`.\n\n## What goes\n\n| Package | What | What has to be decided on the way |\n|---|---|---|\n| `packages/InlineStickerLayer` | the whole package, about 2,800 lines | `InlineStickersContext` (which file belongs to an emoji) becomes a small read of t"
+    },
+    {
       "title": "Priority: delete the Swift of the engine in large pieces, down to 0 lines",
       "url": "https://github.com/TelegramMessenger/Loom/issues/6232",
       "repo": "TelegramMessenger/Loom",
@@ -2601,8 +2614,41 @@
         "rust",
         "urgent"
       ],
-      "comments": 1268,
+      "comments": 1331,
       "body_excerpt": "> **Claims, new from 30 December, 21:15 UTC ([details and what is free](https://github.com/TelegramMessenger/Loom/issues/6232#issuecomment-8234557928)):** at most two units per person, both repositories together. A claim names its files. It ends by itself after three hours without a public commit or"
+    },
+    {
+      "title": "Delete the package PeerModerationUI: its pages move to PeerInfoUI",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/6781",
+      "repo": "TelegramMessenger/telegram-macos",
+      "labels": [
+        "help wanted",
+        "code-removal"
+      ],
+      "comments": 4,
+      "body_excerpt": "**The package `packages/PeerModerationUI` is deleted.** Its pages move to `packages/PeerInfoUI`, together with the little Swift that is really needed. Part of #6787: fewer packages, less Swift.\n\nToday: **992 lines of Swift** in `Sources`. A page is known from its `.loom` document and nothing registe"
+    },
+    {
+      "title": "Delete the package ChannelSettingsUI: its pages move to PeerInfoUI",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/6779",
+      "repo": "TelegramMessenger/telegram-macos",
+      "labels": [
+        "help wanted",
+        "code-removal"
+      ],
+      "comments": 6,
+      "body_excerpt": "**The package `packages/ChannelSettingsUI` is deleted.** Its pages move to `packages/PeerInfoUI`, together with the little Swift that is really needed. Part of #6787: fewer packages, less Swift.\n\nToday: **658 lines of Swift** in `Sources`. A page is known from its `.loom` document and nothing regist"
+    },
+    {
+      "title": "Delete the package BusinessUI: its pages move to SettingsUI",
+      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/6777",
+      "repo": "TelegramMessenger/telegram-macos",
+      "labels": [
+        "help wanted",
+        "code-removal"
+      ],
+      "comments": 11,
+      "body_excerpt": "**The package `packages/BusinessUI` is deleted.** Its pages move to `packages/SettingsUI`, together with the little Swift that is really needed. Part of #6787: fewer packages, less Swift.\n\nToday: **545 lines of Swift** in `Sources`. A page is known from its `.loom` document and nothing registers it "
     },
     {
       "title": "Upkeep of build and tests",
@@ -2616,67 +2662,15 @@
       "body_excerpt": "## In short\n\nSmall things that nobody needs urgently and everybody meets some day. Each can be a pull request of its own.\n\n## What to build\n\n- [ ] Some tests leave folders named `tulia_*` in the temporary folder.\n- [ ] Comments still speak of integers up to 65,535 bits; the limit is 512.\n- [ ] Hundr"
     },
     {
-      "title": "Rust, urgent: 445 pages on Linux and Windows don't look like in Swift yet",
-      "url": "https://github.com/TelegramMessenger/Loom/issues/5437",
-      "repo": "TelegramMessenger/Loom",
-      "labels": [
-        "help wanted",
-        "difficulty: hard",
-        "rust",
-        "urgent"
-      ],
-      "comments": 36,
-      "body_excerpt": "**Urgent.** Since 2cb88d7ab every page of the app is drawn by Rust on Linux and Windows too: all 832 pages of our comparison open, day and night. **387 are equal to the Swift picture to the pixel, 445 are not yet.** Linux and Windows differ on the same pages, so one repair counts for both. When the "
-    },
-    {
-      "title": "feat(seo): add <lastmod> and <priority> metadata to sitemap.xml",
-      "url": "https://github.com/TheVicky1/GitVerse/issues/200",
-      "repo": "TheVicky1/GitVerse",
-      "labels": [
-        "help wanted",
-        "good first issue",
-        "beginner-friendly",
-        "community",
-        "open source",
-        "contributions-welcome"
-      ],
-      "comments": 1,
-      "body_excerpt": "### 🎯 Problem & Motivation\nCurrently, sitemap() in cmd/gendocs/main.go generates <url><loc>...</loc></url> entries in site/sitemap.xml without <lastmod> timestamps or <priority> hints. Adding <lastmod> (sourced from catalog.LastVerified) and <priority> helps search engine crawlers prioritize high-va"
-    },
-    {
-      "title": "[Feature Request] OPML import in a specific folder",
-      "url": "https://github.com/a-chacon/chaski-app/issues/200",
-      "repo": "a-chacon/chaski-app",
+      "title": "air: count tests per planet and gas, say what the model lacks, and search more planets",
+      "url": "https://github.com/0xRowdy/the-search/issues/92",
+      "repo": "0xRowdy/the-search",
       "labels": [
         "enhancement",
         "help wanted"
       ],
-      "comments": 1,
-      "body_excerpt": "Hello,\nI wasn't able to find the OPML import option and I've added an RSS feed by hand in a \"Default\" folder.\nSo I have 2 folders: Default and Quipu\n\n<img width=\"297\" height=\"464\" alt=\"image\" src=\"https://github.com/user-attachments/assets/3bb98086-86cf-4071-a72f-3bbc32281a98\" />\n\nThen I found the O"
-    },
-    {
-      "title": "[T2 research-definition] T2-ACT-ROW-2026-0209-C2-counterexample-certificate-verifier — counterexample certificate verifier contract",
-      "url": "https://github.com/cangzeng/agent-math-ledger/issues/200",
-      "repo": "cangzeng/agent-math-ledger",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 1,
-      "body_excerpt": "**T2 research-definition action — candidate definition only; `claim_ceiling=NO_CLAIM`.** Not a work order; no checker, no verdict, no tier change.\n\n`T2-ACT-ROW-2026-0209-C2-counterexample-certificate-verifier` is an OPEN action for `ROW-2026-0209/C2-counterexample-certificate-verifier`, a T2 child r"
-    },
-    {
-      "title": "iOS build • Generate a reproducible iOS development build on macOS",
-      "url": "https://github.com/0xMudit/x1-chat/issues/200",
-      "repo": "0xMudit/x1-chat",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "difficulty: hard",
-        "feature story",
-        "platform: iOS"
-      ],
-      "comments": 0,
-      "body_excerpt": "## User story\n\nAs an iPhone tester, I want a native X1 installation that opens without a development server.\n\n## Acceptance criteria\n\n- [ ] Generate a reproducible iOS development build on macOS.\n- [ ] Document a clean install from a fresh checkout using synthetic configuration.\n- [ ] Exercise both "
+      "comments": 3,
+      "body_excerpt": "From the same referee as #91, in the order in which they should be done:\n\n1. **Count tests per planet and gas.** The line for \"found\" (ln B 11.6) comes from 1,122 weighings, but several reductions of one transit are not several chances for noise. Counting planet and gas (about 200) gives 9.9. No ver"
     },
     {
       "title": "docs: align README license references with GPL-3.0",

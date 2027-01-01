@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2026-12-31T20:10:09+00:00
-- 扫描耗时：65.9 秒
+- 生成时间：2027-01-01T01:37:26+00:00
+- 扫描耗时：75.8 秒
 - GitHub 赏金候选：**7** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -223,7 +223,7 @@
   - https://github.com/vib3withsimran/AI-Context-Companion/issues/200
 - Tailwind: ship CSS mask utilities/plugin for using icons with utility classes — `Kakahaja07/fmicon` (0 评论)
   - https://github.com/Kakahaja07/fmicon/issues/200
-- App without the Swift engine: packages import LoomApp instead of LoomCore and Lo — `TelegramMessenger/telegram-macos` (127 评论)
+- App without the Swift engine: packages import LoomApp instead of LoomCore and Lo — `TelegramMessenger/telegram-macos` (180 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/9004
 - test(ai): add Pydantic validation unit tests for HealthResponse and ComponentSta — `TheVicky1/Safai_OS` (1 评论)
   - https://github.com/TheVicky1/Safai_OS/issues/200
