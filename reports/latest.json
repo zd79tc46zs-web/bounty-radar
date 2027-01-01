@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T01:37:26+00:00",
-  "duration_sec": 75.8,
+  "generated_at": "2027-01-01T12:39:01+00:00",
+  "duration_sec": 76.3,
   "bounties": [
     {
       "number": "39",
@@ -99,7 +99,7 @@
           "5 条评论，竞争中等",
           "近期有 27 个真人合并PR，仓库真实运作",
           "历史结清 46 笔赏金",
-          "1 天内有提交，项目活跃",
+          "2 天内有提交，项目活跃",
           "需求描述详实",
           "✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）",
           "⏱ 无工时标注，需人工判断是否可自动化"
@@ -260,14 +260,14 @@
       "repo": "Chang-Yo/Dela",
       "repo_info": {
         "full_name": "Chang-Yo/Dela",
-        "stars": 180,
+        "stars": 182,
         "forks": 29,
         "open_issues": 10,
         "created_at": "2026-09-09T15:56:29Z",
-        "pushed_at": "2026-12-31T03:03:20Z",
+        "pushed_at": "2027-01-01T07:37:50Z",
         "archived": false,
         "watchers": 0,
-        "size_kb": 100156,
+        "size_kb": 101608,
         "license": "GPL-3.0",
         "closed_bounties": 0,
         "merged_prs": 96,
@@ -342,7 +342,7 @@
           "金额 $400",
           "16 条评论，竞争激烈",
           "有 5 个真人合并PR",
-          "8 天内有提交，项目活跃",
+          "9 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -1848,7 +1848,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "22 天内有提交，项目活跃",
+          "23 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -2036,7 +2036,7 @@
           "金额 $75",
           "55 条评论，大概率已被抢",
           "近期有 50 个真人合并PR，仓库真实运作",
-          "19 天内有提交，项目活跃",
+          "20 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 需求体量小，可能适合自动化"
         ]
@@ -2083,7 +2083,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "22 天内有提交，项目活跃",
+          "23 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2110,7 +2110,7 @@
         "merged_prs": 15,
         "human_merged_prs": 15,
         "external_merged_prs": 15,
-        "contributors": 8
+        "contributors": 7
       },
       "labels": [
         "Time: <2 Hours",
@@ -2130,7 +2130,7 @@
           "金额 $75",
           "57 条评论，大概率已被抢",
           "有 15 个真人合并PR",
-          "18 天内有提交，项目活跃",
+          "19 天内有提交，项目活跃",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
         ]
@@ -2177,7 +2177,7 @@
           "仅 1 条评论",
           "🚨 零真人合并PR：从未接受过任何外部代码，几乎不付款",
           "🚨 刷量/农场特征：零真人合并PR、贡献者仅1人、零关注者、仓库体积近空且为新建",
-          "已 287 天无提交，项目停滞",
+          "已 288 天无提交，项目停滞",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 2 小时内可完成"
@@ -2249,7 +2249,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 65,
+        "forks": 66,
         "open_issues": 25,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
@@ -2280,7 +2280,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 65,
+        "forks": 66,
         "open_issues": 25,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
@@ -2338,7 +2338,7 @@
       "repo_info": {
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
-        "forks": 65,
+        "forks": 66,
         "open_issues": 25,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
@@ -2367,8 +2367,8 @@
       "repo_info": {
         "full_name": "radumarias/rencfs",
         "stars": 4,
-        "forks": 83,
-        "open_issues": 64,
+        "forks": 84,
+        "open_issues": 65,
         "created_at": "2024-12-21T05:37:02Z",
         "pushed_at": "2026-12-01T23:03:48Z",
         "archived": false,
@@ -2415,6 +2415,18 @@
   ],
   "signals": [
     {
+      "title": "The last 313 functions between Swift and Rust",
+      "url": "https://github.com/TelegramMessenger/Loom/issues/8654",
+      "repo": "TelegramMessenger/Loom",
+      "labels": [
+        "help wanted",
+        "rust",
+        "urgent"
+      ],
+      "comments": 62,
+      "body_excerpt": "**313 functions still connect Swift and Rust and have to go.** On 29 December there were 1,975. This task replaces #6908, #6909, #6910, #6911, #6928, #6931 and #6932, which are nearly done, with one list of what is left. The rule and the reason are in #6897.\n\n| Part | Functions left | Who |\n|---|---"
+    },
+    {
       "title": "Roadmap: hi2 Collaborator Index",
       "url": "https://github.com/BlivionIaG/hi2/issues/200",
       "repo": "BlivionIaG/hi2",
@@ -2454,7 +2466,7 @@
         "in-progress",
         "area: usage"
       ],
-      "comments": 2,
+      "comments": 3,
       "body_excerpt": "<html>\n<body>\n<!--StartFragment--><h2><span>Issue description</span></h2><blockquote><p><span>[!IMPORTANT]</span><br><strong><span>This is an open community research and discussion issue.</span></strong></p><p><span>Multiple contributors are welcome to participate. Please do not use </span><code dir"
     },
     {
@@ -2477,7 +2489,7 @@
         "loom-refactor",
         "code-removal"
       ],
-      "comments": 180,
+      "comments": 268,
       "body_excerpt": "> **Claims, new from 30 December, 21:15 UTC ([details and what is free](https://github.com/TelegramMessenger/Loom/issues/6232#issuecomment-8234557928)):** at most two units per person, both repositories together. A claim names its files. It ends by itself after three hours without a public commit or"
     },
     {
@@ -2602,7 +2614,7 @@
         "rust",
         "priority"
       ],
-      "comments": 39,
+      "comments": 51,
       "body_excerpt": "The last step of #6759, after the other parts are in `loom`.\n\n## What goes\n\n| Package | What | What has to be decided on the way |\n|---|---|---|\n| `packages/InlineStickerLayer` | the whole package, about 2,800 lines | `InlineStickersContext` (which file belongs to an emoji) becomes a small read of t"
     },
     {
@@ -2614,7 +2626,7 @@
         "rust",
         "urgent"
       ],
-      "comments": 1331,
+      "comments": 1520,
       "body_excerpt": "> **Claims, new from 30 December, 21:15 UTC ([details and what is free](https://github.com/TelegramMessenger/Loom/issues/6232#issuecomment-8234557928)):** at most two units per person, both repositories together. A claim names its files. It ends by itself after three hours without a public commit or"
     },
     {
@@ -2625,7 +2637,7 @@
         "help wanted",
         "code-removal"
       ],
-      "comments": 4,
+      "comments": 7,
       "body_excerpt": "**The package `packages/PeerModerationUI` is deleted.** Its pages move to `packages/PeerInfoUI`, together with the little Swift that is really needed. Part of #6787: fewer packages, less Swift.\n\nToday: **992 lines of Swift** in `Sources`. A page is known from its `.loom` document and nothing registe"
     },
     {
@@ -2636,19 +2648,8 @@
         "help wanted",
         "code-removal"
       ],
-      "comments": 6,
+      "comments": 14,
       "body_excerpt": "**The package `packages/ChannelSettingsUI` is deleted.** Its pages move to `packages/PeerInfoUI`, together with the little Swift that is really needed. Part of #6787: fewer packages, less Swift.\n\nToday: **658 lines of Swift** in `Sources`. A page is known from its `.loom` document and nothing regist"
-    },
-    {
-      "title": "Delete the package BusinessUI: its pages move to SettingsUI",
-      "url": "https://github.com/TelegramMessenger/telegram-macos/issues/6777",
-      "repo": "TelegramMessenger/telegram-macos",
-      "labels": [
-        "help wanted",
-        "code-removal"
-      ],
-      "comments": 11,
-      "body_excerpt": "**The package `packages/BusinessUI` is deleted.** Its pages move to `packages/SettingsUI`, together with the little Swift that is really needed. Part of #6787: fewer packages, less Swift.\n\nToday: **545 lines of Swift** in `Sources`. A page is known from its `.loom` document and nothing registers it "
     },
     {
       "title": "Upkeep of build and tests",

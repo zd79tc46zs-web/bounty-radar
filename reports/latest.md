@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2027-01-01T01:37:26+00:00
-- 扫描耗时：75.8 秒
+- 生成时间：2027-01-01T12:39:01+00:00
+- 扫描耗时：76.3 秒
 - GitHub 赏金候选：**7** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -25,7 +25,7 @@
 - **结算通道**：`paypal` — PayPal 大陆商家可提现，但单笔固定费 $35
 - **大陆可收款**：✅ 是
 - 仓库信号：★65 ｜ 历史结清赏金 46 笔 ｜ 提交于 2026-12-30T07:16:00Z
-- 判断依据：未标注金额；5 条评论，竞争中等；近期有 27 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；1 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：未标注金额；5 条评论，竞争中等；近期有 27 个真人合并PR，仓库真实运作；历史结清 46 笔赏金；2 天内有提交，项目活跃；需求描述详实；✅ 结算通道可行：paypal（PayPal 大陆商家可提现，但单笔固定费 $35）；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 3. [Automating Call To Action Delivery (Repo XP Report)](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
 
@@ -59,7 +59,7 @@
 - **可信度评分**：48.0/100 ｜ 仓库：`Chang-Yo/Dela`
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
-- 仓库信号：★180 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-31T03:03:20Z
+- 仓库信号：★182 ｜ 历史结清赏金 0 笔 ｜ 提交于 2027-01-01T07:37:50Z
 - 判断依据：未标注金额；仅 2 条评论；近期有 94 个真人合并PR，仓库真实运作；0 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ### 7. [Multi Chain Arbitrage](https://github.com/Priivacy-ai/agent-log-analyzer/issues/27)
@@ -69,7 +69,7 @@
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
 - 仓库信号：★0 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-23T02:30:38Z
-- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；8 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；9 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -215,15 +215,17 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
+- The last 313 functions between Swift and Rust — `TelegramMessenger/Loom` (62 评论)
+  - https://github.com/TelegramMessenger/Loom/issues/8654
 - Roadmap: hi2 Collaborator Index — `BlivionIaG/hi2` (0 评论)
   - https://github.com/BlivionIaG/hi2/issues/200
 - Update license year — `josdem/py-vetlog-buddy` (0 评论)
   - https://github.com/josdem/py-vetlog-buddy/issues/200
-- [Community Research] Improve Usage Tracker Accuracy Across AI Platforms — `vib3withsimran/AI-Context-Companion` (2 评论)
+- [Community Research] Improve Usage Tracker Accuracy Across AI Platforms — `vib3withsimran/AI-Context-Companion` (3 评论)
   - https://github.com/vib3withsimran/AI-Context-Companion/issues/200
 - Tailwind: ship CSS mask utilities/plugin for using icons with utility classes — `Kakahaja07/fmicon` (0 评论)
   - https://github.com/Kakahaja07/fmicon/issues/200
-- App without the Swift engine: packages import LoomApp instead of LoomCore and Lo — `TelegramMessenger/telegram-macos` (180 评论)
+- App without the Swift engine: packages import LoomApp instead of LoomCore and Lo — `TelegramMessenger/telegram-macos` (268 评论)
   - https://github.com/TelegramMessenger/telegram-macos/issues/9004
 - test(ai): add Pydantic validation unit tests for HealthResponse and ComponentSta — `TheVicky1/Safai_OS` (1 评论)
   - https://github.com/TheVicky1/Safai_OS/issues/200
@@ -237,8 +239,6 @@
   - https://github.com/laaielichter/AgathOS/issues/200
 - No Swift in Loom: the tests of the engine, scenes, games and sound move to Rust — `TelegramMessenger/Loom` (334 评论)
   - https://github.com/TelegramMessenger/Loom/issues/6690
-- Hear "remember that …" in Portuguese — `laaielichter/Stashpad` (1 评论)
-  - https://github.com/laaielichter/Stashpad/issues/200
 
 ---
 
