@@ -1,7 +1,7 @@
 # 挂机收益雷达 · 扫描报告
 
-- 生成时间：2027-01-01T22:09:35+00:00
-- 扫描耗时：64.3 秒
+- 生成时间：2027-01-02T05:54:06+00:00
+- 扫描耗时：64.4 秒
 - GitHub 赏金候选：**7** 条
 - 真实付费赏金池：**40** 条
 - Opire 平台赏金：**6** 条
@@ -69,7 +69,7 @@
 - **结算通道**：`unknown` — 通道未知，需人工确认
 - **大陆可收款**：❓ 需确认
 - 仓库信号：★0 ｜ 历史结清赏金 0 笔 ｜ 提交于 2026-12-23T02:30:38Z
-- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；9 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
+- 判断依据：金额 $400；16 条评论，竞争激烈；有 5 个真人合并PR；10 天内有提交，项目活跃；需求描述详实；⏱ 无工时标注，需人工判断是否可自动化
 
 ## 二、真实付费赏金池（★ 最高价值：已验证付款 + 短工时）
 
@@ -215,30 +215,30 @@
 
 > 这些是不带钱的真实需求。面向大陆个人开发者，**自己做产品 + Creem/Paddle 收款**的路径比抢赏金更可行。
 
-- Independent security review of code — `hostgraph/hostgraph` (0 评论)
-  - https://github.com/hostgraph/hostgraph/issues/2
-- Look up visa sponsors outside the UK — `hasanAbbas2004/jobfarming` (0 评论)
-  - https://github.com/hasanAbbas2004/jobfarming/issues/102
-- Doxygen @anchor in the middle of a line is copied verbatim — `DiegoCraft26/blood-bindgen` (0 评论)
-  - https://github.com/DiegoCraft26/blood-bindgen/issues/633
-- Add a third CV design — `hasanAbbas2004/jobfarming` (0 评论)
-  - https://github.com/hasanAbbas2004/jobfarming/issues/101
-- Catch an invented tool written in lowercase — `hasanAbbas2004/jobfarming` (0 评论)
-  - https://github.com/hasanAbbas2004/jobfarming/issues/100
-- Add a prompt test case for your profession (no Python needed) — `hasanAbbas2004/jobfarming` (0 评论)
-  - https://github.com/hasanAbbas2004/jobfarming/issues/99
-- HTML numeric entities such as &#39; are copied verbatim — `DiegoCraft26/blood-bindgen` (0 评论)
-  - https://github.com/DiegoCraft26/blood-bindgen/issues/632
-- Docker Desktop: flag a VM memory limit far above what containers use — `Jaffar17/mac-tidy` (0 评论)
-  - https://github.com/Jaffar17/mac-tidy/issues/23
-- perf(web): draw only the visible rows of the competitor matrix — `AsoBeast/asobeast` (0 评论)
-  - https://github.com/AsoBeast/asobeast/issues/1439
-- Add a guide to the puzzles and their order in the first three rooms — `hannahro15/classical-music-themed-escape-room` (0 评论)
-  - https://github.com/hannahro15/classical-music-themed-escape-room/issues/488
-- A proxy from System Settings — `bervinov/geckon` (0 评论)
-  - https://github.com/bervinov/geckon/issues/6
-- Try geckon with DDEV, Supabase CLI or Testcontainers — `bervinov/geckon` (0 评论)
-  - https://github.com/bervinov/geckon/issues/4
+- Taida_Century_nRF52_minidev - pin mapping — `sandeepmistry/arduino-nRF5` (9 评论)
+  - https://github.com/sandeepmistry/arduino-nRF5/issues/200
+- Increase the performance of parsing and evaluation speed — `haskell-nix/hnix` (35 评论)
+  - https://github.com/haskell-nix/hnix/issues/200
+- Publish on Debian/Ubuntu repositories — `editorconfig-checker/editorconfig-checker` (3 评论)
+  - https://github.com/editorconfig-checker/editorconfig-checker/issues/200
+- GitLab CI yaml includes custom tags that cannot be resolved by from_yaml  — `JonathonReinhart/scuba` (2 评论)
+  - https://github.com/JonathonReinhart/scuba/issues/200
+- CON-7: Discover connectors, checkers and channels through entry points — `HelloTrillion/trillion` (0 评论)
+  - https://github.com/HelloTrillion/trillion/issues/200
+- [Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and to — `rawdawg-audio/rawDAWg` (0 评论)
+  - https://github.com/rawdawg-audio/rawDAWg/issues/200
+- Chinese formatting crash on dedicated servers — `joshiejack/Harvest-Festival` (9 评论)
+  - https://github.com/joshiejack/Harvest-Festival/issues/200
+- Windows - RAM SEARCH:  The ability to edit an address value. — `TASEmulators/desmume` (2 评论)
+  - https://github.com/TASEmulators/desmume/issues/200
+- Apply Solution Upgrade — `WaelHamze/dyn365-ce-vsts-tasks` (1 评论)
+  - https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200
+- PHP postfix templates blank in settings — `xylo/intellij-postfix-templates` (2 评论)
+  - https://github.com/xylo/intellij-postfix-templates/issues/200
+- Add type information — `aesara-devs/aesara` (2 评论)
+  - https://github.com/aesara-devs/aesara/issues/200
+- [Console] refresh based on changes — `drogue-iot/drogue-cloud` (2 评论)
+  - https://github.com/drogue-iot/drogue-cloud/issues/200
 
 ---
 

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T22:09:35+00:00",
-  "duration_sec": 64.3,
+  "generated_at": "2027-01-02T05:54:06+00:00",
+  "duration_sec": 64.4,
   "bounties": [
     {
       "number": "39",
@@ -342,7 +342,7 @@
           "金额 $400",
           "16 条评论，竞争激烈",
           "有 5 个真人合并PR",
-          "9 天内有提交，项目活跃",
+          "10 天内有提交，项目活跃",
           "需求描述详实",
           "⏱ 无工时标注，需人工判断是否可自动化"
         ]
@@ -1848,7 +1848,7 @@
           "30 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "23 天内有提交，项目活跃",
+          "24 天内有提交，项目活跃",
           "需求描述详实",
           "🤖 标注 60 分钟内可完成，适合挂机"
         ]
@@ -2083,7 +2083,7 @@
           "24 条评论，竞争激烈",
           "有 14 个真人合并PR",
           "🚨 刷量/农场特征：零关注者、fork/star=39/1 异常",
-          "23 天内有提交，项目活跃",
+          "24 天内有提交，项目活跃",
           "需求描述详实",
           "⛔ 结算通道对大陆个人不可行：ubq_crypto（Ubiquity 用 UBQ 稳定币结算，链上出入金在大陆有合规风险）",
           "🤖 标注 4 小时内可完成"
@@ -2250,7 +2250,7 @@
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
         "forks": 66,
-        "open_issues": 25,
+        "open_issues": 24,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2281,7 +2281,7 @@
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
         "forks": 66,
-        "open_issues": 25,
+        "open_issues": 24,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2339,7 +2339,7 @@
         "full_name": "agent402-dev/agent402-toolkit",
         "stars": 0,
         "forks": 66,
-        "open_issues": 25,
+        "open_issues": 24,
         "created_at": "2026-11-19T05:10:21Z",
         "pushed_at": "2026-12-24T08:14:04Z",
         "archived": false,
@@ -2415,249 +2415,232 @@
   ],
   "signals": [
     {
-      "title": "Independent security review of code",
-      "url": "https://github.com/hostgraph/hostgraph/issues/2",
-      "repo": "hostgraph/hostgraph",
+      "title": "Taida_Century_nRF52_minidev - pin mapping",
+      "url": "https://github.com/sandeepmistry/arduino-nRF5/issues/200",
+      "repo": "sandeepmistry/arduino-nRF5",
       "labels": [
         "help wanted"
       ],
-      "comments": 0,
-      "body_excerpt": ""
+      "comments": 9,
+      "body_excerpt": "First up - the README reference no longer has a valid link. Im planning on hosting the schematics i was provided, so i can provide somewhere to point to if needed. For reference, it seems to also be called 'Gold Core' at this point in time on aliexpress.\n\nRegarding the variant.h pin mapping by @carl"
     },
     {
-      "title": "Look up visa sponsors outside the UK",
-      "url": "https://github.com/hasanAbbas2004/jobfarming/issues/102",
-      "repo": "hasanAbbas2004/jobfarming",
+      "title": "Increase the performance of parsing and evaluation speed",
+      "url": "https://github.com/haskell-nix/hnix/issues/200",
+      "repo": "haskell-nix/hnix",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 35,
+      "body_excerpt": "Here's the bar:\r\n\r\n```\r\n[nix-shell:~/src/hnix]$ time nix-instantiate -I nix=$PWD/data/nix/corepkgs --eval --expr \"import $HOME/src/nix/nixpkgs {}\" > /dev/null\r\n\r\nreal\t0m0.089s\r\nuser\t0m0.077s\r\nsys\t0m0.010s\r\n\r\n[nix-shell:~/src/hnix]$ time ./dist/build/hnix/hnix -I nix=$PWD/data/nix/corepkgs --eval --e"
+    },
+    {
+      "title": "Publish on Debian/Ubuntu repositories",
+      "url": "https://github.com/editorconfig-checker/editorconfig-checker/issues/200",
+      "repo": "editorconfig-checker/editorconfig-checker",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 3,
+      "body_excerpt": "Hey! :wave:\r\n\r\nIt would be cool if `editorconfig-checker` would be published on other repositories than Arch, like Debian/Ubuntu repositories.\r\nPractically it would be cool that with my Ubuntu 22.04 LTS version, I will be able to do `sudo apt install editorconfig-checker` to install it easily.\r\n\r\nI "
+    },
+    {
+      "title": "GitLab CI yaml includes custom tags that cannot be resolved by from_yaml ",
+      "url": "https://github.com/JonathonReinhart/scuba/issues/200",
+      "repo": "JonathonReinhart/scuba",
       "labels": [
         "enhancement",
-        "help wanted"
+        "help wanted",
+        "gitlab-ci"
       ],
-      "comments": 0,
-      "body_excerpt": "\"Does Globex sponsor visas?\" works for the UK only, using the register the government publishes. Other countries may publish one too. The Netherlands' list of recognised sponsors looks like a good first candidate.\n\n**First step, and a useful contribution by itself:** find an official register for on"
+      "comments": 2,
+      "body_excerpt": "GitLab has added a custom yaml tag: [!reference](https://docs.gitlab.com/ee/ci/yaml/yaml_optimization.html#reference-tags). This tag copies content from another path within the yaml document. The example use cases are to reuse script blocks in other CI jobs. Implementation in ruby is here: [lib/gitl"
     },
     {
-      "title": "Doxygen @anchor in the middle of a line is copied verbatim",
-      "url": "https://github.com/DiegoCraft26/blood-bindgen/issues/633",
-      "repo": "DiegoCraft26/blood-bindgen",
+      "title": "CON-7: Discover connectors, checkers and channels through entry points",
+      "url": "https://github.com/HelloTrillion/trillion/issues/200",
+      "repo": "HelloTrillion/trillion",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "area:connectors",
+        "P0"
+      ],
+      "comments": 0,
+      "body_excerpt": "pyproject.toml declares trillion.connectors, trillion.checkers and trillion.channels with no entries, and only trillion.tools is discovered. Connectors (src/trillion/connectors/), watchers (src/trillion/attention/) and channels (src/trillion/channels/manager.py) are wired by hand. Give each a small "
+    },
+    {
+      "title": "[Bug]: The Gate opens too early on clicks and hi-hats at 44.1 and 48 kHz, and too late at 96 and 192 kHz",
+      "url": "https://github.com/rawdawg-audio/rawDAWg/issues/200",
+      "repo": "rawdawg-audio/rawDAWg",
       "labels": [
         "bug",
         "help wanted",
         "good first issue"
       ],
       "comments": 0,
-      "body_excerpt": "```python\ndoxygen.translated([\n    'Opens it. @anchor here Then reads.',\n])\n# gives\n# 'Opens it. @anchor here Then reads.'\n```\n\nAn anchor shows nothing. On a line of its own it is handled already.\n\n### Where\n`src/blood_bindgen/doxygen.py`, near `translated_prose()`.\n\n### Expected\n```python\n[\n    'Op"
+      "body_excerpt": "### What happened?\n\nFor very short or very high sounds, the Gate's threshold depends on the sample rate. A single-sample click opens it 4 to 5 dB below the threshold at 44.1 and 48 kHz, but needs to be 2 to 8 dB above it at 96 and 192 kHz. At 44.1 kHz a steady 8 kHz tone also opens it 4 dB too early"
     },
     {
-      "title": "Add a third CV design",
-      "url": "https://github.com/hasanAbbas2004/jobfarming/issues/101",
-      "repo": "hasanAbbas2004/jobfarming",
+      "title": "Chinese formatting crash on dedicated servers",
+      "url": "https://github.com/joshiejack/Harvest-Festival/issues/200",
+      "repo": "joshiejack/Harvest-Festival",
       "labels": [
-        "enhancement",
+        "to investigate",
         "help wanted"
       ],
-      "comments": 0,
-      "body_excerpt": "There are two CV designs, `standard` and `classic`. A third would give people more choice, and it is mostly CSS.\n\n**The design has to**\n\n- be one column of real text, with no tables, images or icons, so applicant tracking systems can read it\n- use fonts people already have, since PDFs are printed of"
+      "comments": 9,
+      "body_excerpt": "when talking to blacksmith game crashed,version:Harvest-Festival-1.10.2-0.6.0-219,follow the log:\r\nTranslatableComponent{key='disconnect.genericReason', args=[Internal Exception: java.io.IOException: Error while read(...): Connection reset by peer], siblings=[], style=Style{hasParent=false, color=nu"
     },
     {
-      "title": "Catch an invented tool written in lowercase",
-      "url": "https://github.com/hasanAbbas2004/jobfarming/issues/100",
-      "repo": "hasanAbbas2004/jobfarming",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "jobfarming refuses a CV line that names a tool your profile doesn't back. It recognises names by their capital letters, so the same tool in lowercase gets through.\n\nWith a profile entry that says only \"Rebuilt the invoicing service in Python\":\n\n| CV line | Result |\n|---|---|\n| `Rebuilt the invoicing"
-    },
-    {
-      "title": "Add a prompt test case for your profession (no Python needed)",
-      "url": "https://github.com/hasanAbbas2004/jobfarming/issues/99",
-      "repo": "hasanAbbas2004/jobfarming",
-      "labels": [
-        "documentation",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "**No Python needed.** This one suits someone who knows a profession other than software, sales or product.\n\nThe prompts are tested with made-up people, each applying for a made-up job. There are three: a backend engineer, an account executive and a product manager. jobfarming is for any profession, "
-    },
-    {
-      "title": "HTML numeric entities such as &#39; are copied verbatim",
-      "url": "https://github.com/DiegoCraft26/blood-bindgen/issues/632",
-      "repo": "DiegoCraft26/blood-bindgen",
-      "labels": [
-        "bug",
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "```python\ndoxygen.translated([\n    'It&#39;s &#x22;open&#x22;.',\n])\n# gives\n# 'It&#39;s &#x22;open&#x22;.'\n```\n\nOnly the printable ASCII ones, in decimal or in hexadecimal. `&#60;` and `&#62;` must stay as they are: Markdown would read a tag.\n\n### Where\n`src/blood_bindgen/doxygen.py`, near `entities"
-    },
-    {
-      "title": "Docker Desktop: flag a VM memory limit far above what containers use",
-      "url": "https://github.com/Jaffar17/mac-tidy/issues/23",
-      "repo": "Jaffar17/mac-tidy",
+      "title": "Windows - RAM SEARCH:  The ability to edit an address value.",
+      "url": "https://github.com/TASEmulators/desmume/issues/200",
+      "repo": "TASEmulators/desmume",
       "labels": [
         "enhancement",
         "help wanted",
-        "priority: low"
+        "winport"
       ],
-      "comments": 0,
-      "body_excerpt": "## Problem\n\nDocker Desktop's VM keeps the memory it was given even after containers stop, so lowering its limit in Settings > Resources can free more than any cleanup. mac-tidy doesn't look at that limit. Today it only:\n\n- flags \"virtual machines\" with their real memory use when memory is tight;\n- f"
+      "comments": 2,
+      "body_excerpt": "The ram search (and ram watch too) would be complete if it has a poke feature by double clicking an address value in the ram search results to make a change to it on the fly. \r\n\r\nA feature like this would be useful when searching the games ASM or static addresses and would speed things up wile hacki"
     },
     {
-      "title": "perf(web): draw only the visible rows of the competitor matrix",
-      "url": "https://github.com/AsoBeast/asobeast/issues/1439",
-      "repo": "AsoBeast/asobeast",
-      "labels": [
-        "enhancement",
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "One step of #1144 (finding 5). This one is reserved for @coolswood, whose #1371 already works on it. GitHub only lets me assign you after you comment here, so please comment `/take`, then put `Closes #1439` in the description of #1371.\n\n## Problem\n\nOn the Competitors page, \"Your position against eve"
-    },
-    {
-      "title": "Add a guide to the puzzles and their order in the first three rooms",
-      "url": "https://github.com/hannahro15/classical-music-themed-escape-room/issues/488",
-      "repo": "hannahro15/classical-music-themed-escape-room",
-      "labels": [
-        "documentation",
-        "help wanted",
-        "good first issue",
-        "should-have",
-        "MVP1"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Description\n\nThe first three rooms now have a full puzzle design, but it's spread over many issues. A short guide in the repo would show contributors how each room's puzzles link together, so they can see where their puzzle fits before they start.\n\nAgreed 2027-01-01: add `PUZZLES.md` for **The Pr"
-    },
-    {
-      "title": "A proxy from System Settings",
-      "url": "https://github.com/bervinov/geckon/issues/6",
-      "repo": "bervinov/geckon",
+      "title": "Apply Solution Upgrade",
+      "url": "https://github.com/WaelHamze/dyn365-ce-vsts-tasks/issues/200",
+      "repo": "WaelHamze/dyn365-ce-vsts-tasks",
       "labels": [
         "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "geckon can read the proxy, its exceptions and a PAC file from System Settings. Only our unit tests have checked this, not a real office network. If you work behind a proxy, please tell us whether `docker pull` works, and what happens when you change the network while geckon is running. Details: [doc"
-    },
-    {
-      "title": "Try geckon with DDEV, Supabase CLI or Testcontainers",
-      "url": "https://github.com/bervinov/geckon/issues/4",
-      "repo": "bervinov/geckon",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "These tools find Docker in their own ways, and we have not run any of them with geckon yet.\n\nWhat to do: take one of them, start a project, leave it alone for 15 minutes and use it again.\n\nWhat we would like to know: did it find Docker by itself after `geckon use`, did everything start, did the proj"
-    },
-    {
-      "title": "Show the result in the changed files when the comment is not allowed",
-      "url": "https://github.com/coherera/schema-breakcheck/issues/29",
-      "repo": "coherera/schema-breakcheck",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "A pull request from a fork has a read-only token, so the Action cannot comment there. The result is in the job summary, one click further than most reviewers go.\n\n**What we would like:** the Action also reports each breaking change as a [workflow command](https://docs.github.com/en/actions/reference"
-    },
-    {
-      "title": "Open a project from a real phone",
-      "url": "https://github.com/bervinov/geckon/issues/3",
-      "repo": "bervinov/geckon",
-      "labels": [
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "With `lan=on` in `~/.geckon/config` the ports of your projects can be opened from other devices in the same network. So far we have tried this only from the same Mac.\n\nWhat to do: turn it on, restart geckon with `geckon stop && geckon start`, and open the address that `geckon status` shows after `la"
-    },
-    {
-      "title": "Show what the check would have said about your last commits",
-      "url": "https://github.com/coherera/schema-breakcheck/issues/28",
-      "repo": "coherera/schema-breakcheck",
-      "labels": [
-        "help wanted"
-      ],
-      "comments": 0,
-      "body_excerpt": "The first run of the tool is usually on a clean branch, and it says that nothing changed. That proves little.\n\n**What we would like:** `schema-breakcheck history` goes through the last commits that touched a schema and prints what the check would have said for each, with a total at the end. Then you"
-    },
-    {
-      "title": "Open a project over https in Safari, Chrome and Firefox",
-      "url": "https://github.com/bervinov/geckon/issues/2",
-      "repo": "bervinov/geckon",
-      "labels": [
-        "help wanted",
-        "good first issue"
-      ],
-      "comments": 0,
-      "body_excerpt": "`geckon https on` creates a certificate authority on your Mac and asks macOS to trust it. We have checked it with the certificate check of macOS, `curl`, OpenSSL and Node, but nobody has opened such an address in a browser yet.\n\nWhat to do: run `geckon https on`, open `https://NAME.localhost` of any"
-    },
-    {
-      "title": "Composer's Study room puzzle 5: Put the jigsaw together and open the exit door",
-      "url": "https://github.com/hannahro15/classical-music-themed-escape-room/issues/487",
-      "repo": "hannahro15/classical-music-themed-escape-room",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "must-have",
-        "MVP2",
-        "gameplay"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Description\n\nThe last step of the Composer's Study's chain (#62). The four jigsaw pieces from #483, #484, #485 and #486 go on a puzzle board, like the Practice Room's (#280). The finished picture is the end of the composer's **finished score**. Its last four notes are **F A D E**: the music ends "
-    },
-    {
-      "title": "Composer's Study room puzzle 4: Put the dynamics in order from quiet to loud",
-      "url": "https://github.com/hannahro15/classical-music-themed-escape-room/issues/486",
-      "repo": "hannahro15/classical-music-themed-escape-room",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "must-have",
-        "MVP2",
-        "gameplay"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Description\n\nStep 4 of the Composer's Study's chain (#62). Agreed 2027-01-01: each puzzle gives what the next one needs, plus one jigsaw piece.\n\nThe audio gear is silent because a cable is missing. Using the **audio cable** from #485 on it (#310) switches it on. Five faders are then labelled with"
-    },
-    {
-      "title": "Composer's Study room puzzle 3: Finish the last bar of three melodies",
-      "url": "https://github.com/hannahro15/classical-music-themed-escape-room/issues/485",
-      "repo": "hannahro15/classical-music-themed-escape-room",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "must-have",
-        "MVP2",
-        "gameplay"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Description\n\nStep 3 of the Composer's Study's chain (#62). Agreed 2027-01-01: each puzzle gives what the next one needs, plus one jigsaw piece.\n\nThe three short melodies from #484 each have their **last note missing**. Each should end on its home note, the one its key is named after. The key sign"
-    },
-    {
-      "title": "Composer's Study room puzzle 2: Play the piano roll on the desk keyboard",
-      "url": "https://github.com/hannahro15/classical-music-themed-escape-room/issues/484",
-      "repo": "hannahro15/classical-music-themed-escape-room",
-      "labels": [
-        "enhancement",
-        "help wanted",
-        "must-have",
-        "MVP2",
-        "gameplay"
-      ],
-      "comments": 0,
-      "body_excerpt": "## Description\n\nStep 2 of the Composer's Study's chain (#62). Agreed 2027-01-01: each puzzle gives what the next one needs, plus one jigsaw piece.\n\nThe screens unlocked in #483 show a **piano roll**, the way music software draws notes: coloured blocks running from left to right beside a sideways pia"
-    },
-    {
-      "title": "[S4][coherence] The explore agent is told it can't run commands, but it has the shell tool",
-      "url": "https://github.com/YahyaHammad/Venastine-Research-Harness/issues/500",
-      "repo": "YahyaHammad/Venastine-Research-Harness",
-      "labels": [
-        "bug",
-        "good first issue"
       ],
       "comments": 1,
-      "body_excerpt": "### What happens\n\n`agents/builtin/explore.md` lists `shell` in `allowed_tools`. Further down, under \"Read-only, by construction\", it says:\n\n> You cannot write, edit or run anything that changes state — those tools are not in your set.\n\n### Why it's wrong / Severity\n\n`S4`. The shell can change things"
+      "body_excerpt": "Hi,\r\n\r\nI was wondering if somebody could help. We are using these Power Devops tools. When we apply solution upgrade it is not deleting old web resources which are not part of our new version of solution.\r\n\r\n\r\n![Capture-CICD](https://user-images.githubusercontent.com/66673559/89392120-03634d00-d701-"
+    },
+    {
+      "title": "PHP postfix templates blank in settings",
+      "url": "https://github.com/xylo/intellij-postfix-templates/issues/200",
+      "repo": "xylo/intellij-postfix-templates",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 2,
+      "body_excerpt": "![image](https://user-images.githubusercontent.com/2361308/123330232-5855bf00-d570-11eb-804b-6ddb43aad962.png)\r\n\r\nI have tried to reinstall the plugin.\r\n\r\nAlso tried to remove `/Users/{me}/Library/Application Support/JetBrains/Toolbox/apps/PhpStorm/ch-0/211.7142.44/PhpStorm.app.plugins/intellij-post"
+    },
+    {
+      "title": "Add type information",
+      "url": "https://github.com/aesara-devs/aesara/issues/200",
+      "repo": "aesara-devs/aesara",
+      "labels": [
+        "documentation",
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 2,
+      "body_excerpt": "This project would probably be a lot easier to understand and navigate with type annotations."
+    },
+    {
+      "title": "[Console] refresh based on changes",
+      "url": "https://github.com/drogue-iot/drogue-cloud/issues/200",
+      "repo": "drogue-iot/drogue-cloud",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "component/console"
+      ],
+      "comments": 2,
+      "body_excerpt": "Currently in the console we refresh after executing a change. e.g. in the device registry, we remove/add/update a device, and then refresh.\r\n\r\nHowever, sometimes (like deletions) this takes a bit longer so one needs to manually refresh. Which also isn't always obvious how to achieve that.\r\n\r\nIt woul"
+    },
+    {
+      "title": "Insulin Resistance",
+      "url": "https://github.com/dwyl/health/issues/200",
+      "repo": "dwyl/health",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "priority-1",
+        "chore",
+        "T1h",
+        "research"
+      ],
+      "comments": 2,
+      "body_excerpt": "https://m.youtube.com/watch?v=NyFSkGMWP5Q\n\nWe need to focus on this. 🎯 "
+    },
+    {
+      "title": "Collect possible \"places\" where a loading indicator might be useful",
+      "url": "https://github.com/locator-kn/web/issues/200",
+      "repo": "locator-kn/web",
+      "labels": [
+        "enhancement",
+        "help wanted",
+        "uiux",
+        "discuss"
+      ],
+      "comments": 1,
+      "body_excerpt": "- Open dev tools and use network-throttling (eg. 3G or less)\n\nplease extend the following list:\n- [ ] welcome.latestLocations\n- [ ] insertTrip.locations\n- [ ] search.searchResults\n- [ ] locationDetail.content\n"
+    },
+    {
+      "title": "Add a CSS preprocessor to the build tooling",
+      "url": "https://github.com/jaegertracing/jaeger-ui/issues/200",
+      "repo": "jaegertracing/jaeger-ui",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 1,
+      "body_excerpt": "A preprocessor would reduce duplicate styles by allowing code reuse, mixins, etc.\r\n\r\n[PostCSS](http://postcss.org/) is a primary candidate.\r\n\r\n[This selection of plugins](https://jf.io/2015/10/26/a-selection-of-postcss-plugins#plugin-selection) is a good starting point, but it may need to be refresh"
+    },
+    {
+      "title": "Publish to Arch User Repository (AUR)",
+      "url": "https://github.com/Riff-Developers/riff/issues/200",
+      "repo": "Riff-Developers/riff",
+      "labels": [
+        "help wanted",
+        "good first issue"
+      ],
+      "comments": 6,
+      "body_excerpt": "### Problem\nThe current version of Riff on the Arch User Repository (AUR) is outdated and unmaintained. This has caused us to receive multiple bug reports from Arch users using outdated versions of Riff. \n\n### Goal\nTo address this we want a way to automatically push updates to the AUR when a new bui"
+    },
+    {
+      "title": "Actualizar - Pasos del tutorial Learn Angular",
+      "url": "https://github.com/angular-hispano/angular-docs-es/issues/200",
+      "repo": "angular-hispano/angular-docs-es",
+      "labels": [
+        "help wanted",
+        "docs-translation"
+      ],
+      "comments": 0,
+      "body_excerpt": "El original cambió después de traducirse. Solo hay que aplicar el delta al español, no retraducir.\n\nCómo hacerlo: [actualizar una traducción](https://github.com/angular-hispano/angular-docs-es/blob/main/CONTRIBUTING.md#actualizar). El número entre paréntesis son las líneas de prosa que cambiaron.\n\n#"
+    },
+    {
+      "title": "Fiscal module: unchangeable data log (DEP), audit export and backup",
+      "url": "https://github.com/Philip44-0/mcrs/issues/200",
+      "repo": "Philip44-0/mcrs",
+      "labels": [
+        "help wanted",
+        "feature",
+        "module"
+      ],
+      "comments": 0,
+      "body_excerpt": "Store the signed receipts in a log that cannot be changed and export it in the format the tax audit expects. Include the quarterly backup reminder.\n\nPart of the milestone *M11 - Fiscal Support*. Background and the full list: [docs/fiscal-requirements.md](https://github.com/Philip44-0/mcrs/blob/main/"
+    },
+    {
+      "title": "Document approach to form submit buttons",
+      "url": "https://github.com/springernature/frontend-playbook/issues/200",
+      "repo": "springernature/frontend-playbook",
+      "labels": [
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "There was recently a discussion on Slack wrt whether to use `<input type=\"submit\">` or `<button>` for form submit buttons. It was agreed in the end that we should use `<button>`.\r\n\r\nSee #frontend 26th Sept 1:54PM: https://springernature.slack.com/archives/C0GDUEGMS/p1506430489000133\r\n\r\nSomeone needs"
+    },
+    {
+      "title": "Upgrade knex to version 0.21.8",
+      "url": "https://github.com/splashinn/nog/issues/200",
+      "repo": "splashinn/nog",
+      "labels": [
+        "enhancement",
+        "help wanted"
+      ],
+      "comments": 0,
+      "body_excerpt": "Libraries.io has found that there is a newer version of knex that this project depends on.\n\nMore info: https://libraries.io/npm/knex/0.21.8"
     },
     {
       "title": "Preserve Unicode filenames when extracting Ask context path hints",
@@ -2771,6 +2754,19 @@
       ],
       "comments": 0,
       "body_excerpt": "**Root:** `testdir:typeparam/issue47272.go` (runner `testdir`, failing mode(s): interpreted)\n**Group:** `G2-interpreter-speed` — see [go-corpus-state-2026-09-24](https://github.com/bashsharp/bashsharp/blob/main/docs/go-corpus-state-2026-09-24.md). **Newly failing since 2026-09-17.**\n**First line of "
+    },
+    {
+      "title": "leads: UI follow-ups from the #476 review",
+      "url": "https://github.com/dentalpin/dentalpin/issues/500",
+      "repo": "dentalpin/dentalpin",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue",
+        "frontend"
+      ],
+      "comments": 7,
+      "body_excerpt": "Small items found while reviewing #476 (merged). None blocks use; all in `backend/app/modules/leads/frontend/`.\n\n- [ ] **Key rotation has no confirmation.** `LeadsIntakeSettingsPage.vue` rotates on one click; the module CLAUDE.md itself says rotating breaks the clinic website with no undo (that is w"
     }
   ]
 }
